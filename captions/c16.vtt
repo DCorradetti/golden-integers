@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.514
+In how many ways can we write a number as a
+sum of four squares? Jacobi
+
+2
+00:00:04.514 --> 00:00:08.180
+found the answer in eighteen twenty nine. Add
+the divisors, and multiply
+
+3
+00:00:08.180 --> 00:00:11.128
+by eight. But the multiples of four must be
+left out.
+
+4
+00:00:19.467 --> 00:00:23.482
+Let us ask the golden question. How many
+icosians have a given norm?
+
+5
+00:00:23.482 --> 00:00:27.156
+The norm is now a golden integer, positive in
+both worlds.
+
+6
+00:00:29.500 --> 00:00:33.535
+For norm one they are one hundred and twenty.
+For norm two they are six
+
+7
+00:00:33.535 --> 00:00:37.308
+hundred. And for norm 2 + φ they are seven
+hundred and twenty.
+
+8
+00:00:38.008 --> 00:00:41.102
+The rule is this. Take the divisors, add their
+norms, and
+
+9
+00:00:41.102 --> 00:00:44.609
+multiply by one hundred and twenty. There are
+no exceptions.
+
+10
+00:00:46.967 --> 00:00:50.905
+The numbers that can be a norm live in a
+corner of the plane, where both values
+
+11
+00:00:50.905 --> 00:00:54.444
+are positive. On each point we can write how
+many icosians it has.
+
+12
+00:00:56.800 --> 00:01:00.075
+All these numbers are the coefficients of one
+function.
+
+13
+00:01:00.075 --> 00:01:02.767
+It has two variables, one for each world.
+
+14
+00:01:03.467 --> 00:01:06.391
+Such a function has an enormous group of
+symmetries, discovered
+
+15
+00:01:06.391 --> 00:01:08.990
+by Hilbert. And the space of the functions
+with the same
+
+16
+00:01:08.990 --> 00:01:11.514
+symmetries and the same weight has dimension
+one.
+
+17
+00:01:12.214 --> 00:01:14.885
+So there is no choice. The function that
+counts the
+
+18
+00:01:14.885 --> 00:01:17.910
+icosians must be the function that adds the
+divisors.
+
+19
+00:01:20.267 --> 00:01:23.804
+Now put the two variables equal, in the right
+proportion. The
+
+20
+00:01:23.804 --> 00:01:26.837
+points of the corner are collected line by
+line.
+
+21
+00:01:27.537 --> 00:01:30.207
+On the first line there are two numbers, each
+with one
+
+22
+00:01:30.207 --> 00:01:33.074
+hundred and twenty icosians. Two hundred and
+forty. On the
+
+23
+00:01:33.074 --> 00:01:35.697
+second line, two thousand one hundred and
+sixty.
+
+24
+00:01:36.397 --> 00:01:39.483
+They are the numbers of the vectors of E₈. The
+icosians
+
+25
+00:01:39.483 --> 00:01:42.034
+had it inside, and the function knows it.

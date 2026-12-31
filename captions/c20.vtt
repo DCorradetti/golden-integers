@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.484
+There are four algebras in which one can
+divide and which have a
+
+2
+00:00:04.484 --> 00:00:08.404
+length. The real numbers, the complex numbers,
+the quaternions and the
+
+3
+00:00:08.404 --> 00:00:11.846
+octonions. Their dimensions are one, two, four
+and eight.
+
+4
+00:00:20.200 --> 00:00:23.897
+Freudenthal and Tits wrote them on the two
+sides of a square. In each cell
+
+5
+00:00:23.897 --> 00:00:27.295
+they put a Lie algebra, built from the row and
+from the column.
+
+6
+00:00:27.995 --> 00:00:33.821
+In the last row all the exceptional ones
+appear. F₄, E₆, E₇, E₈.
+
+7
+00:00:36.167 --> 00:00:39.591
+Why magic? Because the rows and the columns
+can be exchanged,
+
+8
+00:00:39.591 --> 00:00:43.153
+although the first constructions were not
+symmetric at all.
+
+9
+00:00:45.500 --> 00:00:49.630
+Now we write on the sides four golden rings.
+The golden integers, the
+
+10
+00:00:49.630 --> 00:00:53.591
+numbers of the decagon, the icosians and the
+golden octonions.
+
+11
+00:00:54.291 --> 00:00:56.897
+Each of them is made of integers, so we can
+hope
+
+12
+00:00:56.897 --> 00:00:59.156
+that each cell also becomes integral.
+
+13
+00:01:01.500 --> 00:01:05.825
+The recipe of Barton and Sudbery uses
+triality. Take the triality of the row, the
+
+14
+00:01:05.825 --> 00:01:09.652
+triality of the column, and three copies of
+the product of the two.
+
+15
+00:01:10.352 --> 00:01:13.796
+For the last cell the count is twenty eight,
+plus twenty eight,
+
+16
+00:01:13.796 --> 00:01:17.163
+plus three times sixty four. Two hundred and
+forty eight.
+
+17
+00:01:19.500 --> 00:01:23.120
+In every cell there is a lattice over the
+golden integers. And when we
+
+18
+00:01:23.120 --> 00:01:26.681
+look for the denominators, we find a single
+one, the number two.
+
+19
+00:01:27.381 --> 00:01:30.829
+It is absent in the first row and in the first
+column. In
+
+20
+00:01:30.829 --> 00:01:33.680
+the other nine cells it is always the same.
+
+21
+00:01:36.033 --> 00:01:39.083
+For this last fact we have only the computer.
+A proof that
+
+22
+00:01:39.083 --> 00:01:42.067
+explains it is one of the open problems of the
+book.

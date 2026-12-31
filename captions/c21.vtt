@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.927
+Here is the Fibonacci chain again. There are
+points on
+
+2
+00:00:03.927 --> 00:00:06.419
+a line, with long steps and short steps.
+
+3
+00:00:07.119 --> 00:00:10.754
+On a periodic chain a translation moves every
+point to another
+
+4
+00:00:10.754 --> 00:00:13.993
+point. Here most of the points would fall in a
+gap.
+
+5
+00:00:22.333 --> 00:00:25.204
+So we use partial translations. We move the
+points
+
+6
+00:00:25.204 --> 00:00:27.980
+that can be moved, and we forget the others.
+
+7
+00:00:28.680 --> 00:00:32.591
+We also fix a limit, and accept only the steps
+that are not longer than the limit.
+
+8
+00:00:32.591 --> 00:00:36.418
+These partial translations can be multiplied,
+and they generate an algebra.
+
+9
+00:00:38.767 --> 00:00:41.226
+Let the limit be shorter than the golden
+number.
+
+10
+00:00:41.226 --> 00:00:43.577
+Then only the short tiles can be crossed.
+
+11
+00:00:44.277 --> 00:00:48.741
+In the Fibonacci chain two short tiles are
+never adjacent. So the points are
+
+12
+00:00:48.741 --> 00:00:52.926
+joined in pairs, or they remain alone. The
+chain is an archipelago.
+
+13
+00:00:55.267 --> 00:00:58.559
+From this algebra the machine of Tits, Kantor
+and Koecher
+
+14
+00:00:58.559 --> 00:01:01.524
+makes a Lie algebra. Its dimension is
+thirteen.
+
+15
+00:01:02.224 --> 00:01:05.944
+And it is thirteen for a chain with ten
+points, with a
+
+16
+00:01:05.944 --> 00:01:09.018
+thousand points, or with infinitely many.
+
+17
+00:01:11.367 --> 00:01:14.511
+Now let us raise the limit, slowly. Nothing
+happens,
+
+18
+00:01:14.511 --> 00:01:17.119
+until we reach one point six one eight.
+
+19
+00:01:17.819 --> 00:01:20.526
+At this exact point the long tiles open, and
+all the
+
+20
+00:01:20.526 --> 00:01:23.274
+islands are joined. There is a single
+continent.
+
+21
+00:01:25.633 --> 00:01:28.983
+The algebra changes completely. It becomes a
+symplectic algebra,
+
+22
+00:01:28.983 --> 00:01:32.007
+and it grows with the square of the number of
+points.
+
+23
+00:01:34.367 --> 00:01:38.053
+The golden number is a threshold. Below it
+there are islands
+
+24
+00:01:38.053 --> 00:01:41.252
+and a small fixed algebra, above it a
+continent.
+
+25
+00:01:41.952 --> 00:01:46.336
+What are the thresholds in the plane, and in
+dimension four? We do not know yet.
