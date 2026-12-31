@@ -1,0 +1,123 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.672
+Put a coin on a table, and surround it with
+equal coins. Six of them fit
+
+2
+00:00:04.672 --> 00:00:08.170
+perfectly, and the figure is a hexagon. No
+golden number here.
+
+3
+00:00:16.533 --> 00:00:19.312
+Now consider any two balls that touch. There
+is a
+
+4
+00:00:19.312 --> 00:00:21.831
+natural reflection which exchanges them.
+
+5
+00:00:22.531 --> 00:00:26.269
+Walk from a ball to another through the
+contacts, and compose the reflections.
+
+6
+00:00:26.269 --> 00:00:29.826
+When you come back to the first ball,
+something has been transformed.
+
+7
+00:00:30.526 --> 00:00:33.243
+All these returns form a group. Its matrices
+have
+
+8
+00:00:33.243 --> 00:00:36.209
+ordinary coefficients, and the group is
+infinite.
+
+9
+00:00:38.567 --> 00:00:41.596
+Take the simplest interesting case. Three
+discs that touch
+
+10
+00:00:41.596 --> 00:00:44.509
+each other, and the two discs that touch all
+three.
+
+11
+00:00:45.209 --> 00:00:48.548
+We never mentioned pentagons, and the golden
+number is nowhere.
+
+12
+00:00:50.900 --> 00:00:54.534
+But let us do the computations modulo five,
+that is, let us keep only
+
+13
+00:00:54.534 --> 00:00:57.943
+the remainder of each coefficient when we
+divide it by five.
+
+14
+00:00:58.643 --> 00:01:01.890
+The infinite group becomes finite. It has one
+hundred and twenty
+
+15
+00:01:01.890 --> 00:01:05.083
+elements, and it is the symmetry group of the
+icosahedron.
+
+16
+00:01:07.433 --> 00:01:10.960
+Why five? Modulo five the equation of the
+golden
+
+17
+00:01:10.960 --> 00:01:14.370
+number, x² = x + 1, has the solution three.
+
+18
+00:01:15.070 --> 00:01:17.409
+So among the remainders there is a golden
+number.
+
+19
+00:01:17.409 --> 00:01:19.570
+It was only waiting for the right prime.
+
+20
+00:01:21.933 --> 00:01:25.770
+With six balls in the space the same thing
+happens one dimension
+
+21
+00:01:25.770 --> 00:01:29.917
+higher. Four balls touch each other, and two
+more touch all four.
+
+22
+00:01:30.617 --> 00:01:33.798
+For infinitely many primes, and the first is
+nineteen, the
+
+23
+00:01:33.798 --> 00:01:37.010
+reduced group contains the symmetries of the
+600-cell.
+
+24
+00:01:39.367 --> 00:01:43.698
+Contacts are a very poor information. We only
+say who touches whom. And still,
+
+25
+00:01:43.698 --> 00:01:47.779
+in the arithmetic of the contacts, the
+icosahedron was already there.

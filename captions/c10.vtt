@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.233
+With ordinary numbers you can multiply three
+factors in any order you
+
+2
+00:00:04.233 --> 00:00:07.477
+like. With the octonions the position of the
+brackets matters.
+
+3
+00:00:08.177 --> 00:00:11.317
+But how much does it matter? Take three golden
+octonions of
+
+4
+00:00:11.317 --> 00:00:14.670
+length one, by chance, among the two hundred
+and forty. What is
+
+5
+00:00:14.670 --> 00:00:17.741
+the probability that the brackets make no
+difference?
+
+6
+00:00:26.100 --> 00:00:29.421
+Each unit belongs to one of two halves. The
+first half is a copy
+
+7
+00:00:29.421 --> 00:00:32.266
+of the icosians, and the second one is its
+double.
+
+8
+00:00:32.966 --> 00:00:36.801
+Three units give eight cases, and we can put
+them on the vertices of a cube.
+
+9
+00:00:36.801 --> 00:00:40.433
+In one case all three are icosians, and the
+product is associative.
+
+10
+00:00:42.767 --> 00:00:46.347
+In the other seven cases a small miracle
+happens. The difference
+
+11
+00:00:46.347 --> 00:00:49.786
+between the two products is a commutator of
+two icosians.
+
+12
+00:00:50.486 --> 00:00:54.055
+So a question on the octonions becomes a
+question on the rotations
+
+13
+00:00:54.055 --> 00:00:57.171
+of the icosahedron. How often do two of them
+commute?
+
+14
+00:00:59.533 --> 00:01:03.573
+Frobenius knew the answer. In a finite group
+the number of the pairs that commute
+
+15
+00:01:03.573 --> 00:01:07.363
+is the number of the elements, multiplied by
+the number of the classes.
+
+16
+00:01:08.063 --> 00:01:11.580
+Here there are one hundred and twenty elements
+in nine classes. One
+
+17
+00:01:11.580 --> 00:01:15.241
+thousand and eighty pairs, out of fourteen
+thousand four hundred.
+
+18
+00:01:17.600 --> 00:01:21.237
+Now we put together the eight cases. The first
+always works, the
+
+19
+00:01:21.237 --> 00:01:24.499
+other seven work seven and a half times in a
+hundred.
+
+20
+00:01:25.199 --> 00:01:30.294
+The result is sixty one over three hundred and
+twenty. Almost one time in five.
+
+21
+00:01:32.633 --> 00:01:36.685
+For the other two hundred and forty units,
+those of Coxeter, a computer gives less
+
+22
+00:01:36.685 --> 00:01:40.542
+than one in ten. The golden octonions are
+nearer to an associative world.
+
+23
+00:01:42.900 --> 00:01:47.050
+And when the brackets matter, the size of the
+error is not arbitrary. Only nine
+
+24
+00:01:47.050 --> 00:01:50.714
+values are possible, one for each class of the
+icosahedral group.
+
+25
+00:01:51.414 --> 00:01:53.658
+The lack of associativity is governed by a
+
+26
+00:01:53.658 --> 00:01:55.938
+group, which is perfectly associative.

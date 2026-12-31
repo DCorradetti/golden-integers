@@ -1,0 +1,120 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.093
+In nineteen eighty two Dan Shechtman looked at
+a metal and saw
+
+2
+00:00:04.093 --> 00:00:07.183
+ten bright points in a circle. A crystal
+cannot do this. The
+
+3
+00:00:07.183 --> 00:00:09.647
+metal was ordered, and it was not periodic.
+
+4
+00:00:10.347 --> 00:00:12.224
+How can we make such an order?
+
+5
+00:00:20.567 --> 00:00:24.441
+Take the golden integers with their two
+values, and open a window on the
+
+6
+00:00:24.441 --> 00:00:28.297
+second one. Keep a point only if its second
+value is in the window.
+
+7
+00:00:28.997 --> 00:00:31.764
+The first values form a chain, with two steps,
+
+8
+00:00:31.764 --> 00:00:34.480
+long and short. Order without repetition.
+
+9
+00:00:36.833 --> 00:00:39.628
+In the plane we do the same thing with the
+numbers of the
+
+10
+00:00:39.628 --> 00:00:42.819
+decagon. Each point has a visible position and
+a hidden one.
+
+11
+00:00:43.519 --> 00:00:47.610
+When the hidden window is small there are few
+points. We open it, and new
+
+12
+00:00:47.610 --> 00:00:51.615
+points appear in the gaps. The symmetry of
+order ten is never lost.
+
+13
+00:00:53.967 --> 00:00:57.359
+Why is there no period? A translation that
+preserves the figure
+
+14
+00:00:57.359 --> 00:01:00.697
+would have to be zero in the hidden world. But
+the only golden
+
+15
+00:01:00.697 --> 00:01:03.639
+number which is zero in one world is zero in
+both.
+
+16
+00:01:04.339 --> 00:01:07.249
+And why do the points never collide? If two
+points were too
+
+17
+00:01:07.249 --> 00:01:09.912
+near in the first world, they would be far
+away in the
+
+18
+00:01:09.912 --> 00:01:12.431
+second, and the window would not contain both.
+
+19
+00:01:14.767 --> 00:01:18.127
+The tilings of Penrose are made in this way.
+Their vertices are
+
+20
+00:01:18.127 --> 00:01:21.152
+divided in classes, like the colours in this
+figure.
+
+21
+00:01:21.851 --> 00:01:25.330
+To find the colour of a point it is enough to
+divide by the square root
+
+22
+00:01:25.330 --> 00:01:28.618
+of five, and look at the remainder. There are
+five remainders.
+
+23
+00:01:30.967 --> 00:01:33.588
+The icosians do the same in dimension four,
+and
+
+24
+00:01:33.588 --> 00:01:36.069
+the golden octonions in dimension eight.
+
+25
+00:01:36.769 --> 00:01:41.122
+The rule is always the same. Two worlds, and a
+window between them.

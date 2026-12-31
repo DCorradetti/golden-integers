@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.132
+When we send a beam of electrons through a
+quasicrystal we see a
+
+2
+00:00:04.132 --> 00:00:07.161
+pattern of bright points. Each point has an
+address, and the
+
+3
+00:00:07.161 --> 00:00:10.138
+address is a vector of a second lattice, the
+dual one.
+
+4
+00:00:18.500 --> 00:00:21.321
+The dual lattice is finer than the original
+one. Some
+
+5
+00:00:21.321 --> 00:00:23.701
+of its points are old, and some are new.
+
+6
+00:00:24.401 --> 00:00:28.200
+If we forget the old ones, what remains is a
+finite set of labels.
+
+7
+00:00:28.200 --> 00:00:31.501
+It is what the quasicrystal remembers of its
+lattice.
+
+8
+00:00:33.867 --> 00:00:37.557
+For the tilings with ten directions the labels
+are five. They are
+
+9
+00:00:37.557 --> 00:00:41.100
+the remainders of the division by five, from
+zero to four.
+
+10
+00:00:43.467 --> 00:00:45.978
+For the icosians the labels are six hundred
+and
+
+11
+00:00:45.978 --> 00:00:48.686
+twenty five, that is five to the fourth power.
+
+12
+00:00:49.386 --> 00:00:52.620
+Seen from far it is only a large number. But
+the labels can be
+
+13
+00:00:52.620 --> 00:00:56.116
+multiplied, and the table of multiplication is
+well known. They are
+
+14
+00:00:56.116 --> 00:00:59.026
+the matrices of order two with entries modulo
+five.
+
+15
+00:01:01.367 --> 00:01:04.998
+Here they are, all together. The colour is the
+determinant.
+
+16
+00:01:05.698 --> 00:01:08.367
+The symmetries of the 600-cell mix these
+little
+
+17
+00:01:08.367 --> 00:01:10.888
+squares, but they never mix two colours.
+
+18
+00:01:13.233 --> 00:01:16.947
+So the labels are divided into six families.
+Zero is alone. One hundred
+
+19
+00:01:16.947 --> 00:01:20.609
+and forty four matrices have determinant zero
+without being zero. Then
+
+20
+00:01:20.609 --> 00:01:23.474
+there are four families of one hundred and
+twenty.
+
+21
+00:01:24.174 --> 00:01:27.225
+Each of the last ones has as many elements as
+the group
+
+22
+00:01:27.225 --> 00:01:29.861
+of the icosians. One of them is that group.
+
+23
+00:01:32.200 --> 00:01:36.521
+The two cases have the same explanation. The
+labels are what remains of a ring at
+
+24
+00:01:36.521 --> 00:01:40.452
+the prime five, the only prime which is a
+square in the golden world.
+
+25
+00:01:41.152 --> 00:01:46.045
+An experiment with electrons, and at the
+bottom the arithmetic modulo five.

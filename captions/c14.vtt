@@ -1,0 +1,131 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.363
+In the Game of Life there is a small figure
+called the glider. After
+
+2
+00:00:04.363 --> 00:00:07.363
+four steps it is the same figure, moved by one
+square.
+
+3
+00:00:08.063 --> 00:00:11.486
+On a quasicrystal this is impossible. No
+translation preserves the
+
+4
+00:00:11.486 --> 00:00:14.588
+points, so there is no place where the glider
+could go.
+
+5
+00:00:22.933 --> 00:00:26.489
+But a quasicrystal has another symmetry. If we
+enlarge it by the golden
+
+6
+00:00:26.489 --> 00:00:29.594
+number, every old point falls on a point of
+the same set.
+
+7
+00:00:30.294 --> 00:00:33.072
+So we can ask for a different animal. A figure
+that
+
+8
+00:00:33.072 --> 00:00:35.938
+after some steps is equal to itself, but
+larger.
+
+9
+00:00:38.300 --> 00:00:40.911
+We take the points of the decagonal set. Two
+points are
+
+10
+00:00:40.911 --> 00:00:43.901
+neighbours when they are at the smallest
+distance. Each cell is
+
+11
+00:00:43.901 --> 00:00:46.762
+alive or dead, and a rule counts the living
+neighbours.
+
+12
+00:00:47.462 --> 00:00:50.614
+Here is the rule. A cell is born if it has one
+or three
+
+13
+00:00:50.614 --> 00:00:53.499
+living neighbours, and every living cell dies.
+
+14
+00:00:55.833 --> 00:00:58.449
+We start with three cells. After one step they
+
+15
+00:00:58.449 --> 00:01:00.803
+are nine, after two steps nine again.
+
+16
+00:01:01.503 --> 00:01:04.891
+At the third step there are three cells. They
+form the same
+
+17
+00:01:04.891 --> 00:01:08.357
+triangle, and it is larger exactly by the
+golden number.
+
+18
+00:01:10.700 --> 00:01:15.316
+What happens if we go on? One would like to
+see it grow again, and again.
+
+19
+00:01:16.016 --> 00:01:18.425
+It does not. At the fourth step the first
+
+20
+00:01:18.425 --> 00:01:21.084
+triangle comes back. The figure breathes.
+
+21
+00:01:23.433 --> 00:01:26.583
+The reason is in the map of the contacts. At
+the smallest distance
+
+22
+00:01:26.583 --> 00:01:29.589
+the points are not all connected. Around the
+centre there is an
+
+23
+00:01:29.589 --> 00:01:32.320
+island of twenty points, and the figure lives
+there.
+
+24
+00:01:33.020 --> 00:01:36.167
+On a finite island every history must repeat
+itself. This is a
+
+25
+00:01:36.167 --> 00:01:38.854
+theorem, and it has nothing to do with the
+rule.
+
+26
+00:01:41.200 --> 00:01:44.602
+To grow forever one needs a longer reach, or a
+different idea. The
+
+27
+00:01:44.602 --> 00:01:47.687
+next chapter has one, with only two signals
+and a wall.
