@@ -1,0 +1,566 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.377
+Prendiamo due tabelle quadrate di numeri, e
+moltiplichiamole nei due ordini. In
+
+2
+00:00:05.377 --> 00:00:10.104
+generale i risultati sono diversi. Facciamo la
+media, e l'ordine non conta più.
+
+3
+00:00:11.354 --> 00:00:15.909
+Questa media si chiama prodotto di Jordan. Fu
+inventata per descrivere le misure
+
+4
+00:00:15.909 --> 00:00:19.974
+in meccanica quantistica, e contiene un
+innocente fattore un mezzo.
+
+5
+00:00:21.224 --> 00:00:24.747
+Con i numeri ordinari nessuno ci fa caso. Con
+gli interi
+
+6
+00:00:24.747 --> 00:00:27.827
+aurei, quel fattore un mezzo rompe le regole.
+
+7
+00:00:37.167 --> 00:00:40.953
+Questo è l'ultimo di cinque film sugli
+articoli dedicati agli interi non
+
+8
+00:00:40.953 --> 00:00:45.147
+cristallografici. Useremo gli ottonioni aurei,
+che sono coppie di icosiani.
+
+9
+00:00:46.397 --> 00:00:48.767
+E saliremo da ventisette dimensioni a
+
+10
+00:00:48.767 --> 00:00:51.835
+centotrentatré, e poi a duecentoquarantotto.
+
+11
+00:00:54.200 --> 00:00:57.747
+Il prodotto di Jordan ha una strana proprietà.
+L'ordine dei
+
+12
+00:00:57.747 --> 00:01:01.243
+fattori non conta, ma la posizione delle
+parentesi sì.
+
+13
+00:01:02.493 --> 00:01:06.330
+Resta una regola più debole, l'identità di
+Jordan. Nel 1934
+
+14
+00:01:06.330 --> 00:01:10.037
+Jordan, von Neumann e Wigner trovarono tutti i
+sistemi di
+
+15
+00:01:10.037 --> 00:01:13.214
+questo tipo utili alla meccanica quantistica.
+
+16
+00:01:14.464 --> 00:01:17.316
+Trovarono alcune famiglie infinite, e una sola
+
+17
+00:01:17.316 --> 00:01:19.861
+eccezione, con ventisette dimensioni.
+
+18
+00:01:22.200 --> 00:01:26.346
+Prendiamo tabelle con tre righe e tre colonne.
+Sulla diagonale mettiamo
+
+19
+00:01:26.346 --> 00:01:30.042
+tre interi aurei, e sopra la diagonale tre
+ottonioni aurei.
+
+20
+00:01:31.292 --> 00:01:35.290
+Sotto la diagonale mettiamo le loro immagini
+allo specchio. Sono tre
+
+21
+00:01:35.290 --> 00:01:39.126
+numeri, più tre per otto, quindi ventisette
+coordinate auree.
+
+22
+00:01:40.376 --> 00:01:43.398
+Con gli ottonioni reali questa è l'algebra di
+Albert,
+
+23
+00:01:43.398 --> 00:01:47.298
+un'eccezione famosa. Non appartiene a nessuna
+famiglia infinita.
+
+24
+00:01:49.633 --> 00:01:53.262
+Ora moltiplichiamo i ventisette mattoni a due
+a due, con il
+
+25
+00:01:53.262 --> 00:01:56.833
+fattore un mezzo. I prodotti sono
+settecentoventinove.
+
+26
+00:01:58.083 --> 00:02:00.499
+In cinquecentoquaranta di essi compare un
+
+27
+00:02:00.499 --> 00:02:03.402
+denominatore, e il risultato non è più aureo.
+
+28
+00:02:04.652 --> 00:02:08.749
+I fallimenti seguono uno schema chiaro.
+Novantasei coinvolgono la
+
+29
+00:02:08.749 --> 00:02:12.468
+diagonale, sessanta vengono da coppie nello
+stesso posto, e
+
+30
+00:02:12.468 --> 00:02:15.806
+trecentottantaquattro da coppie in posti
+diversi.
+
+31
+00:02:18.167 --> 00:02:21.502
+Perché il fattore un mezzo fa danni? Prendiamo
+due unità in
+
+32
+00:02:21.502 --> 00:02:25.063
+posti diversi della tabella. Il loro prodotto
+finisce nel terzo
+
+33
+00:02:25.063 --> 00:02:27.856
+posto, e il prodotto di Jordan ne dà la metà.
+
+34
+00:02:29.106 --> 00:02:32.913
+Ma mezza unità non è un ottonione aureo. La
+sua grandezza sarebbe
+
+35
+00:02:32.913 --> 00:02:36.208
+un quarto, e nell'anello una grandezza così
+non c'è.
+
+36
+00:02:38.567 --> 00:02:42.167
+La cura è semplice. Non dividere. Il prodotto
+
+37
+00:02:42.167 --> 00:02:46.737
+raddoppiato, XY + YX, non esce mai dagli
+interi aurei.
+
+38
+00:02:47.987 --> 00:02:52.032
+Quando serve il prodotto vero, si può sempre
+dividere per due alla fine.
+
+39
+00:02:53.282 --> 00:02:57.443
+E il righello di questo spazio è perfetto. La
+tabella dei suoi accoppiamenti ha
+
+40
+00:02:57.443 --> 00:03:01.485
+per determinante una potenza di φ, quindi non
+ha difetti a nessun primo.
+
+41
+00:03:03.833 --> 00:03:07.392
+Ci si può anche chiedere quali copie riscalate
+di questo reticolo
+
+42
+00:03:07.392 --> 00:03:11.060
+siano chiuse rispetto al prodotto vero.
+Moltiplichiamo la diagonale
+
+43
+00:03:11.060 --> 00:03:13.938
+per una potenza di due, e il resto per
+un'altra.
+
+44
+00:03:15.188 --> 00:03:19.381
+L'articolo trova la regione esatta. Entrambi
+gli esponenti devono essere almeno
+
+45
+00:03:19.381 --> 00:03:23.346
+uno, e il primo può essere al massimo il
+doppio del secondo, meno uno.
+
+46
+00:03:25.700 --> 00:03:28.934
+Ogni algebra ha delle simmetrie, le
+trasformazioni che
+
+47
+00:03:28.934 --> 00:03:32.467
+rispettano il suo prodotto. Per l'algebra di
+Albert formano
+
+48
+00:03:32.467 --> 00:03:35.711
+un gruppo di dimensione cinquantadue, chiamato
+F4.
+
+49
+00:03:36.961 --> 00:03:40.197
+Per guardare la versione aurea, il computer
+usa l'aritmetica
+
+50
+00:03:40.197 --> 00:03:43.594
+modulo diciannove, dove il rapporto aureo si
+può sostituire con
+
+51
+00:03:43.594 --> 00:03:46.541
+cinque. Trova esattamente cinquantadue
+dimensioni.
+
+52
+00:03:47.791 --> 00:03:51.337
+Questo è in accordo con F4, ma non è ancora
+una descrizione
+
+53
+00:03:51.337 --> 00:03:55.193
+completa. Manca ancora sapere che cosa succede
+al primo due.
+
+54
+00:03:57.533 --> 00:04:01.816
+C'è un secondo modo di trovare le stesse
+simmetrie. L'algebra di Albert ha una
+
+55
+00:04:01.816 --> 00:04:05.745
+specie di determinante, una formula cubica in
+ventisette variabili.
+
+56
+00:04:06.995 --> 00:04:11.315
+Una trasformazione che conserva sia il
+determinante sia l'identità è una
+
+57
+00:04:11.315 --> 00:04:16.126
+simmetria dell'algebra. L'articolo segue
+entrambe le strade, e le confronta.
+
+58
+00:04:18.467 --> 00:04:22.418
+Da qui parte una strada classica verso
+simmetrie più grandi, trovata
+
+59
+00:04:22.418 --> 00:04:26.486
+da Tits, Kantor e Koecher. Si mette una copia
+dell'algebra a sinistra,
+
+60
+00:04:26.486 --> 00:04:29.758
+una a destra, e in mezzo le applicazioni tra
+le due.
+
+61
+00:04:31.008 --> 00:04:35.195
+Ventisette, più settantanove, più ventisette.
+Il totale è
+
+62
+00:04:35.195 --> 00:04:40.588
+centotrentatré, la dimensione della simmetria
+eccezionale chiamata E7.
+
+63
+00:04:41.838 --> 00:04:45.673
+La regola che lega le tre parti ha un
+denominatore tutto suo. Questa
+
+64
+00:04:45.673 --> 00:04:49.475
+volta è un quarto, e per eliminarlo
+moltiplichiamo per quattro.
+
+65
+00:04:51.833 --> 00:04:55.236
+Pensiamo alle tre parti come a tre piani. Se
+combiniamo due
+
+66
+00:04:55.236 --> 00:04:58.581
+elementi del piano di sopra, otteniamo zero.
+Se combiniamo
+
+67
+00:04:58.581 --> 00:05:02.003
+quello di sopra con quello di sotto, finiamo
+nel mezzo.
+
+68
+00:05:03.253 --> 00:05:07.433
+Il piano di mezzo muove gli altri due. Questo
+semplice schema,
+
+69
+00:05:07.433 --> 00:05:11.257
+meno uno, zero, più uno, regola tutta la
+costruzione.
+
+70
+00:05:13.600 --> 00:05:17.545
+Le simmetrie di tipo E7 esistono in quattro
+versioni reali. Qui ne
+
+71
+00:05:17.545 --> 00:05:21.740
+otteniamo due, una da φ e una dalla sua ombra,
+e risultano uguali.
+
+72
+00:05:22.990 --> 00:05:27.355
+È una delle versioni intermedie, né quella
+compatta né quella split.
+
+73
+00:05:29.700 --> 00:05:34.791
+C'è una tabella che contiene tutto questo, il
+quadrato magico. Lungo i lati mettiamo
+
+74
+00:05:34.791 --> 00:05:39.465
+quattro sistemi di numeri aurei, con una, due,
+quattro e otto coordinate.
+
+75
+00:05:40.715 --> 00:05:43.608
+Sono gli interi aurei, l'anello del decagono,
+
+76
+00:05:43.608 --> 00:05:46.108
+gli icosiani e gli ottonioni aurei.
+
+77
+00:05:47.358 --> 00:05:52.727
+Ogni casella della tabella è una simmetria. Le
+dimensioni vanno da tre a
+
+78
+00:05:52.727 --> 00:05:57.898
+duecentoquarantotto, e nell'ultima riga si
+legge F4, E6, E7 ed E8.
+
+79
+00:06:00.233 --> 00:06:04.570
+La magia sta nella riflessione. Le righe e le
+colonne sono costruite con ruoli
+
+80
+00:06:04.570 --> 00:06:08.378
+diversi, eppure la tabella è simmetrica
+rispetto alla diagonale.
+
+81
+00:06:09.628 --> 00:06:14.109
+Anche qui entra l'algebra di Albert. Senza
+l'identità ha ventisei dimensioni,
+
+82
+00:06:14.109 --> 00:06:18.084
+e cinquantadue più ventisei fa settantotto, la
+dimensione di E6.
+
+83
+00:06:20.433 --> 00:06:23.598
+E i denominatori? Nella prima riga non ce ne
+sono. In
+
+84
+00:06:23.598 --> 00:06:26.833
+tutte le altre caselle l'unico denominatore è
+due.
+
+85
+00:06:28.083 --> 00:06:31.284
+Quindi il guaio non cresce mai. Un solo primo,
+il
+
+86
+00:06:31.284 --> 00:06:33.885
+numero due, è responsabile di tutto.
+
+87
+00:06:36.233 --> 00:06:39.902
+C'è una seconda strada, e parte da un
+quasicristallo. Prendiamo la
+
+88
+00:06:39.902 --> 00:06:43.598
+catena aurea di passi lunghi e corti, quella
+dell'ultimo film.
+
+89
+00:06:44.848 --> 00:06:48.178
+Lasciamo saltare una particella da un punto
+all'altro, ma
+
+90
+00:06:48.178 --> 00:06:51.567
+solo fino a una certa distanza. I salti
+possibili generano
+
+91
+00:06:51.567 --> 00:06:54.446
+un'algebra, e l'algebra genera una simmetria.
+
+92
+00:06:56.800 --> 00:07:00.728
+Nella catena, ogni punto ha un passo corto
+almeno da un lato, oppure
+
+93
+00:07:00.728 --> 00:07:04.502
+sta tra due passi lunghi. Due passi corti non
+si toccano mai.
+
+94
+00:07:05.752 --> 00:07:09.671
+Così, con una portata piccola, i punti si
+raggruppano in coppie
+
+95
+00:07:09.671 --> 00:07:13.155
+e in punti singoli. Ogni gruppo è una piccola
+isola.
+
+96
+00:07:15.500 --> 00:07:19.518
+Se la portata è compresa tra uno e φ, è
+permesso solo il passo corto. La
+
+97
+00:07:19.518 --> 00:07:23.730
+simmetria ha dimensione tredici, per una
+catena di qualsiasi lunghezza.
+
+98
+00:07:24.980 --> 00:07:28.763
+Quando la portata arriva a φ, si apre il passo
+lungo, e tutto diventa
+
+99
+00:07:28.763 --> 00:07:32.960
+connesso. Ora la simmetria cresce con il
+numero dei punti, senza limite.
+
+100
+00:07:34.210 --> 00:07:37.419
+La soglia tra i due regimi è proprio il
+rapporto aureo.
+
+101
+00:07:39.767 --> 00:07:43.583
+Ecco un esempio. Con quindici punti e una
+portata grande, la
+
+102
+00:07:43.583 --> 00:07:47.331
+simmetria ha già dimensione
+quattrocentosessantacinque.
+
+103
+00:07:48.581 --> 00:07:52.196
+Con la portata piccola, resta tredici. Le
+isole sono
+
+104
+00:07:52.196 --> 00:07:55.504
+tante, ma sono tutte copie delle stesse due.
+
+105
+00:07:57.867 --> 00:08:02.466
+Un avvertimento viene dallo stesso articolo.
+Verrebbe da moltiplicare due punti
+
+106
+00:08:02.466 --> 00:08:06.967
+della catena sommandoli, ogni volta che la
+somma sta ancora nella catena.
+
+107
+00:08:08.217 --> 00:08:13.204
+Quel prodotto non soddisfa la regola di
+Jordan. Bastano tre punti per violarla.
+
+108
+00:08:15.567 --> 00:08:21.700
+L'algebra di Albert, F4, E7, E8 e il quadrato
+magico sono classici.
+
+109
+00:08:22.950 --> 00:08:27.067
+Gli articoli seguono i denominatori attraverso
+l'aritmetica aurea. Prima
+
+110
+00:08:27.067 --> 00:08:30.861
+un due, poi un quattro, e nel quadrato magico
+di nuovo un due.
+
+111
+00:08:32.111 --> 00:08:35.469
+Il quadro completo al primo due, le radici
+della E8
+
+112
+00:08:35.469 --> 00:08:38.879
+aurea, e i disegni nel piano sono ancora
+aperti.
+
+113
+00:08:41.233 --> 00:08:45.670
+Siamo partiti dalla simmetria del pentagono,
+che nessun cristallo può avere.
+
+114
+00:08:45.670 --> 00:08:50.181
+Finiamo con la più grande simmetria
+eccezionale, scritta in interi aurei.
+
+115
+00:08:51.431 --> 00:08:55.170
+Lungo la strada, un'idea è tornata più volte.
+Un numero aureo
+
+116
+00:08:55.170 --> 00:08:58.730
+non è mai solo, è sempre accompagnato dalla
+sua ombra.

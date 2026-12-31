@@ -1,0 +1,628 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.434
+Duecentoquaranta. È il numero di punti della
+stella più
+
+2
+00:00:04.434 --> 00:00:08.669
+simmetrica dello spazio a otto dimensioni,
+quella chiamata E8.
+
+3
+00:00:09.919 --> 00:00:13.960
+C'è un secondo modo di arrivare a
+duecentoquaranta. Prendiamo il
+
+4
+00:00:13.960 --> 00:00:17.810
+600-celle, con i suoi centoventi vertici, e
+usiamone due.
+
+5
+00:00:19.060 --> 00:00:23.003
+Il conto è lo stesso, ma le due stelle sono
+molto diverse. E
+
+6
+00:00:23.003 --> 00:00:26.474
+la seconda, come vedremo, si rifiuta di
+crescere.
+
+7
+00:00:35.833 --> 00:00:39.255
+Questo è il secondo film sugli articoli
+dedicati agli interi
+
+8
+00:00:39.255 --> 00:00:42.619
+non cristallografici. L'ultima volta abbiamo
+incontrato gli
+
+9
+00:00:42.619 --> 00:00:45.207
+icosiani, un anello con centoventi unità.
+
+10
+00:00:46.457 --> 00:00:49.931
+Oggi li raddoppiamo. Poi ci chiediamo se il
+risultato si possa
+
+11
+00:00:49.931 --> 00:00:53.656
+ingrandire, e troviamo una breve dimostrazione
+che non si può.
+
+12
+00:00:56.000 --> 00:00:58.809
+Ogni volta che raddoppiamo il numero delle
+coordinate,
+
+13
+00:00:58.809 --> 00:01:01.929
+paghiamo con una regola dell'aritmetica.
+Passando dai numeri
+
+14
+00:01:01.929 --> 00:01:04.780
+reali ai complessi, perdiamo l'ordine sulla
+retta.
+
+15
+00:01:06.030 --> 00:01:09.152
+Passando dai complessi ai quaternioni,
+comincia a contare
+
+16
+00:01:09.152 --> 00:01:12.493
+l'ordine dei fattori. Se giriamo un libro
+intorno a due assi,
+
+17
+00:01:12.493 --> 00:01:15.427
+la posizione finale dipende da quale viene
+prima.
+
+18
+00:01:16.677 --> 00:01:19.105
+E passando dai quaternioni agli ottonioni,
+
+19
+00:01:19.105 --> 00:01:21.956
+perdiamo la libertà di spostare le parentesi.
+
+20
+00:01:24.300 --> 00:01:27.499
+Ciò che sopravvive a tutte queste perdite è la
+grandezza. La
+
+21
+00:01:27.499 --> 00:01:30.698
+grandezza di un prodotto è il prodotto delle
+grandezze, ed è
+
+22
+00:01:30.698 --> 00:01:33.080
+questo che rende possibile la divisione.
+
+23
+00:01:34.330 --> 00:01:38.281
+Hurwitz dimostrò che può succedere solo con
+una, due, quattro o
+
+24
+00:01:38.281 --> 00:01:42.106
+otto coordinate. Gli ottonioni sono la fine
+della strada.
+
+25
+00:01:44.467 --> 00:01:48.034
+La ricetta è di Cayley e Dickson. Prendiamo
+una nuova unità il
+
+26
+00:01:48.034 --> 00:01:51.660
+cui quadrato è meno uno, e consideriamo coppie
+di icosiani, uno
+
+27
+00:01:51.660 --> 00:01:54.557
+da solo e uno moltiplicato per la nuova unità.
+
+28
+00:01:55.807 --> 00:01:59.379
+Il prodotto segue una regola fissa, con due
+coniugazioni nei posti
+
+29
+00:01:59.379 --> 00:02:03.147
+giusti. Se partiamo da icosiani, anche i
+risultati sono icosiani.
+
+30
+00:02:04.397 --> 00:02:07.702
+Abbiamo così un anello di ottonioni aurei.
+Servono otto
+
+31
+00:02:07.702 --> 00:02:11.257
+mattoni sugli interi aurei, quattro per
+ciascuna copia.
+
+32
+00:02:13.600 --> 00:02:17.065
+Quali ottonioni aurei hanno grandezza uno? La
+grandezza di
+
+33
+00:02:17.065 --> 00:02:20.531
+una coppia è la somma delle due grandezze, e
+le sole somme
+
+34
+00:02:20.531 --> 00:02:23.409
+possibili sono uno più zero, e zero più uno.
+
+35
+00:02:24.659 --> 00:02:27.925
+Quindi uno dei due icosiani è un'unità, e
+l'altro è
+
+36
+00:02:27.925 --> 00:02:30.672
+zero. In tutto fa due volte centoventi.
+
+37
+00:02:31.922 --> 00:02:36.022
+Sono due copie del 600-celle, in due spazi
+perpendicolari a quattro
+
+38
+00:02:36.022 --> 00:02:39.760
+dimensioni. Nessuno specchio della stella le
+mescola mai.
+
+39
+00:02:42.100 --> 00:02:46.759
+Gli ottonioni hanno sette unità immaginarie, e
+questo piccolo schema, il piano di
+
+40
+00:02:46.759 --> 00:02:51.208
+Fano, ci dice come moltiplicarle. Ogni linea è
+una copia dei quaternioni.
+
+41
+00:02:52.458 --> 00:02:56.891
+Su una linea le parentesi non contano.
+Prendiamo invece tre unità che non
+
+42
+00:02:56.891 --> 00:03:00.967
+stanno su una linea, spostiamo le parentesi, e
+il segno cambia.
+
+43
+00:03:03.333 --> 00:03:07.577
+Lo stesso accade nell'anello aureo. Prendiamo
+i, j e la nuova unità.
+
+44
+00:03:07.577 --> 00:03:11.509
+Moltiplichiamo con le parentesi a sinistra, e
+poi a destra.
+
+45
+00:03:12.759 --> 00:03:16.630
+I due risultati sono opposti. La loro
+differenza è due volte k per la
+
+46
+00:03:16.630 --> 00:03:20.078
+nuova unità, quindi le parentesi non si
+possono ignorare.
+
+47
+00:03:21.328 --> 00:03:25.158
+Dentro la prima copia non succede niente,
+perché i quaternioni sono
+
+48
+00:03:25.158 --> 00:03:29.409
+associativi. I guai cominciano appena entra in
+gioco la seconda copia.
+
+49
+00:03:31.767 --> 00:03:35.305
+Quanto spesso succede? Uno degli articoli
+propone di misurare la
+
+50
+00:03:35.305 --> 00:03:38.485
+grandezza di questa differenza per le terne di
+unità.
+
+51
+00:03:39.735 --> 00:03:44.882
+Per questo film abbiamo calcolato la tabella
+completa, quasi quattordici milioni
+
+52
+00:03:44.882 --> 00:03:49.635
+di terne. In circa diciannove casi su cento,
+le parentesi non contano.
+
+53
+00:03:50.885 --> 00:03:54.434
+In tutti gli altri casi la differenza ha solo
+otto grandezze
+
+54
+00:03:54.434 --> 00:03:57.405
+possibili, e ognuna di esse è un intero aureo.
+
+55
+00:03:59.767 --> 00:04:04.005
+Ora il confronto con E8. Anche gli interi
+ottonionici classici hanno
+
+56
+00:04:04.005 --> 00:04:08.618
+duecentoquaranta unità, ma lì tutti i punti
+appartengono a una sola stella
+
+57
+00:04:08.618 --> 00:04:09.429
+connessa.
+
+58
+00:04:10.679 --> 00:04:15.392
+È naturale sperare, allora, che il nostro
+anello aureo sia solo una parte di qualcosa
+
+59
+00:04:15.392 --> 00:04:19.690
+di più grande. Forse pochi punti in più
+potrebbero incollare le due metà.
+
+60
+00:04:20.940 --> 00:04:25.218
+È già successo. I quaternioni a coordinate
+intere hanno soltanto otto unità.
+
+61
+00:04:25.218 --> 00:04:29.240
+Hurwitz aggiunse i punti con quattro metà, e
+arrivò a ventiquattro.
+
+62
+00:04:31.600 --> 00:04:34.394
+Perché in quel caso c'era posto? Le otto unità
+
+63
+00:04:34.394 --> 00:04:37.862
+dell'anello piccolo lasciano dei buchi troppo
+grandi.
+
+64
+00:04:39.112 --> 00:04:43.306
+Il centro di un cubo a quattro dimensioni sta
+a distanza uno dai vertici. Può
+
+65
+00:04:43.306 --> 00:04:47.314
+quindi unirsi alle unità, senza avvicinarsi
+troppo a nessuna di esse.
+
+66
+00:04:49.667 --> 00:04:54.642
+Per mettere alla prova questa speranza serve
+uno strumento, il duale. Prendiamo tutti
+
+67
+00:04:54.642 --> 00:04:59.107
+i punti il cui accoppiamento con ogni
+ottonione aureo è un intero aureo.
+
+68
+00:05:00.357 --> 00:05:03.991
+Ogni anello più grande dello stesso tipo deve
+stare dentro il duale,
+
+69
+00:05:03.991 --> 00:05:07.554
+perché i suoi punti devono accoppiarsi bene
+con quelli vecchi.
+
+70
+00:05:08.804 --> 00:05:12.455
+Allora calcoliamolo. La tabella di tutti gli
+accoppiamenti ha un
+
+71
+00:05:12.455 --> 00:05:15.842
+determinante, e qui il determinante è una
+potenza di φ.
+
+72
+00:05:18.200 --> 00:05:21.438
+Ecco il duale in un caso che possiamo
+disegnare. Prendiamo la
+
+73
+00:05:21.438 --> 00:05:24.941
+griglia dei triangoli equilateri, e scegliamo
+l'unità di lunghezza
+
+74
+00:05:24.941 --> 00:05:27.845
+in modo che il passo più corto abbia quadrato
+due.
+
+75
+00:05:29.095 --> 00:05:32.920
+I punti che si accoppiano con essa in numeri
+interi formano una griglia di
+
+76
+00:05:32.920 --> 00:05:37.254
+triangoli più fine. A meno dei passi della
+vecchia griglia, sono di tre specie.
+
+77
+00:05:38.504 --> 00:05:42.241
+Qui dunque un po' di posto c'è, e il
+determinante lo
+
+78
+00:05:42.241 --> 00:05:45.798
+misura. Per i triangoli è tre, e per E8 è uno.
+
+79
+00:05:48.133 --> 00:05:51.498
+Una potenza di φ è un'unità, quindi non può
+comparire
+
+80
+00:05:51.498 --> 00:05:54.542
+niente di nuovo. Il duale è l'anello stesso.
+
+81
+00:05:55.792 --> 00:06:00.151
+Ecco tutto il ragionamento in un'immagine. Un
+anello più grande dovrebbe stare
+
+82
+00:06:00.151 --> 00:06:03.978
+tra l'anello e il suo duale, e tra i due non
+c'è nessuno spazio.
+
+83
+00:06:05.228 --> 00:06:09.046
+Gli ottonioni aurei sono già grandi quanto
+possono essere. In questa forma
+
+84
+00:06:09.046 --> 00:06:12.443
+stretta, il sogno di una stella aurea più
+grande finisce qui.
+
+85
+00:06:14.800 --> 00:06:18.678
+Confrontiamo con Hurwitz. Per i quaternioni a
+coordinate intere
+
+86
+00:06:18.678 --> 00:06:22.130
+lo stesso determinante è sedici, una potenza
+di due.
+
+87
+00:06:23.380 --> 00:06:27.663
+Quindi al primo due c'era posto, e i
+semi-interi lo hanno riempito. Nel caso
+
+88
+00:06:27.663 --> 00:06:31.520
+aureo il determinante è φ alla quarta, e
+nessun primo lo divide.
+
+89
+00:06:33.867 --> 00:06:37.891
+Una ricerca al computer è d'accordo. I punti
+nuovi avrebbero bisogno di
+
+90
+00:06:37.891 --> 00:06:42.108
+denominatori, e i denominatori si possono
+provare un primo alla volta.
+
+91
+00:06:43.358 --> 00:06:46.949
+Al primo due ci sono più di ventunomila
+direzioni da provare. Al
+
+92
+00:06:46.949 --> 00:06:50.397
+primo che sta sopra il cinque ce ne sono quasi
+centomila.
+
+93
+00:06:51.647 --> 00:06:54.211
+Nessuna di esse dà un anello più grande.
+
+94
+00:06:56.567 --> 00:06:59.739
+Possiamo allentare le regole? Lasciamo che gli
+accoppiamenti
+
+95
+00:06:59.739 --> 00:07:03.018
+escano dagli interi aurei, e chiediamo solo
+che le loro tracce
+
+96
+00:07:03.018 --> 00:07:06.123
+siano intere. La traccia è un numero più la
+sua ombra.
+
+97
+00:07:07.373 --> 00:07:11.622
+Con questa regola più debole il posto ritorna.
+Tra l'anello e il suo nuovo
+
+98
+00:07:11.622 --> 00:07:15.488
+duale ci sono cinque all'ottava classi, quasi
+quattrocentomila.
+
+99
+00:07:16.738 --> 00:07:19.598
+Formano uno spazio con otto direzioni, dove si
+
+100
+00:07:19.598 --> 00:07:22.334
+conta come su un orologio di cinque ore.
+
+101
+00:07:24.700 --> 00:07:27.472
+Da dove viene il cinque? La radice quadrata di
+
+102
+00:07:27.472 --> 00:07:30.373
+cinque è la differenza tra φ e la sua ombra.
+
+103
+00:07:31.623 --> 00:07:35.634
+Quando sostituiamo un numero aureo con la sua
+traccia, questa differenza
+
+104
+00:07:35.634 --> 00:07:39.505
+entra nel conto, una volta per ognuna delle
+otto direzioni auree.
+
+105
+00:07:41.867 --> 00:07:45.985
+Per incollare, possiamo usare solo le
+direzioni che su
+
+106
+00:07:45.985 --> 00:07:50.049
+questo orologio hanno grandezza zero. Sono 19
+656.
+
+107
+00:07:51.299 --> 00:07:54.817
+Ma i punti nuovi devono sopravvivere anche
+alla moltiplicazione.
+
+108
+00:07:54.817 --> 00:07:58.390
+Prendiamo una di queste direzioni,
+moltiplichiamola per i mattoni
+
+109
+00:07:58.390 --> 00:08:01.113
+da entrambi i lati, e guardiamola espandersi.
+
+110
+00:08:02.363 --> 00:08:06.332
+Riempie sempre tutto lo spazio, comprese le
+direzioni di grandezza
+
+111
+00:08:06.332 --> 00:08:09.888
+diversa da zero. Quindi nessun incollamento
+sopravvive.
+
+112
+00:08:12.233 --> 00:08:15.393
+Un'altra idea naturale è prendere la metà
+della somma tra un
+
+113
+00:08:15.393 --> 00:08:18.276
+punto della prima stella e un punto della
+seconda.
+
+114
+00:08:19.526 --> 00:08:24.191
+Le coppie di questo tipo sono 14 400.
+Moltiplichiamone una qualsiasi
+
+115
+00:08:24.191 --> 00:08:28.557
+per il rapporto aureo, e la regola più debole
+è già violata.
+
+116
+00:08:30.900 --> 00:08:34.887
+Che altro si potrebbe tentare? Invece di una
+nuova unità con quadrato meno
+
+117
+00:08:34.887 --> 00:08:38.855
+uno, si potrebbe scegliere per il suo quadrato
+un altro numero aureo.
+
+118
+00:08:40.105 --> 00:08:43.613
+Oppure si potrebbe sostituire l'anello con un
+vicino, un anello
+
+119
+00:08:43.613 --> 00:08:46.871
+diverso che ha in comune con lui gran parte
+dei punti.
+
+120
+00:08:48.121 --> 00:08:52.637
+Uno degli articoli disegna la mappa di queste
+ricerche, ed elenca le prove che un
+
+121
+00:08:52.637 --> 00:08:56.901
+candidato deve superare. Le ricerche vere e
+proprie sono ancora da fare.
+
+122
+00:08:59.267 --> 00:09:02.830
+Ricapitoliamo. È dimostrato che l'anello
+stretto è massimale,
+
+123
+00:09:02.830 --> 00:09:05.826
+e che il primo strato più debole non dà
+niente.
+
+124
+00:09:07.076 --> 00:09:10.754
+La tabella delle parentesi è un calcolo fatto
+per questo film.
+
+125
+00:09:12.004 --> 00:09:16.448
+Gli anelli ritorti, i vicini e gli strati
+superiori sono ancora aperti.
+
+126
+00:09:18.800 --> 00:09:23.295
+Due stelle, duecentoquaranta punti, e nessun
+posto per uno in più. A
+
+127
+00:09:23.295 --> 00:09:27.379
+volte, in matematica, la risposta che insegna
+di più è no.
+
+128
+00:09:28.629 --> 00:09:32.944
+La prossima volta smettiamo di chiederci
+quanto possa essere grande l'anello,
+
+129
+00:09:32.944 --> 00:09:36.837
+e cominciamo a contare. Quanti icosiani hanno
+una data grandezza?

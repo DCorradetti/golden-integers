@@ -1,0 +1,586 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.631
+Nel 1982 Dan Shechtman mandò un fascio di
+elettroni attraverso un pezzo
+
+2
+00:00:05.631 --> 00:00:10.013
+di metallo, e vide dieci macchie luminose
+disposte in cerchio.
+
+3
+00:00:11.263 --> 00:00:15.332
+Dieci macchie significano una simmetria che
+nessun cristallo può avere.
+
+4
+00:00:15.332 --> 00:00:18.907
+Eppure macchie così nitide significano un
+ordine perfetto.
+
+5
+00:00:20.157 --> 00:00:24.415
+Dunque esiste un ordine senza ripetizione. Da
+dove viene? Da un reticolo
+
+6
+00:00:24.415 --> 00:00:28.332
+regolare con più dimensioni, di cui vediamo
+soltanto un'ombra.
+
+7
+00:00:37.667 --> 00:00:41.478
+Questo è il quarto film sugli articoli
+dedicati agli interi non
+
+8
+00:00:41.478 --> 00:00:45.722
+cristallografici. Conosciamo già gli interi
+aurei e le loro ombre.
+
+9
+00:00:46.972 --> 00:00:50.597
+Oggi sono le ombre a fare tutto il lavoro.
+Cominciamo su una
+
+10
+00:00:50.597 --> 00:00:54.170
+retta, passiamo al piano, e finiamo in otto
+dimensioni.
+
+11
+00:00:56.533 --> 00:01:00.515
+Ecco gli interi aurei, ognuno messo al suo
+valore, e all'altezza
+
+12
+00:01:00.515 --> 00:01:03.938
+della sua ombra. L'immagine è una griglia
+regolare.
+
+13
+00:01:05.188 --> 00:01:09.224
+Teniamo solo i punti dentro una striscia
+orizzontale, e facciamoli cadere
+
+14
+00:01:09.224 --> 00:01:12.957
+sulla retta. Otteniamo una successione di
+passi lunghi e corti.
+
+15
+00:01:14.207 --> 00:01:18.303
+Il passo lungo è φ volte quello corto. La
+successione non si ripete
+
+16
+00:01:18.303 --> 00:01:21.915
+mai, eppure è completamente determinata dalla
+striscia.
+
+17
+00:01:24.267 --> 00:01:27.443
+Guardiamo l'ordine dei passi. Due corti non
+stanno mai
+
+18
+00:01:27.443 --> 00:01:30.517
+vicini, e non ce ne sono mai tre lunghi di
+fila.
+
+19
+00:01:31.767 --> 00:01:34.963
+Se li contiamo su un tratto lungo, il rapporto
+tra passi
+
+20
+00:01:34.963 --> 00:01:38.123
+lunghi e passi corti si avvicina sempre di più
+a φ.
+
+21
+00:01:40.467 --> 00:01:44.518
+Moltiplichiamo ogni punto per il rapporto
+aureo. La direzione orizzontale si
+
+22
+00:01:44.518 --> 00:01:48.767
+allunga, mentre l'ombra si accorcia dello
+stesso fattore e cambia di segno.
+
+23
+00:01:50.017 --> 00:01:53.552
+Così i punti della striscia cadono dentro la
+striscia. Il
+
+24
+00:01:53.552 --> 00:01:56.780
+disegno ingrandito sta dentro il disegno
+stesso.
+
+25
+00:01:59.133 --> 00:02:01.830
+Nel piano la stessa idea usa le radici quinte
+
+26
+00:02:01.830 --> 00:02:04.838
+dell'unità, cinque frecce la cui somma è zero.
+
+27
+00:02:06.088 --> 00:02:09.503
+Con coefficienti interi raggiungono una fitta
+nuvola di punti.
+
+28
+00:02:09.503 --> 00:02:12.918
+Ma ogni punto ha un'ombra. Per trovarla,
+mandiamo ogni freccia
+
+29
+00:02:12.918 --> 00:02:15.371
+in quella che sta al doppio dell'angolo.
+
+30
+00:02:16.621 --> 00:02:19.417
+Teniamo i punti la cui ombra cade nella
+finestra
+
+31
+00:02:19.417 --> 00:02:22.346
+giusta, e compare la tassellazione di Penrose.
+
+32
+00:02:24.700 --> 00:02:28.980
+In questa immagine è nascosto un orologio di
+cinque ore. Contiamo i passi
+
+33
+00:02:28.980 --> 00:02:32.747
+lungo le cinque frecce, e prendiamo il totale
+modulo cinque.
+
+34
+00:02:33.997 --> 00:02:38.168
+De Bruijn notò che i vertici di una
+tassellazione di Penrose mostrano solo quattro
+
+35
+00:02:38.168 --> 00:02:41.977
+delle cinque ore, e che ogni ora ha per
+finestra un proprio pentagono.
+
+36
+00:02:44.333 --> 00:02:48.019
+L'ora zero non compare mai. Le ore uno e
+quattro usano un
+
+37
+00:02:48.019 --> 00:02:52.278
+pentagono piccolo, e le ore due e tre ne usano
+uno più grande.
+
+38
+00:02:53.528 --> 00:02:57.487
+Il rapporto tra le due misure è di nuovo il
+rapporto aureo. Così l'ombra
+
+39
+00:02:57.487 --> 00:03:01.367
+ricorda esattamente da quale vertice della
+tassellazione proviene.
+
+40
+00:03:03.700 --> 00:03:06.842
+Da dove viene l'orologio? Dietro la
+tassellazione c'è un
+
+41
+00:03:06.842 --> 00:03:10.378
+reticolo a quattro dimensioni. Confrontiamolo
+con il suo duale,
+
+42
+00:03:10.378 --> 00:03:13.546
+i punti che si accoppiano con esso in numeri
+interi.
+
+43
+00:03:14.796 --> 00:03:17.757
+Il duale è un po' più grande, e la differenza
+tra i due
+
+44
+00:03:17.757 --> 00:03:20.376
+è esattamente questo orologio di cinque ore.
+
+45
+00:03:21.626 --> 00:03:24.343
+Ingrandiamo l'immagine secondo il rapporto
+aureo,
+
+46
+00:03:24.343 --> 00:03:26.700
+e ogni ora viene moltiplicata per tre.
+
+47
+00:03:29.067 --> 00:03:32.778
+Partiamo dall'ora uno. Ingrandiamo, e diventa
+l'ora tre.
+
+48
+00:03:32.778 --> 00:03:36.739
+Ingrandiamo ancora, e su questo orologio nove
+è quattro.
+
+49
+00:03:37.989 --> 00:03:40.788
+Poi dodici è due, e sei è uno. Dopo quattro
+
+50
+00:03:40.788 --> 00:03:44.097
+ingrandimenti, ogni ora è tornata al suo
+posto.
+
+51
+00:03:46.433 --> 00:03:50.490
+Il duale ha un significato fisico. Sommiamo le
+onde diffuse da tutti
+
+52
+00:03:50.490 --> 00:03:54.141
+i punti della tassellazione. Quasi ovunque si
+cancellano.
+
+53
+00:03:55.391 --> 00:03:59.967
+Ma nei punti segnati dal reticolo duale si
+rafforzano. Questa immagine è calcolata
+
+54
+00:03:59.967 --> 00:04:04.011
+da poche migliaia di punti, e le dieci macchie
+luminose ci sono già.
+
+55
+00:04:06.367 --> 00:04:09.953
+Ora la stessa domanda in otto dimensioni, con
+gli icosiani, i
+
+56
+00:04:09.953 --> 00:04:13.422
+quaternioni aurei del primo film. Il loro
+duale è lo stesso
+
+57
+00:04:13.422 --> 00:04:16.612
+reticolo, diviso per la radice quadrata di
+cinque.
+
+58
+00:04:17.862 --> 00:04:22.879
+Questa volta la differenza ha
+seicentoventicinque classi. Non formano più un
+orologio,
+
+59
+00:04:22.879 --> 00:04:27.330
+ma un insieme di piccole tabelle, due per due,
+con numeri modulo cinque.
+
+60
+00:04:28.580 --> 00:04:31.149
+E le centoventi unità degli icosiani diventano
+
+61
+00:04:31.149 --> 00:04:33.857
+esattamente le tabelle con determinante uno.
+
+62
+00:04:36.200 --> 00:04:40.318
+Possiamo verificare i numeri a mano. Per la
+prima colonna di una di queste
+
+63
+00:04:40.318 --> 00:04:44.352
+tabelle serve una coppia diversa da zero, e ce
+ne sono ventiquattro.
+
+64
+00:04:45.602 --> 00:04:49.517
+Poi il determinante fissa una coordinata della
+seconda colonna, e
+
+65
+00:04:49.517 --> 00:04:53.440
+lascia libera l'altra. Ventiquattro per cinque
+fa centoventi.
+
+66
+00:04:55.800 --> 00:04:59.908
+Lasciamo che le unità moltiplichino queste
+tabelle da entrambi i lati. Le
+
+67
+00:04:59.908 --> 00:05:03.760
+seicentoventicinque classi si dividono in sei
+famiglie soltanto.
+
+68
+00:05:05.010 --> 00:05:08.519
+C'è lo zero da solo, poi centoquarantaquattro
+tabelle con
+
+69
+00:05:08.519 --> 00:05:12.217
+determinante zero, e poi quattro famiglie da
+centoventi.
+
+70
+00:05:13.467 --> 00:05:17.152
+Per Penrose c'erano quattro ore oltre allo
+zero, qui ci sono
+
+71
+00:05:17.152 --> 00:05:21.026
+cinque famiglie. È la stessa regola, a due
+livelli diversi.
+
+72
+00:05:23.367 --> 00:05:26.882
+Che cosa significa per i materiali veri?
+Prendiamo le unità
+
+73
+00:05:26.882 --> 00:05:30.230
+degli icosiani, e dimentichiamo la coordinata
+reale.
+
+74
+00:05:31.480 --> 00:05:35.144
+Tra i punti che restano ci sono i dodici
+vertici di un icosaedro,
+
+75
+00:05:35.144 --> 00:05:38.324
+le direzioni che si vedono nelle leghe
+icosaedriche.
+
+76
+00:05:39.574 --> 00:05:42.636
+Le etichette delle macchie portano la memoria
+del primo
+
+77
+00:05:42.636 --> 00:05:45.641
+cinque. Gli articoli conservano questa memoria
+in modo
+
+78
+00:05:45.641 --> 00:05:48.674
+esatto, con numeri interi e nessun
+arrotondamento.
+
+79
+00:05:51.033 --> 00:05:55.187
+Viene la tentazione di sostituire questo
+reticolo con il più famoso
+
+80
+00:05:55.187 --> 00:05:59.094
+E8, che ha gli stessi punti. Ma E8 è il duale
+di sé stesso.
+
+81
+00:06:00.344 --> 00:06:05.146
+Con quella scelta le seicentoventicinque
+classi si riducono a una, e le etichette
+
+82
+00:06:05.146 --> 00:06:09.604
+vanno perdute. L'ultimo film di questa
+raccolta racconta quella storia.
+
+83
+00:06:11.967 --> 00:06:15.499
+L'ultimo passo è il più strano. Nello
+spaziotempo le distanze
+
+84
+00:06:15.499 --> 00:06:18.974
+possono essere positive o negative. Boyle e
+Mygdalas si sono
+
+85
+00:06:18.974 --> 00:06:21.830
+chiesti se un quasicristallo possa vivere lì.
+
+86
+00:06:23.080 --> 00:06:27.659
+Uno degli articoli prende gli ottonioni aurei,
+con sedici coordinate intere, e dà
+
+87
+00:06:27.659 --> 00:06:32.205
+loro una nuova grandezza. Di quella vecchia
+tiene solo il coefficiente di φ.
+
+88
+00:06:33.455 --> 00:06:37.406
+Questa nuova grandezza può essere positiva o
+negativa. Ci sono
+
+89
+00:06:37.406 --> 00:06:40.842
+otto direzioni del primo tipo, e otto del
+secondo.
+
+90
+00:06:43.200 --> 00:06:47.429
+Ecco l'esempio più piccolo, in due dimensioni.
+Prendiamo un intero aureo,
+
+91
+00:06:47.429 --> 00:06:51.155
+eleviamolo al quadrato, e teniamo solo il
+coefficiente di φ.
+
+92
+00:06:52.405 --> 00:06:56.588
+Il risultato è positivo in due regioni opposte
+del piano, e negativo nelle
+
+93
+00:06:56.588 --> 00:07:00.568
+altre due. Tra le une e le altre ci sono due
+rette dove vale zero.
+
+94
+00:07:01.818 --> 00:07:05.664
+Nello spaziotempo le rette di questo tipo sono
+i cammini della luce.
+
+95
+00:07:08.000 --> 00:07:12.135
+La moltiplicazione per φ allunga le direzioni
+positive, e accorcia quelle
+
+96
+00:07:12.135 --> 00:07:16.066
+negative. È lo stesso movimento che abbiamo
+visto nella striscia.
+
+97
+00:07:17.316 --> 00:07:20.043
+Così un taglio attraverso questo spazio dà un
+
+98
+00:07:20.043 --> 00:07:22.959
+disegno che si può di nuovo ingrandire di φ.
+
+99
+00:07:24.209 --> 00:07:27.601
+Ma la parte visibile è ancora spazio
+ordinario. Per una
+
+100
+00:07:27.601 --> 00:07:30.934
+vera direzione del tempo, serve un altro
+reticolo.
+
+101
+00:07:33.300 --> 00:07:36.961
+Con sedici coordinate succede la stessa cosa.
+Un ottonione aureo e
+
+102
+00:07:36.961 --> 00:07:40.622
+la sua ombra hanno otto direzioni ciascuno, e
+la nuova grandezza è
+
+103
+00:07:40.622 --> 00:07:43.424
+la differenza tra i due, a meno di un fattore.
+
+104
+00:07:44.674 --> 00:07:48.544
+Quindi lo spazio fisico e lo spazio delle
+ombre entrano con segni
+
+105
+00:07:48.544 --> 00:07:52.724
+opposti. È questa la geometria che sta dietro
+all'otto e all'otto.
+
+106
+00:07:55.067 --> 00:07:59.581
+Il candidato naturale ha dieci dimensioni,
+nove di spazio e una di tempo. È
+
+107
+00:07:59.581 --> 00:08:04.345
+costruito con il reticolo degli icosiani e un
+piccolo pezzo di spaziotempo.
+
+108
+00:08:05.595 --> 00:08:08.911
+Gli appunti descrivono il progetto, ma la
+trasformazione aurea che
+
+109
+00:08:08.911 --> 00:08:11.975
+dovrebbe generare il disegno non è stata
+ancora trovata.
+
+110
+00:08:14.333 --> 00:08:16.947
+La striscia, la finestra, l'orologio di de
+
+111
+00:08:16.947 --> 00:08:19.748
+Bruijn e i reticoli stessi sono classici.
+
+112
+00:08:20.998 --> 00:08:24.297
+Gli articoli spiegano entrambi i casi con una
+sola regola. Ciò
+
+113
+00:08:24.297 --> 00:08:27.224
+che separa un reticolo dal suo duale è quello
+che resta
+
+114
+00:08:27.224 --> 00:08:30.241
+dell'anello modulo il primo che sta sopra il
+cinque.
+
+115
+00:08:31.491 --> 00:08:34.231
+Le finestre per il caso degli icosiani e un
+vero
+
+116
+00:08:34.231 --> 00:08:37.050
+esempio nello spaziotempo sono ancora aperti.
+
+117
+00:08:39.400 --> 00:08:43.525
+Un quasicristallo non si ripete mai, perché ne
+vediamo soltanto metà.
+
+118
+00:08:43.525 --> 00:08:47.243
+L'altra metà è l'ombra, e insieme sono in
+ordine perfetto.
+
+119
+00:08:48.493 --> 00:08:52.686
+Nell'ultimo film, i numeri aurei incontrano le
+simmetrie eccezionali,
+
+120
+00:08:52.686 --> 00:08:56.338
+e un semplice fattore un mezzo provoca un
+sacco di guai.

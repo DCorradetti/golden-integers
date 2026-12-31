@@ -1,0 +1,632 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.643
+Copriamo un pavimento con triangoli, quadrati
+o esagoni uguali, e non resta nessun
+
+2
+00:00:05.643 --> 00:00:10.000
+vuoto. Proviamo con i pentagoni regolari, e
+subito si aprono dei buchi.
+
+3
+00:00:11.250 --> 00:00:14.583
+Non è mancanza di fantasia. Nel piano, nessun
+disegno di punti
+
+4
+00:00:14.583 --> 00:00:17.790
+che si ripete può avere una simmetria di
+ordine cinque.
+
+5
+00:00:19.040 --> 00:00:22.288
+Eppure esiste un tipo di numero intero la cui
+forma naturale è
+
+6
+00:00:22.288 --> 00:00:25.420
+proprio un pentagono. Questo film parla di
+quei numeri.
+
+7
+00:00:34.767 --> 00:00:37.473
+Questo è il primo di cinque film su una serie
+di
+
+8
+00:00:37.473 --> 00:00:40.599
+articoli dedicati agli interi non
+cristallografici.
+
+9
+00:00:41.849 --> 00:00:44.785
+Partiamo dai numeri interi di sempre, e ci
+chiediamo che
+
+10
+00:00:44.785 --> 00:00:47.447
+cos'altro meriti di essere chiamato un intero.
+
+11
+00:00:49.800 --> 00:00:53.745
+Su una retta, gli interi hanno due unità, uno
+e meno uno. Sono i
+
+12
+00:00:53.745 --> 00:00:57.509
+numeri per cui si può dividere senza uscire
+dagli interi.
+
+13
+00:00:58.759 --> 00:01:03.077
+Ora disegniamo una griglia quadrata sul piano
+complesso. I suoi punti sono gli
+
+14
+00:01:03.077 --> 00:01:06.925
+interi di Gauss, e hanno quattro unità, i
+vertici di un quadrato.
+
+15
+00:01:08.175 --> 00:01:11.839
+Una griglia di triangoli dà gli interi di
+Eisenstein. Adesso
+
+16
+00:01:11.839 --> 00:01:15.082
+le unità sono sei, e formano un esagono
+regolare.
+
+17
+00:01:16.332 --> 00:01:20.508
+In quattro dimensioni Hurwitz trovò
+ventiquattro unità. In otto
+
+18
+00:01:20.508 --> 00:01:25.331
+dimensioni ce ne sono duecentoquaranta, la
+famosa stella chiamata E8.
+
+19
+00:01:27.667 --> 00:01:31.754
+Nel piano, le rotazioni che conservano una
+griglia possono avere solo
+
+20
+00:01:31.754 --> 00:01:35.677
+due, tre, quattro o sei passi. Vediamo perché
+manca il cinque.
+
+21
+00:01:36.927 --> 00:01:40.513
+Supponiamo che una griglia abbia una simmetria
+di ordine cinque.
+
+22
+00:01:40.513 --> 00:01:44.294
+Prendiamo il suo passo più corto, e ruotiamolo
+in cinque copie.
+
+23
+00:01:45.544 --> 00:01:49.045
+Sommiamo due frecce che distano due posti. Il
+risultato è un
+
+24
+00:01:49.045 --> 00:01:52.562
+altro passo della griglia, ed è più corto del
+più corto.
+
+25
+00:01:53.812 --> 00:01:57.654
+È una contraddizione. E se ripetiamo il gioco,
+i passi si accorciano
+
+26
+00:01:57.654 --> 00:02:01.632
+ancora, sempre dello stesso fattore, uno
+diviso il rapporto aureo.
+
+27
+00:02:03.967 --> 00:02:08.023
+Allora, invece di combattere il rapporto
+aureo, accettiamolo come
+
+28
+00:02:08.023 --> 00:02:11.643
+numero. Lo chiamiamo φ, e il suo quadrato è φ
+più uno.
+
+29
+00:02:12.893 --> 00:02:17.500
+Gli interi aurei sono tutti i numeri a più b
+per φ, dove a e b sono interi
+
+30
+00:02:17.500 --> 00:02:21.673
+ordinari. Sommandoli o moltiplicandoli, si
+resta sempre dentro.
+
+31
+00:02:22.923 --> 00:02:26.264
+Sulla retta sembrano un caso disperato. Tra
+due punti
+
+32
+00:02:26.264 --> 00:02:30.297
+qualsiasi, per quanto vicini, ci sono infiniti
+interi aurei.
+
+33
+00:02:32.633 --> 00:02:36.149
+Il rimedio è guardare ogni numero due volte.
+Al posto di φ
+
+34
+00:02:36.149 --> 00:02:39.603
+mettiamo il suo gemello, meno uno diviso φ, e
+ogni intero
+
+35
+00:02:39.603 --> 00:02:42.581
+aureo riceve un secondo valore, la sua ombra.
+
+36
+00:02:43.831 --> 00:02:47.451
+Usiamo il numero e la sua ombra come due
+coordinate. La polvere
+
+37
+00:02:47.451 --> 00:02:51.034
+sulla retta si apre in una griglia
+perfettamente regolare.
+
+38
+00:02:52.284 --> 00:02:55.354
+È l'idea centrale di tutta la serie. Ciò che
+appare
+
+39
+00:02:55.354 --> 00:02:57.952
+fitto in un'immagine è ordinato in due.
+
+40
+00:03:00.300 --> 00:03:03.253
+Questi numeri meritano ancora il nome di
+interi? Un
+
+41
+00:03:03.253 --> 00:03:05.761
+buon esame è la divisione con il resto.
+
+42
+00:03:07.011 --> 00:03:11.248
+La grandezza di un intero aureo è il prodotto
+del numero per la sua ombra, senza il
+
+43
+00:03:11.248 --> 00:03:15.021
+segno. E si può sempre dividere in modo che il
+resto sia più piccolo.
+
+44
+00:03:16.271 --> 00:03:19.693
+Quindi i numeri si scompongono in fattori
+primi in un solo
+
+45
+00:03:19.693 --> 00:03:23.115
+modo, proprio come a scuola. Il due resta
+primo, il cinque
+
+46
+00:03:23.115 --> 00:03:26.256
+diventa un quadrato, e l'undici si spezza in
+due.
+
+47
+00:03:27.506 --> 00:03:31.223
+Le unità non sono più soltanto due. Ogni
+potenza di φ è
+
+48
+00:03:31.223 --> 00:03:35.054
+un'unità, perché φ per φ meno uno fa
+esattamente uno.
+
+49
+00:03:37.400 --> 00:03:41.570
+Ecco come si spezza l'undici. Moltiplichiamo
+tre più φ per quattro meno φ,
+
+50
+00:03:41.570 --> 00:03:45.540
+usiamo la regola per il quadrato di φ, e viene
+esattamente undici.
+
+51
+00:03:46.790 --> 00:03:50.916
+E cinque è il quadrato di due φ meno uno. Quel
+numero non è altro che
+
+52
+00:03:50.916 --> 00:03:54.514
+la radice quadrata di cinque, e tornerà in
+tutti i film.
+
+53
+00:03:56.867 --> 00:04:00.501
+Ora possiamo tornare nel piano. Prendiamo i
+dieci vertici di un
+
+54
+00:04:00.501 --> 00:04:04.386
+decagono regolare, e usiamo gli interi aurei
+come coefficienti.
+
+55
+00:04:05.636 --> 00:04:09.616
+Tutto si chiude. Lo specchio di una freccia
+manda ogni altra freccia in una
+
+56
+00:04:09.616 --> 00:04:13.845
+freccia della stella, e il pezzo che si
+sottrae è sempre un multiplo aureo.
+
+57
+00:04:16.200 --> 00:04:20.738
+Questa stella si chiama H2. La stessa ricetta
+funziona per un poligono con un
+
+58
+00:04:20.738 --> 00:04:25.350
+numero qualsiasi di lati, se accettiamo i
+numeri giusti come coefficienti.
+
+59
+00:04:26.600 --> 00:04:30.670
+Tre, quattro e sei sono i casi dei cristalli.
+Il cinque dà il rapporto
+
+60
+00:04:30.670 --> 00:04:34.409
+aureo, e dal sette in poi i numeri diventano
+più complicati.
+
+61
+00:04:36.767 --> 00:04:40.930
+Ecco allora la definizione usata negli
+articoli. Servono un anello di
+
+62
+00:04:40.930 --> 00:04:45.887
+coefficienti, una moltiplicazione, e una
+stella finita di unità, detta guscio.
+
+63
+00:04:47.137 --> 00:04:50.842
+Il guscio dev'essere simmetrico rispetto ai
+propri specchi, e gli
+
+64
+00:04:50.842 --> 00:04:54.056
+specchi possono usare solo coefficienti
+dell'anello.
+
+65
+00:04:56.400 --> 00:05:00.222
+Che cosa fa uno specchio, in questo
+linguaggio? Prende un punto, lo misura
+
+66
+00:05:00.222 --> 00:05:04.448
+rispetto a una freccia della stella, e sottrae
+un multiplo di quella freccia.
+
+67
+00:05:05.698 --> 00:05:09.426
+Per i cristalli il multiplo è sempre un numero
+intero. Per il
+
+68
+00:05:09.426 --> 00:05:13.587
+decagono è due, φ, oppure φ meno uno, con
+l'uno o l'altro segno.
+
+69
+00:05:14.837 --> 00:05:17.682
+Sono tutti interi aurei. Perciò gli specchi
+del
+
+70
+00:05:17.682 --> 00:05:20.111
+decagono non escono mai dall'anello.
+
+71
+00:05:22.467 --> 00:05:26.246
+Che cosa succede in più dimensioni? I
+quaternioni di Hamilton hanno
+
+72
+00:05:26.246 --> 00:05:29.825
+quattro coordinate, e descrivono le rotazioni
+dello spazio.
+
+73
+00:05:31.075 --> 00:05:35.309
+Prendiamo le sessanta rotazioni di un
+icosaedro. A ognuna corrispondono
+
+74
+00:05:35.309 --> 00:05:39.077
+due quaternioni opposti, quindi otteniamo
+centoventi punti.
+
+75
+00:05:40.327 --> 00:05:44.221
+Sono i vertici del 600-celle, il cugino
+dell'icosaedro in
+
+76
+00:05:44.221 --> 00:05:47.682
+quattro dimensioni. Questa stella si chiama
+H4.
+
+77
+00:05:50.033 --> 00:05:53.804
+Quattro dimensioni non possiamo vederle, ma
+possiamo tagliare la
+
+78
+00:05:53.804 --> 00:05:57.118
+stella a fette parallele, dal polo nord al
+polo sud.
+
+79
+00:05:58.368 --> 00:06:02.284
+Dopo il polo incontriamo dodici punti, i
+vertici di un icosaedro.
+
+80
+00:06:02.284 --> 00:06:06.028
+Poi venti, i vertici di un dodecaedro, e poi
+altri dodici.
+
+81
+00:06:07.278 --> 00:06:10.787
+All'equatore ci sono trenta punti. Poi le
+stesse fette
+
+82
+00:06:10.787 --> 00:06:14.156
+tornano in ordine inverso, fino al polo
+opposto.
+
+83
+00:06:16.500 --> 00:06:20.460
+Sommando questi punti con coefficienti interi
+si ottiene un anello, gli
+
+84
+00:06:20.460 --> 00:06:24.000
+icosiani. Il prodotto di due icosiani è ancora
+un icosiano.
+
+85
+00:06:25.250 --> 00:06:29.949
+Come mattoni ne bastano quattro, purché i
+coefficienti siano interi aurei.
+
+86
+00:06:31.199 --> 00:06:34.242
+E le unità sono esattamente i centoventi
+punti. La
+
+87
+00:06:34.242 --> 00:06:37.229
+stella è anche una tavola di moltiplicazione.
+
+88
+00:06:39.567 --> 00:06:42.991
+È una situazione rara. Nella maggior parte
+delle stelle, il
+
+89
+00:06:42.991 --> 00:06:46.492
+prodotto di due frecce non indica niente di
+particolare.
+
+90
+00:06:47.742 --> 00:06:52.583
+Qui ogni unità agisce come una rotazione di
+tutta la stella. Moltiplichiamo tutti
+
+91
+00:06:52.583 --> 00:06:56.957
+i punti per una di esse, e la stella ricade
+esattamente su sé stessa.
+
+92
+00:06:59.300 --> 00:07:02.765
+Ordiniamo le unità secondo i passi che servono
+per tornare a
+
+93
+00:07:02.765 --> 00:07:05.941
+uno. Per ventiquattro servono dieci passi, per
+venti ne
+
+94
+00:07:05.941 --> 00:07:08.789
+servono sei, e per altre ventiquattro cinque.
+
+95
+00:07:10.039 --> 00:07:13.646
+Per venti ne servono tre, e per trenta
+quattro. Poi ci
+
+96
+00:07:13.646 --> 00:07:16.969
+sono uno e meno uno, e il totale è centoventi.
+
+97
+00:07:19.333 --> 00:07:23.320
+Guardiamo le trenta che hanno bisogno di
+quattro passi. Sono esattamente le
+
+98
+00:07:23.320 --> 00:07:26.865
+unità senza parte reale, quindi vivono nello
+spazio ordinario.
+
+99
+00:07:28.115 --> 00:07:32.026
+Lì formano i trenta vertici di un
+icosidodecaedro, uno per
+
+100
+00:07:32.026 --> 00:07:35.514
+ogni spigolo dell'icosaedro. Questa stella è
+H3.
+
+101
+00:07:36.764 --> 00:07:40.346
+Gli specchi dell'icosaedro sono dunque
+nascosti nella stella a
+
+102
+00:07:40.346 --> 00:07:44.005
+quattro dimensioni. Ne sono la parte puramente
+immaginaria.
+
+103
+00:07:46.367 --> 00:07:50.933
+Felix Klein incontrò lo stesso gruppo da
+un'altra parte. Su una sfera segnò i
+
+104
+00:07:50.933 --> 00:07:55.098
+dodici vertici, le venti facce e i trenta
+spigoli di un icosaedro.
+
+105
+00:07:56.348 --> 00:08:00.524
+Ogni insieme di punti è descritto da un
+polinomio, di grado dodici,
+
+106
+00:08:00.524 --> 00:08:04.389
+venti e trenta. E i tre sono legati da una
+sola equazione.
+
+107
+00:08:05.639 --> 00:08:08.397
+Uno degli articoli compila un dizionario tra
+gli
+
+108
+00:08:08.397 --> 00:08:11.059
+icosiani, il gruppo e i polinomi di Klein.
+
+109
+00:08:13.400 --> 00:08:18.196
+Si può salire a dimensioni più alte? Qui la
+storia si ferma di colpo.
+
+110
+00:08:19.446 --> 00:08:24.529
+Ammettiamo coefficienti al più quadratici,
+come gli interi aurei. Le sole
+
+111
+00:08:24.529 --> 00:08:29.026
+stelle finite che nessun cristallo permette
+sono H2, H3 e H4.
+
+112
+00:08:30.276 --> 00:08:33.441
+Tutte e tre sono auree. Dopo la dimensione
+quattro, non
+
+113
+00:08:33.441 --> 00:08:36.510
+esiste nessuna nuova stella aurea di questo
+tipo.
+
+114
+00:08:38.867 --> 00:08:42.839
+Gli appunti di lavoro abbozzano una possibile
+via d'uscita. Prendiamo
+
+115
+00:08:42.839 --> 00:08:46.601
+una stella, e aggiungiamo una seconda copia,
+ingrandita di φ.
+
+116
+00:08:47.851 --> 00:08:52.639
+Gli specchi restano gli stessi, e i
+coefficienti restano aurei. Un controllo al
+
+117
+00:08:52.639 --> 00:08:56.951
+computer lo ha confermato in cinque esempi,
+fino a otto dimensioni.
+
+118
+00:08:58.201 --> 00:09:02.619
+Con E8 si ottengono quattrocentottanta punti,
+di due lunghezze diverse. È
+
+119
+00:09:02.619 --> 00:09:06.501
+un progetto con degli esempi, non ancora un
+articolo finito.
+
+120
+00:09:08.867 --> 00:09:12.500
+Che cosa c'è di solido, allora? La scala degli
+interi, gli
+
+121
+00:09:12.500 --> 00:09:16.258
+icosiani e i polinomi di Klein sono matematica
+classica.
+
+122
+00:09:17.508 --> 00:09:21.576
+Gli articoli danno la definizione comune, la
+classificazione fino alla
+
+123
+00:09:21.576 --> 00:09:25.139
+dimensione quattro, e calcoli esatti in
+aritmetica aurea.
+
+124
+00:09:26.389 --> 00:09:29.759
+La teoria generale con due lunghezze è ancora
+aperta.
+
+125
+00:09:32.100 --> 00:09:35.389
+La simmetria del pentagono non è mai stata
+vietata ai numeri. Era
+
+126
+00:09:35.389 --> 00:09:38.320
+vietata soltanto alle griglie dei cristalli
+ordinari.
+
+127
+00:09:39.570 --> 00:09:43.647
+Nel prossimo film raddoppiamo gli icosiani e
+arriviamo a otto dimensioni. Per
+
+128
+00:09:43.647 --> 00:09:47.710
+strada perdiamo qualcosa, la regola che ci
+lascia spostare le parentesi.

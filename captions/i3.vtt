@@ -1,0 +1,619 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.951
+Scriviamo il numero sette come somma di
+quattro quadrati. Se contiamo tutti i
+
+2
+00:00:04.951 --> 00:00:08.726
+segni e tutti gli ordini, ci sono esattamente
+sessantaquattro modi.
+
+3
+00:00:09.976 --> 00:00:13.797
+Per undici i modi sono novantasei, e per
+tredici centododici.
+
+4
+00:00:13.797 --> 00:00:17.930
+Dividiamo per otto, e troviamo sempre il
+numero primo più uno.
+
+5
+00:00:19.180 --> 00:00:22.458
+Dietro questa regolarità ci sono i
+quaternioni. Oggi la
+
+6
+00:00:22.458 --> 00:00:26.284
+cerchiamo nel mondo aureo, dove diventa ancora
+più semplice.
+
+7
+00:00:35.633 --> 00:00:40.434
+Questo è il terzo film sugli articoli dedicati
+agli interi non cristallografici. Nel
+
+8
+00:00:40.434 --> 00:00:44.685
+primo abbiamo incontrato gli icosiani, un
+anello con centoventi unità.
+
+9
+00:00:45.935 --> 00:00:49.752
+La nostra domanda è facile da enunciare.
+Scegliamo una grandezza, e
+
+10
+00:00:49.752 --> 00:00:53.135
+contiamo tutti gli icosiani che hanno quella
+grandezza.
+
+11
+00:00:55.500 --> 00:00:59.413
+Nel 1834 Jacobi dimostrò la regola per i
+quattro quadrati. Si
+
+12
+00:00:59.413 --> 00:01:03.640
+sommano tutti i divisori del numero, e si
+moltiplica per otto.
+
+13
+00:01:04.890 --> 00:01:07.384
+C'è una sola eccezione. I divisori che sono
+
+14
+00:01:07.384 --> 00:01:10.012
+multipli di quattro vanno lasciati fuori.
+
+15
+00:01:11.262 --> 00:01:15.540
+Perché otto? Una somma di quattro quadrati è
+la grandezza di un quaternione a
+
+16
+00:01:15.540 --> 00:01:19.512
+coordinate intere, e quelli di grandezza uno
+sono esattamente otto.
+
+17
+00:01:21.867 --> 00:01:25.457
+Hurwitz migliorò il quadro aggiungendo i
+quaternioni con quattro
+
+18
+00:01:25.457 --> 00:01:28.792
+coordinate semi-intere. Ora le unità sono
+ventiquattro.
+
+19
+00:01:30.042 --> 00:01:33.786
+Per un numero dispari, il conto è ventiquattro
+volte la somma
+
+20
+00:01:33.786 --> 00:01:36.921
+dei divisori. Al primo due, l'eccezione
+rimane.
+
+21
+00:01:39.267 --> 00:01:42.893
+E ora gli icosiani. La grandezza di un
+icosiano è la somma dei
+
+22
+00:01:42.893 --> 00:01:46.653
+quadrati delle sue quattro coordinate, ed è un
+intero aureo.
+
+23
+00:01:47.903 --> 00:01:52.196
+Come ogni intero aureo, ha un'ombra. La
+grandezza e la sua ombra sono entrambe
+
+24
+00:01:52.196 --> 00:01:55.968
+somme di quadrati, quindi nessuna delle due
+può essere negativa.
+
+25
+00:01:57.218 --> 00:02:00.442
+Perciò non contiamo lungo una retta. Ogni
+intero aureo in
+
+26
+00:02:00.442 --> 00:02:03.463
+questo quarto di piano è una grandezza
+possibile.
+
+27
+00:02:05.800 --> 00:02:10.514
+Il mondo aureo ha un'altra sorpresa.
+Moltiplichiamo un icosiano per φ. La sua
+
+28
+00:02:10.514 --> 00:02:15.724
+grandezza viene moltiplicata per φ al
+quadrato, mentre l'ombra si rimpicciolisce.
+
+29
+00:02:16.974 --> 00:02:20.530
+Così ogni grandezza ha infinite compagne con
+lo stesso conto.
+
+30
+00:02:20.530 --> 00:02:23.577
+Basta conoscere una grandezza per ogni
+famiglia.
+
+31
+00:02:25.933 --> 00:02:29.648
+Facciamo contare il computer. Gli icosiani di
+grandezza
+
+32
+00:02:29.648 --> 00:02:32.937
+uno sono centoventi, i vertici del 600-celle.
+
+33
+00:02:34.187 --> 00:02:39.458
+Quelli di grandezza due sono seicento, e
+quelli di grandezza tre milleduecento.
+
+34
+00:02:39.458 --> 00:02:44.311
+Aggiungiamo a tre il rapporto aureo, e la
+nuova grandezza ne ha 1440.
+
+35
+00:02:45.561 --> 00:02:49.320
+Dividiamo tutto per centoventi. Otteniamo uno,
+cinque,
+
+36
+00:02:49.320 --> 00:02:52.634
+dieci e dodici. Che cosa sono questi numeri?
+
+37
+00:02:55.000 --> 00:02:59.985
+La risposta è nascosta nei numeri primi. Negli
+interi aurei alcuni primi
+
+38
+00:02:59.985 --> 00:03:04.667
+restano primi, altri si spezzano in due, e il
+cinque è speciale.
+
+39
+00:03:05.917 --> 00:03:09.373
+Il due resta primo, e modulo due ci sono
+quattro classi
+
+40
+00:03:09.373 --> 00:03:12.326
+di interi aurei. Uno più quattro fa cinque.
+
+41
+00:03:13.576 --> 00:03:18.728
+Il tre resta primo, con nove classi. Uno più
+nove fa dieci. L'undici si spezza
+
+42
+00:03:18.728 --> 00:03:23.536
+in due fattori, ognuno con undici classi, e
+uno più undici fa dodici.
+
+43
+00:03:25.900 --> 00:03:29.432
+Dunque la regola somiglia a quella di Jacobi.
+Si prende la
+
+44
+00:03:29.432 --> 00:03:33.451
+grandezza, si elencano i suoi divisori aurei,
+si contano le classi
+
+45
+00:03:33.451 --> 00:03:37.111
+di ciascuno, si sommano, e si moltiplica per
+centoventi.
+
+46
+00:03:38.361 --> 00:03:41.398
+E questa volta non ci sono eccezioni. La
+regola
+
+47
+00:03:41.398 --> 00:03:43.844
+vale per ogni grandezza possibile.
+
+48
+00:03:45.094 --> 00:03:48.012
+L'articolo la dimostra, e la confronta anche
+con un
+
+49
+00:03:48.012 --> 00:03:51.293
+conteggio esatto per duecentosette grandezze
+diverse.
+
+50
+00:03:53.633 --> 00:03:57.669
+Proviamola con la grandezza quattro. I suoi
+divisori aurei sono
+
+51
+00:03:57.669 --> 00:04:01.315
+uno, due e quattro, con una, quattro e sedici
+classi.
+
+52
+00:04:02.565 --> 00:04:08.309
+La somma è ventuno, quindi devono esserci 2520
+icosiani di grandezza quattro.
+
+53
+00:04:09.559 --> 00:04:15.201
+Ora la grandezza cinque. Cinque è un quadrato,
+quindi i divisori hanno una,
+
+54
+00:04:15.201 --> 00:04:20.642
+cinque e venticinque classi. La somma è
+trentuno, e il conto dà 3720.
+
+55
+00:04:23.000 --> 00:04:26.485
+Perché dovrebbe essere vero? Ogni icosiano
+genera l'insieme di
+
+56
+00:04:26.485 --> 00:04:29.801
+tutti i suoi multipli. Due icosiani danno lo
+stesso insieme
+
+57
+00:04:29.801 --> 00:04:32.580
+esattamente quando differiscono per un'unità.
+
+58
+00:04:33.830 --> 00:04:36.749
+Possiamo allora contare questi insiemi,
+ricordando
+
+59
+00:04:36.749 --> 00:04:39.451
+che ognuno viene contato centoventi volte.
+
+60
+00:04:40.701 --> 00:04:44.747
+In molti anelli alcuni di questi insiemi non
+vengono da un solo numero. Per gli
+
+61
+00:04:44.747 --> 00:04:48.889
+icosiani non succede mai, ogni insieme di
+questo tipo ha un solo generatore.
+
+62
+00:04:51.233 --> 00:04:55.034
+È una specie di fattorizzazione unica per gli
+insiemi, ed è un fatto
+
+63
+00:04:55.034 --> 00:04:58.638
+classico. I matematici dicono che il numero di
+classi è uno.
+
+64
+00:04:59.888 --> 00:05:05.036
+Senza questa proprietà, la formula darebbe
+soltanto una media su diversi anelli.
+
+65
+00:05:07.400 --> 00:05:10.455
+E gli insiemi che hanno per grandezza un dato
+primo sono
+
+66
+00:05:10.455 --> 00:05:13.402
+facili da contare. Corrispondono ai punti di
+una retta
+
+67
+00:05:13.402 --> 00:05:16.707
+proiettiva, quindi sono tanti quante le
+classi, più uno.
+
+68
+00:05:17.957 --> 00:05:20.500
+Ecco da dove viene il primo più uno, tanto per
+i
+
+69
+00:05:20.500 --> 00:05:22.923
+quattro quadrati quanto per gli icosiani.
+
+70
+00:05:25.267 --> 00:05:29.326
+Ecco la retta sull'orologio di cinque ore. Ha
+le cinque pendenze da
+
+71
+00:05:29.326 --> 00:05:33.272
+zero a quattro, e un punto in più per la
+direzione verticale.
+
+72
+00:05:34.522 --> 00:05:38.045
+In tutto sono sei punti, e per un primo con
+undici classi
+
+73
+00:05:38.045 --> 00:05:41.446
+sono dodici. Quello in più è il punto
+all'infinito.
+
+74
+00:05:43.800 --> 00:05:46.885
+Perché questa volta non ci sono eccezioni? Con
+i
+
+75
+00:05:46.885 --> 00:05:50.542
+quaternioni ordinari, al primo due qualcosa si
+rompe.
+
+76
+00:05:51.792 --> 00:05:55.843
+I quaternioni aurei sono sani a ogni primo.
+L'articolo lo legge in un
+
+77
+00:05:55.843 --> 00:05:59.791
+solo numero, il determinante della tabella
+degli accoppiamenti.
+
+78
+00:06:01.041 --> 00:06:03.612
+Quel determinante è una potenza di φ, quindi è
+
+79
+00:06:03.612 --> 00:06:06.042
+un'unità, e nessun primo può dividerlo.
+
+80
+00:06:08.400 --> 00:06:12.241
+C'è un modo più profondo di dire tutto questo.
+Usiamo i conti come
+
+81
+00:06:12.241 --> 00:06:15.925
+coefficienti di un'onda, con un termine per
+ogni grandezza.
+
+82
+00:06:17.175 --> 00:06:20.424
+Il risultato si chiama serie theta. Ha due
+variabili,
+
+83
+00:06:20.424 --> 00:06:23.372
+una per la grandezza e una per la sua ombra.
+
+84
+00:06:24.622 --> 00:06:28.275
+Poiché il determinante è un'unità, questa
+funzione ha la massima
+
+85
+00:06:28.275 --> 00:06:31.757
+simmetria possibile. Capovolgiamo le sue
+variabili, e ritorna
+
+86
+00:06:31.757 --> 00:06:34.861
+uguale a sé stessa, a meno di un fattore
+semplice.
+
+87
+00:06:36.111 --> 00:06:39.604
+Le funzioni con tanta simmetria sono molto
+rare. Una formula
+
+88
+00:06:39.604 --> 00:06:42.999
+pulita per i loro coefficienti non è più una
+sorpresa.
+
+89
+00:06:45.333 --> 00:06:48.738
+Le serie theta sono vecchie amiche anche della
+fisica. La prima
+
+90
+00:06:48.738 --> 00:06:51.798
+descrive come il calore si diffonde lungo un
+anello.
+
+91
+00:06:53.048 --> 00:06:57.149
+Lì un picco molto stretto in un'immagine è un
+picco molto largo nell'altra.
+
+92
+00:06:57.149 --> 00:07:01.008
+La simmetria che scambia le due è proprio
+quella che ci serve qui.
+
+93
+00:07:03.367 --> 00:07:07.237
+Ora un punto delicato. Un icosiano ha otto
+coordinate intere, quindi
+
+94
+00:07:07.237 --> 00:07:10.789
+gli icosiani formano anche un reticolo in otto
+dimensioni.
+
+95
+00:07:12.039 --> 00:07:16.988
+Per misurarlo con un solo numero intero,
+sommiamo la grandezza e la sua ombra. I
+
+96
+00:07:16.988 --> 00:07:21.568
+gusci contengono centoventi punti, poi
+duecentoquaranta, poi seicento.
+
+97
+00:07:22.818 --> 00:07:26.602
+Si dice spesso che questo reticolo è E8. Ma E8
+comincia con
+
+98
+00:07:26.602 --> 00:07:30.507
+duecentoquaranta punti, e qui si comincia con
+centoventi.
+
+99
+00:07:32.867 --> 00:07:36.530
+I due reticoli sono fatti degli stessi punti,
+misurati con due
+
+100
+00:07:36.530 --> 00:07:40.194
+righelli diversi. Se moltiplichiamo la
+grandezza per un numero
+
+101
+00:07:40.194 --> 00:07:43.634
+aureo adatto, prima di aggiungere l'ombra,
+compare E8.
+
+102
+00:07:44.884 --> 00:07:48.239
+Con quel righello, i punti più corti sono gli
+icosiani di
+
+103
+00:07:48.239 --> 00:07:51.771
+grandezza uno, insieme a quelli di grandezza
+uno diviso φ al
+
+104
+00:07:51.771 --> 00:07:54.964
+quadrato. Due gusci, di centoventi punti
+ciascuno.
+
+105
+00:07:56.214 --> 00:07:59.475
+Con il righello semplice il determinante non è
+uno, ma
+
+106
+00:07:59.475 --> 00:08:03.348
+seicentoventicinque. Il primo cinque lascia la
+sua impronta.
+
+107
+00:08:05.700 --> 00:08:09.554
+Per E8 c'è un'altra formula famosa. Si
+prendono i cubi dei
+
+108
+00:08:09.554 --> 00:08:13.724
+divisori, si sommano, e si moltiplica per
+duecentoquaranta.
+
+109
+00:08:14.974 --> 00:08:18.537
+Con il righello semplice, uno degli articoli
+trova una miscela
+
+110
+00:08:18.537 --> 00:08:21.813
+per gli icosiani. Combina la serie di E8, la
+stessa serie
+
+111
+00:08:21.813 --> 00:08:24.937
+cinque volte più veloce, e una piccola
+correzione.
+
+112
+00:08:26.187 --> 00:08:29.648
+La correzione cancella un termine che non
+dovrebbe esserci,
+
+113
+00:08:29.648 --> 00:08:32.597
+e il primo guscio risulta di centoventi punti.
+
+114
+00:08:34.933 --> 00:08:38.516
+E gli ottonioni aurei dell'ultimo film? Lì un
+ottonione è una
+
+115
+00:08:38.516 --> 00:08:41.703
+coppia di icosiani, e le due grandezze si
+sommano.
+
+116
+00:08:42.953 --> 00:08:46.836
+Quindi la loro serie theta è semplicemente il
+quadrato di questa.
+
+117
+00:08:49.200 --> 00:08:52.159
+I teoremi di Jacobi e di Hurwitz, i generatori
+
+118
+00:08:52.159 --> 00:08:54.918
+unici e il legame con E8 sono classici.
+
+119
+00:08:56.168 --> 00:08:58.613
+Gli articoli danno la formula aurea con la sua
+
+120
+00:08:58.613 --> 00:09:01.483
+dimostrazione, e le tabelle esatte che la
+mettono alla
+
+121
+00:09:01.483 --> 00:09:02.052
+prova.
+
+122
+00:09:03.302 --> 00:09:06.660
+I conteggi più fini, con pesi che dipendono
+dalla direzione,
+
+123
+00:09:06.660 --> 00:09:09.540
+e gli altri campi di numeri sono ancora
+aperti.
+
+124
+00:09:11.900 --> 00:09:16.676
+Centoventi vertici di un solido in quattro
+dimensioni, e lo stesso numero davanti a
+
+125
+00:09:16.676 --> 00:09:21.185
+ogni conto. Qui la geometria è il primo
+termine di una formula aritmetica.
+
+126
+00:09:22.435 --> 00:09:26.318
+Nel prossimo film prendiamo un reticolo, lo
+tagliamo lungo una direzione
+
+127
+00:09:26.318 --> 00:09:30.073
+irrazionale, e ne guardiamo l'ombra. Troveremo
+un quasicristallo.

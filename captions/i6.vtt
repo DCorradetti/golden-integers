@@ -1,0 +1,386 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.643
+Illuminiamo un quasicristallo con un fascio, e
+compaiono macchie
+
+2
+00:00:04.643 --> 00:00:08.578
+luminose. Ogni macchia ha un indirizzo, fatto
+di numeri interi.
+
+3
+00:00:09.828 --> 00:00:13.372
+Scegliamo il reticolo sbagliato per descrivere
+il materiale, e
+
+4
+00:00:13.372 --> 00:00:17.395
+l'immagine sembra quasi la stessa. Ma alcuni
+indirizzi scompaiono.
+
+5
+00:00:18.645 --> 00:00:22.992
+Questo film parla di quegli indirizzi
+mancanti, e del numero cinque.
+
+6
+00:00:32.333 --> 00:00:36.524
+Tutto comincia con il rapporto aureo, φ. I
+numeri a più b
+
+7
+00:00:36.524 --> 00:00:40.450
+per φ, con a e b interi, si chiamano interi
+aurei.
+
+8
+00:00:41.700 --> 00:00:45.975
+Ognuno di essi ha un'ombra, che si ottiene
+mettendo meno uno diviso φ al posto
+
+9
+00:00:45.975 --> 00:00:49.952
+di φ. Un numero e la sua ombra formano insieme
+una griglia regolare.
+
+10
+00:00:52.300 --> 00:00:56.247
+È così che si costruiscono disegni come la
+tassellazione di Penrose. Si
+
+11
+00:00:56.247 --> 00:01:00.139
+parte da un reticolo regolare con più
+dimensioni, e si tengono i punti
+
+12
+00:01:00.139 --> 00:01:03.225
+la cui ombra cade in una finestra, qui un
+decagono.
+
+13
+00:01:04.475 --> 00:01:07.852
+L'articolo usa questo caso come prova, con
+numeri aurei
+
+14
+00:01:07.852 --> 00:01:10.619
+calcolati in modo esatto, senza decimali.
+
+15
+00:01:12.967 --> 00:01:16.980
+Il vero soggetto vive in quattro dimensioni.
+Le sessanta rotazioni
+
+16
+00:01:16.980 --> 00:01:21.427
+dell'icosaedro danno centoventi quaternioni, i
+vertici del 600-celle.
+
+17
+00:01:22.677 --> 00:01:25.997
+Con coefficienti aurei, quattro di essi
+generano tutti gli
+
+18
+00:01:25.997 --> 00:01:29.280
+altri. Questo anello si chiama anello degli
+icosiani.
+
+19
+00:01:30.530 --> 00:01:33.930
+Se togliamo una coordinata cadiamo nello
+spazio ordinario,
+
+20
+00:01:33.930 --> 00:01:36.935
+e lì troviamo i dodici vertici di un
+icosaedro.
+
+21
+00:01:39.300 --> 00:01:44.186
+Un icosiano ha otto coordinate intere, quindi
+gli icosiani sono anche un reticolo
+
+22
+00:01:44.186 --> 00:01:48.599
+in otto dimensioni. E il più famoso reticolo
+in otto dimensioni è E8.
+
+23
+00:01:49.849 --> 00:01:54.949
+Si dice spesso che gli icosiani sono E8. È
+vero, ma solo con il righello giusto.
+
+24
+00:01:56.199 --> 00:02:01.178
+Il righello naturale prende la grandezza di un
+icosiano, e aggiunge la sua ombra.
+
+25
+00:02:01.178 --> 00:02:05.547
+Ora i punti più corti sono centoventi. In E8
+sono duecentoquaranta.
+
+26
+00:02:07.900 --> 00:02:11.805
+Anche i gusci successivi sono diversi. Con il
+righello naturale
+
+27
+00:02:11.805 --> 00:02:15.898
+contiamo centoventi punti, poi
+duecentoquaranta, poi seicento.
+
+28
+00:02:17.148 --> 00:02:23.251
+Per E8 l'elenco comincia con duecentoquaranta,
+e salta subito a 2160.
+
+29
+00:02:25.600 --> 00:02:29.418
+Per vedere la differenza ci serve il reticolo
+duale, cioè i punti che
+
+30
+00:02:29.418 --> 00:02:32.822
+si accoppiano con il nostro reticolo dando
+numeri interi.
+
+31
+00:02:34.072 --> 00:02:37.250
+Per i quasicristalli il duale non è
+un'astrazione. I suoi
+
+32
+00:02:37.250 --> 00:02:40.175
+punti sono gli indirizzi delle macchie
+luminose.
+
+33
+00:02:41.425 --> 00:02:45.913
+Il reticolo E8 è il duale di sé stesso. Per
+gli icosiani con il righello
+
+34
+00:02:45.913 --> 00:02:50.525
+naturale il duale è più grande, e contiene
+seicentoventicinque classi.
+
+35
+00:02:52.867 --> 00:02:56.521
+Seicentoventicinque è cinque alla quarta.
+Queste classi erano
+
+36
+00:02:56.521 --> 00:02:59.706
+già note, e l'articolo si chiede da dove
+vengano.
+
+37
+00:03:00.956 --> 00:03:04.864
+Sugli interi aurei gli icosiani non hanno
+difetti. Il determinante
+
+38
+00:03:04.864 --> 00:03:08.370
+dei loro accoppiamenti è φ al quadrato, che è
+un'unità.
+
+39
+00:03:09.620 --> 00:03:13.718
+Il difetto entra quando scendiamo dagli interi
+aurei a quelli ordinari.
+
+40
+00:03:13.718 --> 00:03:17.488
+Ognuna delle quattro direzioni auree porta un
+fattore cinque.
+
+41
+00:03:19.833 --> 00:03:24.471
+La radice quadrata di cinque è essa stessa un
+intero aureo, due φ meno uno.
+
+42
+00:03:25.721 --> 00:03:28.277
+E il duale è semplicemente l'insieme di tutti
+gli
+
+43
+00:03:28.277 --> 00:03:31.135
+icosiani, divisi per la radice quadrata di
+cinque.
+
+44
+00:03:33.500 --> 00:03:37.429
+Sui soli interi aurei possiamo vederlo in un
+disegno. I multipli della
+
+45
+00:03:37.429 --> 00:03:41.496
+radice quadrata di cinque occupano un punto
+della griglia su cinque.
+
+46
+00:03:42.746 --> 00:03:46.033
+Così ogni direzione aurea porta con sé un
+orologio di
+
+47
+00:03:46.033 --> 00:03:49.508
+cinque ore. Quattro direzioni danno quattro
+orologi.
+
+48
+00:03:51.867 --> 00:03:56.639
+Ora guardiamo gli icosiani modulo la radice
+quadrata di cinque. Ognuno diventa una
+
+49
+00:03:56.639 --> 00:04:01.312
+piccola tabella, due per due, con numeri presi
+da un orologio di cinque ore.
+
+50
+00:04:02.562 --> 00:04:07.046
+Le tabelle così sono cinque alla quarta,
+esattamente le nostre classi. Dunque
+
+51
+00:04:07.046 --> 00:04:11.022
+gli indirizzi mancanti si possono sommare, e
+anche moltiplicare.
+
+52
+00:04:12.272 --> 00:04:17.231
+E le centoventi unità diventano esattamente le
+tabelle con determinante uno.
+
+53
+00:04:19.567 --> 00:04:23.781
+Ordiniamo le tabelle secondo il determinante.
+C'è lo zero da solo, poi
+
+54
+00:04:23.781 --> 00:04:28.416
+centoquarantaquattro tabelle con determinante
+zero, e poi quattro famiglie da
+
+55
+00:04:28.416 --> 00:04:29.328
+centoventi.
+
+56
+00:04:30.578 --> 00:04:34.536
+La moltiplicazione per le unità non mescola
+mai queste famiglie.
+
+57
+00:04:36.900 --> 00:04:41.272
+Come si arriva a E8? Si moltiplica la
+grandezza per il rapporto aureo diviso
+
+58
+00:04:41.272 --> 00:04:45.088
+la radice quadrata di cinque, e solo dopo si
+aggiunge l'ombra.
+
+59
+00:04:46.338 --> 00:04:50.311
+I punti sono gli stessi, è cambiato soltanto
+il righello. Il
+
+60
+00:04:50.311 --> 00:04:54.138
+determinante diventa uno, e lo strato in più
+scompare.
+
+61
+00:04:55.387 --> 00:04:59.549
+Di questo esiste perfino un'immagine. Il
+diagramma del 600-celle,
+
+62
+00:04:59.549 --> 00:05:03.449
+con il suo legame aureo, si dispiega nel
+diagramma di E8.
+
+63
+00:05:05.800 --> 00:05:09.608
+Tutto si può scrivere con numeri interi. Ecco
+il primo degli otto
+
+64
+00:05:09.608 --> 00:05:12.904
+generatori del duale, otto interi divisi per
+cinque.
+
+65
+00:05:14.154 --> 00:05:18.558
+Chiunque può controllarlo a mano, e l'articolo
+riporta la tabella intera.
+
+66
+00:05:20.900 --> 00:05:25.214
+Gli indirizzi, nell'articolo, non vengono mai
+arrotondati. Ogni passaggio è
+
+67
+00:05:25.214 --> 00:05:30.066
+un'uguaglianza tra numeri interi, quindi un
+computer può verificarlo per intero.
+
+68
+00:05:32.400 --> 00:05:36.397
+Allora qual è il reticolo giusto? Ognuno
+risponde a una domanda
+
+69
+00:05:36.397 --> 00:05:40.580
+diversa. Per la forma della stella, E8 è una
+bellissima guida.
+
+70
+00:05:41.830 --> 00:05:44.274
+Per gli indirizzi delle macchie, sostituire un
+
+71
+00:05:44.274 --> 00:05:47.020
+reticolo con l'altro cancella un intero
+strato.
+
+72
+00:05:49.367 --> 00:05:53.525
+I due reticoli e le seicentoventicinque classi
+sono classici.
+
+73
+00:05:54.775 --> 00:05:58.580
+L'articolo riconosce nello strato mancante
+un'algebra, la spiega con
+
+74
+00:05:58.580 --> 00:06:02.133
+la radice quadrata di cinque, e la verifica in
+modo esatto.
+
+75
+00:06:03.383 --> 00:06:06.064
+Non descrive un nuovo materiale, e le finestre
+in
+
+76
+00:06:06.064 --> 00:06:08.667
+quattro dimensioni sono ancora da studiare.
+
+77
+00:06:11.033 --> 00:06:14.670
+Due reticoli con gli stessi punti, e due
+memorie diverse.
+
+78
+00:06:14.670 --> 00:06:17.855
+Solo uno dei due si ricorda del numero cinque.
