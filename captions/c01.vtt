@@ -1,0 +1,140 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.725
+Take a floor, and try to cover it with regular
+
+2
+00:00:03.725 --> 00:00:06.308
+pentagons. You will always leave gaps.
+
+3
+00:00:07.008 --> 00:00:10.691
+The reason is a small number. A rotation that
+preserves a lattice must have
+
+4
+00:00:10.691 --> 00:00:14.181
+an integral trace, and the trace is twice the
+cosine of the angle.
+
+5
+00:00:14.881 --> 00:00:18.850
+For the square it is zero, for the hexagon it
+is one. For the pentagon
+
+6
+00:00:18.850 --> 00:00:22.446
+it is zero point six one eight, and this is
+not an integer.
+
+7
+00:00:30.800 --> 00:00:33.556
+Unless we change our mind about what an
+integer is.
+
+8
+00:00:34.256 --> 00:00:38.557
+Zero point six one eight is the golden number
+φ minus one. So let us
+
+9
+00:00:38.557 --> 00:00:42.539
+accept φ as an integer, and with it all the
+numbers a + bφ.
+
+10
+00:00:43.239 --> 00:00:46.565
+We can add them and we can multiply them,
+because
+
+11
+00:00:46.565 --> 00:00:49.258
+φ² = φ + 1. This is the golden ring.
+
+12
+00:00:51.600 --> 00:00:54.237
+There is a price. On the line these numbers
+are
+
+13
+00:00:54.237 --> 00:00:57.068
+everywhere, as close to each other as we like.
+
+14
+00:00:57.768 --> 00:01:01.451
+But each of them has a second value. Replace φ
+with the other
+
+15
+00:01:01.451 --> 00:01:05.444
+solution of the same equation, minus zero
+point six one eight.
+
+16
+00:01:06.144 --> 00:01:09.396
+Draw the first value horizontally and the
+second one vertically,
+
+17
+00:01:09.396 --> 00:01:12.546
+and the crowd becomes a lattice. A golden
+integer lives in two
+
+18
+00:01:12.546 --> 00:01:15.235
+worlds, and two of them are never close in
+both.
+
+19
+00:01:17.600 --> 00:01:20.810
+In this ring we can divide with a remainder,
+so there are prime
+
+20
+00:01:20.810 --> 00:01:24.118
+numbers, and every number is a product of
+primes in one way.
+
+21
+00:01:24.818 --> 00:01:30.026
+Some old primes break. Eleven is the product
+of 3 + φ and 4 − φ.
+
+22
+00:01:30.726 --> 00:01:33.492
+Five is the square of its own square root. But
+
+23
+00:01:33.492 --> 00:01:35.786
+two, three and seven remain prime.
+
+24
+00:01:36.486 --> 00:01:40.614
+The rule depends only on the last digit. A
+prime that ends with one or nine
+
+25
+00:01:40.614 --> 00:01:44.277
+splits in two, a prime that ends with three or
+seven does not.
+
+26
+00:01:46.633 --> 00:01:51.206
+Now keep only the points inside a horizontal
+strip, and look at them from above.
+
+27
+00:01:51.906 --> 00:01:55.607
+We see long steps and short steps, in the
+golden ratio, in an order
+
+28
+00:01:55.607 --> 00:01:58.841
+that never repeats. This is the simplest
+quasicrystal.
+
+29
+00:01:59.541 --> 00:02:04.083
+Two worlds, one ring. Everything in this book
+comes from here.

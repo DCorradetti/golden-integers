@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.097
+An icosahedron can be rotated into itself in
+sixty ways.
+
+2
+00:00:04.097 --> 00:00:07.466
+Hamilton taught us to write a rotation as a
+quaternion, and
+
+3
+00:00:07.466 --> 00:00:10.628
+each rotation can be written twice, with two
+signs.
+
+4
+00:00:11.328 --> 00:00:15.032
+So we have one hundred and twenty quaternions.
+They form a group,
+
+5
+00:00:15.032 --> 00:00:18.473
+and their coordinates are golden numbers
+divided by two.
+
+6
+00:00:26.833 --> 00:00:30.409
+They are points in dimension four, all at
+distance one from the
+
+7
+00:00:30.409 --> 00:00:33.497
+origin, and they are the vertices of the
+600-cell.
+
+8
+00:00:34.197 --> 00:00:38.907
+We can cut it in slices, as in a tomography.
+First a point, then an icosahedron,
+
+9
+00:00:38.907 --> 00:00:43.573
+then a dodecahedron, a larger icosahedron, and
+in the middle thirty points.
+
+10
+00:00:45.933 --> 00:00:49.810
+Now add them in all possible ways. The sums
+are called icosians, and
+
+11
+00:00:49.810 --> 00:00:53.423
+they form a ring, the largest ring of integers
+of its kind.
+
+12
+00:00:55.767 --> 00:00:58.944
+Forget for a moment that φ is a number, and
+count it as a new
+
+13
+00:00:58.944 --> 00:01:02.225
+direction. Four golden coordinates are eight
+ordinary ones. The
+
+14
+00:01:02.225 --> 00:01:04.819
+icosians become a lattice in dimension eight.
+
+15
+00:01:05.519 --> 00:01:09.925
+In dimension eight there is a famous lattice,
+E₈. Is it the same one? Many
+
+16
+00:01:09.925 --> 00:01:14.045
+texts say yes. The honest answer is that it
+depends on the ruler.
+
+17
+00:01:16.400 --> 00:01:20.002
+The square of a length is a golden number, a +
+bφ. We must extract
+
+18
+00:01:20.002 --> 00:01:23.471
+from it an ordinary number, and there is more
+than one way.
+
+19
+00:01:24.171 --> 00:01:28.739
+The most natural one is the trace, the sum of
+the two values. With the trace the
+
+20
+00:01:28.739 --> 00:01:32.757
+lattice has determinant six hundred and twenty
+five. It is not E₈.
+
+21
+00:01:33.457 --> 00:01:37.210
+The other way is to take simply a + b. The
+determinant becomes one, and
+
+22
+00:01:37.210 --> 00:01:40.790
+the two hundred and forty shortest vectors are
+the roots of E₈.
+
+23
+00:01:43.133 --> 00:01:46.590
+Where do they come from? One hundred and
+twenty are the vertices of our
+
+24
+00:01:46.590 --> 00:01:50.394
+polytope. The others are the same polytope,
+smaller by the golden number.
+
+25
+00:01:51.094 --> 00:01:54.126
+Two copies of a forbidden figure, one inside
+the other,
+
+26
+00:01:54.126 --> 00:01:57.078
+make the most perfect lattice of dimension
+eight.

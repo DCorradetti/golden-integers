@@ -1,0 +1,119 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.941
+Some systems of roots have two lengths. In the
+plane we can take a square, and
+
+2
+00:00:04.941 --> 00:00:08.870
+add its diagonals. The ratio between the
+squares of the lengths is two.
+
+3
+00:00:17.233 --> 00:00:20.987
+With the golden integers a new ratio is
+possible. Could there be a system
+
+4
+00:00:20.987 --> 00:00:24.527
+with two shells, one larger than the other by
+the golden number?
+
+5
+00:00:25.227 --> 00:00:30.295
+There is an obvious example. Take a decagon,
+and draw it again, larger by φ.
+
+6
+00:00:30.995 --> 00:00:35.466
+Nothing really happens. A reflection depends
+only on the direction of the root, and
+
+7
+00:00:35.466 --> 00:00:39.540
+the directions are the same. The second shell
+is a shadow of the first.
+
+8
+00:00:41.900 --> 00:00:46.477
+So the true question is another one. Can the
+second shell have new directions?
+
+9
+00:00:47.177 --> 00:00:51.054
+In dimension four there would be a lot of
+space. The vectors with the right
+
+10
+00:00:51.054 --> 00:00:54.457
+length are many, and it is reasonable to hope
+for a surprise.
+
+11
+00:00:56.800 --> 00:01:00.534
+There is no surprise. A theorem of the book
+says that whenever the squares of the
+
+12
+00:01:00.534 --> 00:01:04.103
+lengths have a golden ratio, the large shell
+is the small one, enlarged.
+
+13
+00:01:04.803 --> 00:01:07.725
+The proof is short. Two roots of different
+length must have
+
+14
+00:01:07.725 --> 00:01:10.204
+an angle whose cosine is severely restricted.
+
+15
+00:01:10.904 --> 00:01:14.164
+When we write the restriction, a two or a
+three has to be a square
+
+16
+00:01:14.164 --> 00:01:17.474
+among the golden numbers. But the square root
+of two is not golden,
+
+17
+00:01:17.474 --> 00:01:20.194
+and the square root of three is not golden
+either.
+
+18
+00:01:20.894 --> 00:01:23.713
+All the oblique positions disappear, one after
+the
+
+19
+00:01:23.713 --> 00:01:26.050
+other. Only the parallel ones remain.
+
+20
+00:01:28.400 --> 00:01:33.227
+Is the hypothesis necessary? Yes. In the
+plane, if we allow another ratio, we find
+
+21
+00:01:33.227 --> 00:01:37.775
+twenty vectors in two shells, the second one
+rotated by eighteen degrees.
+
+22
+00:01:38.475 --> 00:01:42.070
+It is a true exception, and the theorem stops
+exactly before it.
+
+23
+00:01:44.433 --> 00:01:47.086
+This is what rigidity means. The golden number
+can
+
+24
+00:01:47.086 --> 00:01:49.936
+enlarge a figure, but it cannot invent a new
+one.

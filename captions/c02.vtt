@@ -1,0 +1,127 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.788
+What is an integer? In dimension one everybody
+knows the answer.
+
+2
+00:00:04.788 --> 00:00:08.135
+In dimension two, four and eight it took a
+century.
+
+3
+00:00:16.500 --> 00:00:19.711
+Gauss took the complex numbers with integral
+coordinates. They
+
+4
+00:00:19.711 --> 00:00:22.862
+form a square lattice, and four of them have
+length one.
+
+5
+00:00:23.562 --> 00:00:26.658
+Eisenstein preferred the triangles. In his
+lattice the
+
+6
+00:00:26.658 --> 00:00:29.259
+units are six, the vertices of a hexagon.
+
+7
+00:00:31.600 --> 00:00:34.800
+What do the two have in common? The number one
+belongs to the
+
+8
+00:00:34.800 --> 00:00:37.947
+set. Sums, products and conjugates stay
+inside. And the norm
+
+9
+00:00:37.947 --> 00:00:40.296
+of every element is an ordinary integer.
+
+10
+00:00:40.996 --> 00:00:43.919
+A lattice with these properties is called an
+order. The
+
+11
+00:00:43.919 --> 00:00:46.507
+best ones are those that cannot be enlarged.
+
+12
+00:00:48.867 --> 00:00:52.758
+In dimension four Hurwitz discovered something
+strange. The quaternions with
+
+13
+00:00:52.758 --> 00:00:56.695
+integral coordinates have eight units, but
+they are not the best choice.
+
+14
+00:00:57.395 --> 00:01:00.804
+In the middle of each cube there is room for
+another point. With
+
+15
+00:01:00.804 --> 00:01:03.947
+the halves we obtain twenty four units, the
+vertices of the
+
+16
+00:01:03.947 --> 00:01:07.021
+24-cell, a figure that exists only in
+dimension four.
+
+17
+00:01:09.367 --> 00:01:13.951
+In dimension eight the same trick works again,
+but it is so delicate that the first
+
+18
+00:01:13.951 --> 00:01:18.233
+attempts were wrong. Coxeter gave the final
+answer in nineteen forty six.
+
+19
+00:01:18.933 --> 00:01:22.917
+The integral octonions have two hundred and
+forty units. They are the
+
+20
+00:01:22.917 --> 00:01:26.574
+roots of E₈, the most symmetric lattice of
+dimension eight.
+
+21
+00:01:28.933 --> 00:01:32.304
+Four, six, twenty four, two hundred and forty.
+In this list
+
+22
+00:01:32.304 --> 00:01:35.181
+one figure is missing, and it is a famous one.
+
+23
+00:01:35.881 --> 00:01:40.034
+There is no pentagon, no icosahedron, and not
+even the polytope with one hundred
+
+24
+00:01:40.034 --> 00:01:44.021
+and twenty vertices. For ordinary integers the
+number five is forbidden.
+
+25
+00:01:44.721 --> 00:01:48.320
+The definition of an order is good. We shall
+not touch it. We shall only
+
+26
+00:01:48.320 --> 00:01:51.719
+change the numbers that go into it, and accept
+the golden ones.

@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.887
+We have a lattice in dimension eight, made of
+icosians and
+
+2
+00:00:03.887 --> 00:00:06.925
+measured with the trace. Its determinant is
+six hundred and
+
+3
+00:00:06.925 --> 00:00:09.543
+twenty five, that is five to the fourth power.
+
+4
+00:00:10.243 --> 00:00:14.711
+A determinant larger than one means that there
+is empty room. We can add new points,
+
+5
+00:00:14.711 --> 00:00:18.843
+and the lattice becomes denser. If we fill it
+completely we arrive at E₈.
+
+6
+00:00:19.543 --> 00:00:21.495
+In how many ways can we do it?
+
+7
+00:00:29.833 --> 00:00:34.491
+The room is measured by a finite object. Take
+the dual lattice, and forget the points
+
+8
+00:00:34.491 --> 00:00:38.632
+that we already have. There remain six hundred
+and twenty five classes.
+
+9
+00:00:39.332 --> 00:00:42.414
+And they are not a shapeless set. They are the
+matrices with
+
+10
+00:00:42.414 --> 00:00:45.497
+two rows and two columns, whose entries are
+the numbers from
+
+11
+00:00:45.497 --> 00:00:48.110
+zero to four, with the arithmetic modulo five.
+
+12
+00:00:50.467 --> 00:00:53.625
+To fill the room we must choose twenty five of
+these matrices,
+
+13
+00:00:53.625 --> 00:00:56.473
+closed under addition, and all of determinant
+zero.
+
+14
+00:00:57.173 --> 00:01:00.694
+There are two natural families. The matrices
+that kill a given
+
+15
+00:01:00.694 --> 00:01:04.407
+direction, and the matrices whose image is a
+given direction.
+
+16
+00:01:06.767 --> 00:01:10.057
+How many directions are there in a plane with
+coordinates
+
+17
+00:01:10.057 --> 00:01:13.520
+modulo five? Twenty four vectors that are not
+zero, and each
+
+18
+00:01:13.520 --> 00:01:16.252
+direction has four of them. Six directions.
+
+19
+00:01:16.952 --> 00:01:19.947
+Six for the first family, six for the second.
+
+20
+00:01:19.947 --> 00:01:22.859
+Twelve lattices, and all of them are E₈.
+
+21
+00:01:25.200 --> 00:01:28.739
+Six is also the number of the axes that join
+two opposite
+
+22
+00:01:28.739 --> 00:01:32.280
+vertices of the icosahedron. It is not a
+coincidence.
+
+23
+00:01:32.980 --> 00:01:36.368
+The group of the icosians acts on the six
+directions exactly as
+
+24
+00:01:36.368 --> 00:01:39.468
+the rotations of the icosahedron act on the
+six axes.
+
+25
+00:01:41.833 --> 00:01:46.029
+So the question is E₈ hidden among the
+icosians has a precise answer.
+
+26
+00:01:46.029 --> 00:01:49.684
+Yes, twelve times, six on the left and six on
+the right.
