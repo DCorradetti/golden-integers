@@ -1,0 +1,391 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.994
+Here are 1048 changes. Some go up, others go
+down.
+
+2
+00:00:07.744 --> 00:00:13.310
+547 go down, and only 501 go up. So we expect
+that the average goes down.
+
+3
+00:00:15.060 --> 00:00:17.871
+But the average goes up. There is no trick.
+The
+
+4
+00:00:17.871 --> 00:00:20.693
+changes that go up are, in general, larger.
+
+5
+00:00:22.443 --> 00:00:25.188
+We did not invent these numbers. They come
+from a
+
+6
+00:00:25.188 --> 00:00:27.735
+very symmetric figure in dimension eight.
+
+7
+00:00:36.600 --> 00:00:39.936
+The figure is E8, a set of two hundred and
+forty points. We
+
+8
+00:00:39.936 --> 00:00:43.103
+can build it in two parts. First, one hundred
+and twelve
+
+9
+00:00:43.103 --> 00:00:46.068
+points, where only two coordinates are not
+zero.
+
+10
+00:00:47.818 --> 00:00:50.925
+Then one hundred and twenty eight points,
+where all the eight
+
+11
+00:00:50.925 --> 00:00:54.031
+coordinates are one half, or minus one half.
+But we take only
+
+12
+00:00:54.031 --> 00:00:56.624
+the points with an even number of minus signs.
+
+13
+00:00:58.374 --> 00:01:01.777
+We can also take the odd ones. If we reflect
+one coordinate, the
+
+14
+00:01:01.777 --> 00:01:05.179
+first choice becomes the second. So there are
+two ways to finish
+
+15
+00:01:05.179 --> 00:01:07.981
+the same figure, and for a ruler they are
+equal.
+
+16
+00:01:10.333 --> 00:01:15.034
+Now we add something that a ruler does not
+see. A multiplication. We use quaternions,
+
+17
+00:01:15.034 --> 00:01:19.679
+that have four parts, one real and three
+imaginary. And their parts are numbers that
+
+18
+00:01:19.679 --> 00:01:23.579
+contain a square root. For example, the square
+root of twenty six.
+
+19
+00:01:25.329 --> 00:01:29.128
+There are two systems where we can multiply,
+and we never go out. They have one
+
+20
+00:01:29.128 --> 00:01:32.830
+hundred and twelve of the points in common.
+All the others are exchanged. One
+
+21
+00:01:32.830 --> 00:01:36.638
+hundred and twenty eight go out, and one
+hundred and twenty eight come in.
+
+22
+00:01:38.388 --> 00:01:41.538
+And if we fix an imaginary unit in the first
+system,
+
+23
+00:01:41.538 --> 00:01:44.332
+there is only one way to do this exchange.
+
+24
+00:01:46.667 --> 00:01:52.309
+What can the multiplication see? A square root
+has two signs. So each point has two
+
+25
+00:01:52.309 --> 00:01:57.454
+lengths, one for plus and one for minus.
+Together, they make always one.
+
+26
+00:01:59.204 --> 00:02:02.512
+But one can be larger than the other. We write
+the difference.
+
+27
+00:02:02.512 --> 00:02:05.713
+So every point has a place between minus one
+and one, and at
+
+28
+00:02:05.713 --> 00:02:08.204
+the centre the two lengths are in balance.
+
+29
+00:02:10.567 --> 00:02:14.114
+Each exchange is described by only three whole
+numbers. The sum of
+
+30
+00:02:14.114 --> 00:02:17.769
+their squares is the number under the root.
+For twenty six there are
+
+31
+00:02:17.769 --> 00:02:20.975
+four ways, if we respect some rules about even
+and odd.
+
+32
+00:02:22.725 --> 00:02:25.634
+And from these three numbers we can write
+immediately the
+
+33
+00:02:25.634 --> 00:02:28.282
+places of all the two hundred and forty
+points.
+
+34
+00:02:30.633 --> 00:02:34.757
+We do this for all the 1048 pairs of one large
+case. These are the points
+
+35
+00:02:34.757 --> 00:02:38.566
+that go out. In the limit, five of six are in
+the central half.
+
+36
+00:02:40.316 --> 00:02:44.209
+And these are the points that come in. There
+is a peak at the centre.
+
+37
+00:02:44.209 --> 00:02:48.408
+Sixteen of the new points, one in eight, are
+in balance, or very near.
+
+38
+00:02:50.158 --> 00:02:54.249
+We know also who they are. Eight of them are
+always exactly in balance, for
+
+39
+00:02:54.249 --> 00:02:58.098
+every pair. The other eight miss it by the
+smallest possible step.
+
+40
+00:03:00.433 --> 00:03:04.163
+Then we compare the two groups. The averages
+are equal. The
+
+41
+00:03:04.163 --> 00:03:08.083
+averages of the squares are equal, and also of
+the cubes. This
+
+42
+00:03:08.083 --> 00:03:11.304
+is exact, and it is true for every single
+pair.
+
+43
+00:03:13.054 --> 00:03:16.129
+With the fourth power, something changes. The
+two
+
+44
+00:03:16.129 --> 00:03:18.702
+averages are never equal. In no pair.
+
+45
+00:03:20.452 --> 00:03:23.638
+So the two groups have the same centre and the
+same width.
+
+46
+00:03:23.638 --> 00:03:26.824
+Only a finer measure, that gives more weight
+to the points
+
+47
+00:03:26.824 --> 00:03:29.491
+far from the centre, can see the difference.
+
+48
+00:03:31.833 --> 00:03:35.629
+Why four? The two groups differ only in the
+parity of the minus signs.
+
+49
+00:03:35.629 --> 00:03:38.970
+To see this parity, we must multiply all the
+eight signs.
+
+50
+00:03:40.720 --> 00:03:44.053
+But our difference takes the signs two at a
+time. With the square we
+
+51
+00:03:44.053 --> 00:03:47.195
+reach four of them, with the cube six. They
+are not enough.
+
+52
+00:03:48.945 --> 00:03:51.743
+Only with the fourth power we can take all the
+eight.
+
+53
+00:03:51.743 --> 00:03:54.263
+And exactly there, the two groups separate.
+
+54
+00:03:56.013 --> 00:04:00.516
+There are one hundred and five ways to divide
+eight signs in four couples.
+
+55
+00:04:00.516 --> 00:04:04.835
+We add the contributions of all these ways,
+and we find the change. And
+
+56
+00:04:04.835 --> 00:04:08.431
+because of even and odd numbers, the sum is
+never zero.
+
+57
+00:04:10.767 --> 00:04:15.171
+So for each pair we ask if the fourth power
+goes up or down. The answer has a
+
+58
+00:04:15.171 --> 00:04:19.711
+beautiful picture. Each pair is a point with
+whole coordinates on a sphere.
+
+59
+00:04:21.461 --> 00:04:24.992
+We draw the sphere as a flat map that keeps
+the areas. Where it is
+
+60
+00:04:24.992 --> 00:04:28.292
+red, the change goes down. Where it is green,
+it goes up.
+
+61
+00:04:30.042 --> 00:04:34.216
+There are four red regions, and they are all
+equal. In fact we can change the
+
+62
+00:04:34.216 --> 00:04:38.206
+sign of two of our three numbers, and nothing
+happens to the balance.
+
+63
+00:04:39.956 --> 00:04:43.097
+When the numbers are larger and larger, the
+points cover the
+
+64
+00:04:43.097 --> 00:04:46.186
+sphere in a uniform way. This is a deep
+theorem. And so, to
+
+65
+00:04:46.186 --> 00:04:49.105
+count the pairs, we only need to measure the
+areas.
+
+66
+00:04:51.467 --> 00:04:55.701
+The red part is 51.67%. It is a little more
+than one half.
+
+67
+00:04:55.701 --> 00:04:59.236
+So in the limit, most of the changes go down.
+
+68
+00:05:00.986 --> 00:05:05.171
+This number is not only a measure on a
+picture. There is an exact formula,
+
+69
+00:05:05.171 --> 00:05:08.928
+with the square root of two, the square root
+of three, and pi.
+
+70
+00:05:10.678 --> 00:05:15.214
+But the highest point of the green part is
+about three times larger than the
+
+71
+00:05:15.214 --> 00:05:19.224
+deepest point of the red one. So the average
+goes up, by 1/160.
+
+72
+00:05:21.567 --> 00:05:25.393
+For small numbers the majority can be
+different. With the square root of
+
+73
+00:05:25.393 --> 00:05:29.309
+twenty six there are only four pairs. Three go
+up, and one goes down.
+
+74
+00:05:31.059 --> 00:05:34.953
+And in a larger case, with ninety six pairs,
+only forty go down.
+
+75
+00:05:34.953 --> 00:05:38.367
+The majority needs large numbers, and some
+patience.
+
+76
+00:05:40.733 --> 00:05:44.285
+The fourth powers are never equal. But how
+near can they be? And
+
+77
+00:05:44.285 --> 00:05:47.781
+here we made the exchange at the prime number
+two. What happens
+
+78
+00:05:47.781 --> 00:05:50.583
+at the other primes? These questions are open.
+
+79
+00:05:52.933 --> 00:05:56.970
+Two figures that no ruler can distinguish. A
+multiplication can do it. And
+
+80
+00:05:56.970 --> 00:06:00.711
+it shows us a world where most go down, and
+the average goes up.
