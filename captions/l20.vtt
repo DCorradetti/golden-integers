@@ -1,0 +1,322 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.974
+There are four algebras in which one can
+divide and which have a
+
+2
+00:00:04.974 --> 00:00:09.111
+multiplicative length. The real numbers, the
+complex numbers, the
+
+3
+00:00:09.111 --> 00:00:13.567
+quaternions and the octonions. Their
+dimensions are one, two, four and
+
+4
+00:00:13.567 --> 00:00:14.199
+eight.
+
+5
+00:00:15.949 --> 00:00:20.299
+With the octonions one can build the
+exceptional Lie algebras. But for a long time
+
+6
+00:00:20.299 --> 00:00:24.156
+each of them had its own construction, and
+nobody saw a common plan.
+
+7
+00:00:36.600 --> 00:00:40.611
+In the fifties and in the sixties Hans
+Freudenthal and Jacques Tits found the
+
+8
+00:00:40.611 --> 00:00:44.830
+plan. They wrote the four algebras on the two
+sides of a square, and in each cell
+
+9
+00:00:44.830 --> 00:00:48.361
+they put a Lie algebra, built from the row and
+from the column.
+
+10
+00:00:50.111 --> 00:00:53.385
+In the first cell there are the rotations of
+the space, of
+
+11
+00:00:53.385 --> 00:00:57.023
+dimension three. Then the algebras become
+larger and larger.
+
+12
+00:00:58.773 --> 00:01:05.219
+In the last row we find F₄, E₆, E₇, E₈. All of
+them, one after the other.
+
+13
+00:01:11.167 --> 00:01:14.272
+Why is it called magic? Because it is
+symmetric. If we
+
+14
+00:01:14.272 --> 00:01:17.800
+exchange the row and the column we find the
+same algebra.
+
+15
+00:01:19.550 --> 00:01:23.303
+In the construction of Tits it is a surprise.
+The row and the column have
+
+16
+00:01:23.303 --> 00:01:27.056
+completely different roles. One enters through
+its derivations, the other
+
+17
+00:01:27.056 --> 00:01:30.339
+through a Jordan algebra. And still the result
+is the same.
+
+18
+00:01:36.300 --> 00:01:40.111
+In two thousand and three Chris Barton and
+Anthony Sudbery found a
+
+19
+00:01:40.111 --> 00:01:43.998
+description where the symmetry is evident. The
+key is triality.
+
+20
+00:01:45.748 --> 00:01:49.889
+Take three rotations, one for x, one for y and
+one for the product. We ask
+
+21
+00:01:49.889 --> 00:01:54.142
+that they are compatible with the
+multiplication. For the octonions, when we
+
+22
+00:01:54.142 --> 00:01:57.749
+choose one of the three, the other two follow,
+up to a sign.
+
+23
+00:01:59.499 --> 00:02:03.974
+The infinitesimal triples of this kind form a
+Lie algebra. For the four
+
+24
+00:02:03.974 --> 00:02:07.942
+algebras its dimension is zero, two, nine and
+twenty eight.
+
+25
+00:02:13.900 --> 00:02:17.584
+Now the recipe. Take the triality of the row,
+the triality of the
+
+26
+00:02:17.584 --> 00:02:21.437
+column, and three copies of the product of the
+two algebras. That is
+
+27
+00:02:21.437 --> 00:02:24.578
+all, and the row and the column have the same
+role.
+
+28
+00:02:26.328 --> 00:02:29.931
+For the last cell we count. Twenty eight, plus
+twenty eight, plus
+
+29
+00:02:29.931 --> 00:02:33.618
+three times sixty four. Two hundred and forty
+eight. It is E₈.
+
+30
+00:02:35.368 --> 00:02:40.400
+For the first one, zero, plus zero, plus three
+times one. It is three.
+
+31
+00:02:42.150 --> 00:02:46.536
+For quaternions and octonions, nine, plus
+twenty eight, plus three
+
+32
+00:02:46.536 --> 00:02:50.442
+times thirty two. One hundred and thirty
+three, our E₇.
+
+33
+00:02:56.400 --> 00:03:00.503
+Now we write on the sides four golden rings.
+The golden integers, the
+
+34
+00:03:00.503 --> 00:03:04.499
+numbers of the decagon, the icosians, and the
+golden octonions.
+
+35
+00:03:06.249 --> 00:03:09.665
+All the characters of this book are here, in
+the right order.
+
+36
+00:03:09.665 --> 00:03:13.276
+Dimension one, two, four and eight over the
+golden integers.
+
+37
+00:03:15.026 --> 00:03:18.067
+Each of them is made of integers. So we can
+hope
+
+38
+00:03:18.067 --> 00:03:20.662
+that each cell also becomes integral.
+
+39
+00:03:26.600 --> 00:03:30.208
+In each cell there is a natural lattice, the
+integral trialities
+
+40
+00:03:30.208 --> 00:03:33.534
+and the integral products. We take two of its
+elements, and
+
+41
+00:03:33.534 --> 00:03:36.828
+compute their bracket. Do we come back to the
+lattice?
+
+42
+00:03:38.578 --> 00:03:42.441
+Not always. Sometimes the result falls between
+the points.
+
+43
+00:03:44.191 --> 00:03:48.466
+But one can choose, inside the same algebra,
+the elements whose brackets
+
+44
+00:03:48.466 --> 00:03:53.157
+respect the natural lattice. They form a Lie
+lattice, closed under the bracket,
+
+45
+00:03:53.157 --> 00:03:57.266
+and of full dimension. So each cell has its
+golden integral form.
+
+46
+00:04:03.200 --> 00:04:07.066
+How far does the bracket go out? We ask which
+denominators appear.
+
+47
+00:04:08.816 --> 00:04:12.314
+One would expect trouble at two and at three,
+because these are
+
+48
+00:04:12.314 --> 00:04:15.339
+the difficult primes for the exceptional
+algebras.
+
+49
+00:04:17.089 --> 00:04:21.826
+A computer did the computation, with exact
+numbers, on the ten cells that are
+
+50
+00:04:21.826 --> 00:04:26.443
+different. Three never appears. Two appears,
+always to the first power.
+
+51
+00:04:28.193 --> 00:04:32.041
+And look where. In the first row and in the
+first column there is no
+
+52
+00:04:32.041 --> 00:04:35.347
+denominator. In the other nine cells it is
+always two.
+
+53
+00:04:41.300 --> 00:04:45.415
+It is the third time that we meet this number.
+In the Albert algebra it was the
+
+54
+00:04:45.415 --> 00:04:49.529
+only denominator of the product of Jordan. In
+E₇ it was the small piece missing
+
+55
+00:04:49.529 --> 00:04:52.956
+in the middle. Here it is the only obstruction
+of the square.
+
+56
+00:04:54.706 --> 00:04:57.935
+In the golden ring two is a prime, and the
+numbers modulo two
+
+57
+00:04:57.935 --> 00:05:01.217
+form a field with four elements. This is
+perhaps a part of the
+
+58
+00:05:01.217 --> 00:05:03.637
+explanation, but we do not have the rest.
+
+59
+00:05:09.600 --> 00:05:14.330
+We must be honest about this last fact. The
+existence of the integral forms has a
+
+60
+00:05:14.330 --> 00:05:18.959
+proof with pencil and paper. The exact
+denominator is known by computation.
+
+61
+00:05:20.709 --> 00:05:23.898
+The largest case has four hundred and ninety
+six ordinary
+
+62
+00:05:23.898 --> 00:05:26.721
+dimensions, twice two hundred and forty eight.
+
+63
+00:05:28.471 --> 00:05:32.753
+A computation tells us that something is true.
+It does not tell us why.
+
+64
+00:05:38.700 --> 00:05:42.576
+The magic square has sixteen cells and one bad
+prime. To find a proof
+
+65
+00:05:42.576 --> 00:05:46.028
+that explains it is one of the open problems
+of the book.

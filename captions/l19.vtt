@@ -1,0 +1,355 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.302
+At the end of the nineteenth century Wilhelm
+Killing made a list of all the simple
+
+2
+00:00:05.302 --> 00:00:09.686
+continuous symmetries. There are four infinite
+families, and five exceptions.
+
+3
+00:00:11.436 --> 00:00:16.049
+The exceptions are G₂, F₄, E₆, E₇, E₈. They do
+not belong to any
+
+4
+00:00:16.049 --> 00:00:20.119
+family, and all of them are related to the
+octonions.
+
+5
+00:00:21.869 --> 00:00:26.172
+In this film we build E₇, of dimension one
+hundred and thirty three, starting
+
+6
+00:00:26.172 --> 00:00:30.111
+from the golden Albert algebra. And we do it
+without any fraction.
+
+7
+00:00:41.433 --> 00:00:46.348
+The instrument is a machine, discovered
+independently by Jacques Tits, Isaiah Kantor
+
+8
+00:00:46.348 --> 00:00:50.928
+and Max Koecher. You put in a Jordan algebra,
+and a Lie algebra comes out.
+
+9
+00:00:55.733 --> 00:01:00.309
+To understand it, let us feed it with the
+simplest thing, the ordinary numbers.
+
+10
+00:01:02.059 --> 00:01:05.987
+On a line we can translate, and we can dilate.
+If we add the
+
+11
+00:01:05.987 --> 00:01:09.980
+point at infinity we can also translate around
+infinity, that
+
+12
+00:01:09.980 --> 00:01:12.849
+is, invert, translate, and invert again.
+
+13
+00:01:14.599 --> 00:01:18.530
+Translations, dilations, and translations at
+infinity. Three pieces,
+
+14
+00:01:18.530 --> 00:01:22.404
+each of dimension one. Together they are the
+transformations of the
+
+15
+00:01:22.404 --> 00:01:25.545
+projective line, a Lie algebra of dimension
+three.
+
+16
+00:01:30.367 --> 00:01:34.183
+The machine does the same with any Jordan
+algebra. On the right there is a
+
+17
+00:01:34.183 --> 00:01:37.947
+copy of the algebra, that plays the role of
+the translations. On the left
+
+18
+00:01:37.947 --> 00:01:41.609
+another copy, the translations at infinity. In
+the middle there are the
+
+19
+00:01:41.609 --> 00:01:45.056
+transformations which respect the structure,
+as the dilations.
+
+20
+00:01:46.806 --> 00:01:49.308
+Two translations on the same side commute. A
+
+21
+00:01:49.308 --> 00:01:52.515
+transformation of the middle moves the
+translations.
+
+22
+00:01:54.265 --> 00:01:57.319
+And one translation from the right with one
+from the left give an
+
+23
+00:01:57.319 --> 00:02:00.200
+element of the middle. This is the heart of
+the machine.
+
+24
+00:02:05.000 --> 00:02:07.768
+Now let us put in the golden Albert algebra.
+The
+
+25
+00:02:07.768 --> 00:02:10.209
+two sides have dimension twenty seven.
+
+26
+00:02:11.959 --> 00:02:16.097
+The middle has dimension seventy nine. It
+contains the algebra
+
+27
+00:02:16.097 --> 00:02:19.617
+E₆, of dimension seventy eight, and one
+dilation.
+
+28
+00:02:21.367 --> 00:02:24.982
+Twenty seven, plus seventy nine, plus twenty
+seven.
+
+29
+00:02:24.982 --> 00:02:27.996
+One hundred and thirty three. It is E₇.
+
+30
+00:02:32.800 --> 00:02:35.616
+With the golden integers we must be careful.
+Are
+
+31
+00:02:35.616 --> 00:02:37.919
+there denominators in the brackets?
+
+32
+00:02:39.669 --> 00:02:43.764
+If we use the product of Jordan, a half
+appears at every step, and we expect
+
+33
+00:02:43.764 --> 00:02:47.913
+even a quarter. But the quarters cancel, and
+when we use the right operation,
+
+34
+00:02:47.913 --> 00:02:51.611
+the triple product of three matrices, also the
+halves disappear.
+
+35
+00:02:53.361 --> 00:02:58.069
+No fraction. The structure is defined on the
+golden integers from the beginning.
+
+36
+00:03:02.867 --> 00:03:05.840
+There is a more severe test. Reduce the
+algebra
+
+37
+00:03:05.840 --> 00:03:08.431
+modulo a prime, and see what remains.
+
+38
+00:03:10.181 --> 00:03:14.525
+To find an integral form of a Lie algebra is
+easy. It is enough to multiply
+
+39
+00:03:14.525 --> 00:03:19.119
+everything by a large number. But then, at
+some primes, the form collapses.
+
+40
+00:03:20.869 --> 00:03:25.542
+Here it does not happen. At every prime,
+without exception, what remains is
+
+41
+00:03:25.542 --> 00:03:29.780
+again of type E₇. Even at two, where these
+things usually break.
+
+42
+00:03:34.600 --> 00:03:37.635
+There is a subtle point, and in the literature
+it is easy to
+
+43
+00:03:37.635 --> 00:03:40.823
+fall into it. One could try to build the
+middle using only what
+
+44
+00:03:40.823 --> 00:03:43.400
+comes from the two sides, with their brackets.
+
+45
+00:03:45.150 --> 00:03:48.319
+With real numbers one obtains everything. With
+golden
+
+46
+00:03:48.319 --> 00:03:50.901
+integers one obtains almost everything.
+
+47
+00:03:52.651 --> 00:03:57.166
+Let us count modulo two. The middle has one
+hundred and fifty eight binary
+
+48
+00:03:57.166 --> 00:04:01.437
+dimensions. From the sides we reach one
+hundred and fifty six. Two are
+
+49
+00:04:01.437 --> 00:04:05.104
+missing, that is a copy of the field with four
+elements.
+
+50
+00:04:06.854 --> 00:04:10.798
+If we forget them, the algebra is damaged
+exactly at the prime two.
+
+51
+00:04:10.798 --> 00:04:14.566
+And if we use only the ordinary products, in
+place of the triple
+
+52
+00:04:14.566 --> 00:04:17.877
+ones, we reach fifty two. Almost everything is
+lost.
+
+53
+00:04:22.700 --> 00:04:26.131
+Let us look inside. The three vertices of the
+triangle give
+
+54
+00:04:26.131 --> 00:04:29.679
+three commuting directions. If we sort the
+whole algebra with
+
+55
+00:04:29.679 --> 00:04:32.895
+respect to them, we see a system of eighteen
+roots.
+
+56
+00:04:34.645 --> 00:04:37.838
+Six are long, and each has dimension one. They
+come from the
+
+57
+00:04:37.838 --> 00:04:41.138
+golden numbers of the diagonal. Twelve are
+short, and each has
+
+58
+00:04:41.138 --> 00:04:43.835
+dimension eight. They come from the octonions.
+
+59
+00:04:45.585 --> 00:04:49.693
+Six, plus ninety six, plus three for the
+directions, plus twenty eight for
+
+60
+00:04:49.693 --> 00:04:53.662
+the rotations of the octonions. Again one
+hundred and thirty three.
+
+61
+00:04:58.467 --> 00:05:02.185
+Over the real numbers E₇ exists in several
+forms. Which
+
+62
+00:05:02.185 --> 00:05:05.206
+one is ours? The same one in both worlds.
+
+63
+00:05:06.956 --> 00:05:11.598
+It is the form that acts on a generalised
+upper half plane. A point of the
+
+64
+00:05:11.598 --> 00:05:16.428
+ordinary half plane is x plus i y, with y
+positive. Here x and y are matrices
+
+65
+00:05:16.428 --> 00:05:20.817
+of the Albert algebra, and y is positive in
+the sense of matrices.
+
+66
+00:05:22.567 --> 00:05:26.817
+So our integral group is a golden relative of
+the modular group. Instead of
+
+67
+00:05:26.817 --> 00:05:30.556
+a half plane of complex dimension one, there
+is a space of complex
+
+68
+00:05:30.556 --> 00:05:34.432
+dimension twenty seven. In fact two of them,
+one for each world.
+
+69
+00:05:39.233 --> 00:05:42.232
+Let us look back at the road. One hundred and
+twenty
+
+70
+00:05:42.232 --> 00:05:45.461
+quaternions, their ring, its double, a
+triangle of three
+
+71
+00:05:45.461 --> 00:05:48.998
+golden numbers and three golden octonions, and
+a machine.
+
+72
+00:05:50.748 --> 00:05:53.101
+From twenty seven coordinates to one hundred
+and
+
+73
+00:05:53.101 --> 00:05:55.067
+thirty three, without any fraction.

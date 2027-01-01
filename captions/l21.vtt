@@ -1,0 +1,342 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.269
+In the previous films we have put golden
+numbers inside the
+
+2
+00:00:04.269 --> 00:00:07.752
+exceptional algebras. Now we do the opposite.
+We start from a
+
+3
+00:00:07.752 --> 00:00:10.972
+quasicrystal, and we ask which algebras it
+contains.
+
+4
+00:00:23.433 --> 00:00:27.590
+With a crystal the answer is easy. There is a
+group of translations.
+
+5
+00:00:27.590 --> 00:00:31.264
+We can sum them, multiply them, and an algebra
+is ready.
+
+6
+00:00:33.014 --> 00:00:36.983
+Here is the Fibonacci chain, with long steps
+and short steps. We try
+
+7
+00:00:36.983 --> 00:00:40.386
+to translate it, and most of the points fall
+in a gap.
+
+8
+00:00:42.136 --> 00:00:46.761
+A quasicrystal has no translations. It seems
+that there is nothing to multiply.
+
+9
+00:00:52.700 --> 00:00:55.811
+So we use partial translations. We move the
+points that
+
+10
+00:00:55.811 --> 00:00:58.606
+can be moved, and we send the others to zero.
+
+11
+00:01:00.356 --> 00:01:03.777
+They can be multiplied, one after the other.
+The product moves a
+
+12
+00:01:03.777 --> 00:01:07.197
+point only if all the intermediate places
+exist. In this way the
+
+13
+00:01:07.197 --> 00:01:09.692
+operators remember the shape of the chain.
+
+14
+00:01:11.442 --> 00:01:15.046
+We also fix a limit, and we accept only the
+steps that are not longer
+
+15
+00:01:15.046 --> 00:01:18.482
+than the limit. The limit is the only
+parameter that we have.
+
+16
+00:01:24.433 --> 00:01:28.166
+These operators generate an algebra. Its
+symmetric elements,
+
+17
+00:01:28.166 --> 00:01:31.464
+with the recipe of Jordan, form a Jordan
+algebra.
+
+18
+00:01:33.214 --> 00:01:37.721
+And from a Jordan algebra the machine of Tits,
+Kantor and Koecher makes a Lie algebra.
+
+19
+00:01:37.721 --> 00:01:41.744
+So for each value of the limit the
+quasicrystal has its own Lie algebra.
+
+20
+00:01:43.494 --> 00:01:46.376
+Now we can turn the knob, and see what
+happens.
+
+21
+00:01:52.333 --> 00:01:55.301
+Let us begin with a limit smaller than one.
+The shortest
+
+22
+00:01:55.301 --> 00:01:58.148
+tile cannot be crossed, and every point is
+alone.
+
+23
+00:01:59.898 --> 00:02:03.086
+The only operator is the identity, and the Lie
+algebra has
+
+24
+00:02:03.086 --> 00:02:05.920
+dimension three. It knows nothing of the
+chain.
+
+25
+00:02:11.867 --> 00:02:15.811
+Now let the limit be one, or a little more.
+The short tiles open.
+
+26
+00:02:17.561 --> 00:02:22.500
+In the Fibonacci chain two short tiles are
+never adjacent. So the points are joined
+
+27
+00:02:22.500 --> 00:02:26.856
+in pairs, and some of them remain alone. The
+chain is an archipelago.
+
+28
+00:02:28.606 --> 00:02:32.011
+There are only three kinds of points. Those
+that are on the left of a
+
+29
+00:02:32.011 --> 00:02:35.518
+short tile, those that are on the right, and
+those that are alone.
+
+30
+00:02:41.467 --> 00:02:44.907
+Five independent operators come out. The
+identity, the step to
+
+31
+00:02:44.907 --> 00:02:48.180
+the right, the step to the left, and the two
+operators that
+
+32
+00:02:48.180 --> 00:02:51.038
+recognise the left and the right end of a
+pair.
+
+33
+00:02:52.788 --> 00:02:56.599
+Four of the combinations are symmetric, and
+they form the Jordan
+
+34
+00:02:56.599 --> 00:03:00.661
+algebra. The machine gives four, plus five,
+plus four. Thirteen.
+
+35
+00:03:02.411 --> 00:03:05.807
+And it is thirteen for a chain with a few
+points, with a thousand
+
+36
+00:03:05.807 --> 00:03:09.151
+points, or with infinitely many. The algebra
+sees only the local
+
+37
+00:03:09.151 --> 00:03:11.962
+shapes, and the local shapes are always the
+same.
+
+38
+00:03:17.900 --> 00:03:21.653
+We can even recognise it. The points that are
+alone give an algebra of
+
+39
+00:03:21.653 --> 00:03:25.192
+dimension three, the one of the projective
+line. The pairs give an
+
+40
+00:03:25.192 --> 00:03:28.820
+algebra of dimension ten, the symplectic one
+in dimension four.
+
+41
+00:03:30.570 --> 00:03:34.384
+Three plus ten. An island of one point, and an
+island of two.
+
+42
+00:03:40.333 --> 00:03:43.679
+Now let us raise the limit, slowly. One point
+two. Nothing
+
+43
+00:03:43.679 --> 00:03:47.197
+happens. One point five. Nothing. The next
+door opens only at
+
+44
+00:03:47.197 --> 00:03:49.928
+one point six one eight, the golden number.
+
+45
+00:03:51.678 --> 00:03:55.124
+At this exact value the long tiles can be
+crossed too. From any
+
+46
+00:03:55.124 --> 00:03:58.297
+point we can reach any other one, step after
+step. All the
+
+47
+00:03:58.297 --> 00:04:01.392
+islands are joined, and there is a single
+continent.
+
+48
+00:04:07.333 --> 00:04:11.553
+The algebra changes completely. For a piece of
+chain with n points it
+
+49
+00:04:11.553 --> 00:04:15.527
+contains all the matrices with n rows, and the
+Lie algebra is the
+
+50
+00:04:15.527 --> 00:04:18.957
+symplectic one, of dimension n times two n
+plus one.
+
+51
+00:04:20.707 --> 00:04:24.293
+With ten points the dimension is two hundred
+and ten. With one
+
+52
+00:04:24.293 --> 00:04:27.878
+hundred points, twenty thousand one hundred.
+It is no longer a
+
+53
+00:04:27.878 --> 00:04:31.425
+small fixed object. It grows with the square
+of the size.
+
+54
+00:04:37.367 --> 00:04:41.079
+Is this a proof of the aperiodic order? No.
+Take the periodic
+
+55
+00:04:41.079 --> 00:04:44.974
+chain long, long, short, repeated for ever.
+Also there two short
+
+56
+00:04:44.974 --> 00:04:48.450
+tiles are never adjacent, and we find again
+thirteen.
+
+57
+00:04:50.200 --> 00:04:54.215
+What the algebra measures is the local
+structure. The non periodic nature of the
+
+58
+00:04:54.215 --> 00:04:57.979
+chain is hidden in the infinite algebra, which
+is much more difficult.
+
+59
+00:05:03.933 --> 00:05:07.240
+One could also be tempted by a shorter road.
+Take a symbol for
+
+60
+00:05:07.240 --> 00:05:10.546
+each point of the chain, and define the
+product of two symbols
+
+61
+00:05:10.546 --> 00:05:13.356
+with the sum of the points, when the sum
+exists.
+
+62
+00:05:15.106 --> 00:05:18.970
+It is commutative, it is simple, and it is
+wrong. With three points of
+
+63
+00:05:18.970 --> 00:05:22.643
+the chain one can write a case where the rule
+of Jordan fails.
+
+64
+00:05:24.393 --> 00:05:26.992
+With the partial translations the rule is
+always true,
+
+65
+00:05:26.992 --> 00:05:29.408
+because it comes from an associative product.
+
+66
+00:05:35.367 --> 00:05:39.319
+If the steps are shorter than the golden
+number, the quasicrystal is a collection
+
+67
+00:05:39.319 --> 00:05:42.886
+of small islands. When they reach it, it
+becomes a single continent.
+
+68
+00:05:44.636 --> 00:05:48.420
+What are the thresholds in the plane, for the
+decagonal set? And in
+
+69
+00:05:48.420 --> 00:05:51.663
+dimension four, for the icosians? We do not
+know yet.
