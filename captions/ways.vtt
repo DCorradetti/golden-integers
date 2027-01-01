@@ -1,0 +1,410 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.208
+In a city with square blocks we want to go
+from one corner to
+
+2
+00:00:04.208 --> 00:00:07.657
+another, always by a shortest way. How many
+ways are there?
+
+3
+00:00:09.407 --> 00:00:13.310
+It is a famous exercise. We only choose when
+to go to the right, and
+
+4
+00:00:13.310 --> 00:00:16.832
+when to go up. Nobody asks if the next
+crossing is there.
+
+5
+00:00:18.582 --> 00:00:21.515
+On a quasicrystal it is not so easy. Some
+points are
+
+6
+00:00:21.515 --> 00:00:24.472
+missing, and a missing point can close the
+road.
+
+7
+00:00:33.333 --> 00:00:36.549
+These are points of a quasicrystal, with the
+symmetry of the
+
+8
+00:00:36.549 --> 00:00:39.925
+decagon. Two points are neighbours if their
+distance is exactly
+
+9
+00:00:39.925 --> 00:00:43.284
+one, and we can walk only from a neighbour to
+a neighbour.
+
+10
+00:00:45.034 --> 00:00:48.532
+Who decides which points exist? Every point
+has also a second
+
+11
+00:00:48.532 --> 00:00:51.859
+position, in another plane. The point exists
+if the second
+
+12
+00:00:51.859 --> 00:00:55.435
+position is inside a window. Here the window
+is a decagon.
+
+13
+00:00:57.185 --> 00:01:00.665
+If the window is large, there are many points,
+and it is easy
+
+14
+00:01:00.665 --> 00:01:04.202
+to walk. If it is narrow, many points
+disappear. So how narrow
+
+15
+00:01:04.202 --> 00:01:07.076
+can it be, if we want to keep a shortest path?
+
+16
+00:01:09.433 --> 00:01:12.504
+We study a special journey. Here are two
+decagons, and the
+
+17
+00:01:12.504 --> 00:01:15.786
+second is larger by the golden ratio. From
+every corner of the
+
+18
+00:01:15.786 --> 00:01:18.577
+small one, we walk to a corner of the large
+one.
+
+19
+00:01:20.327 --> 00:01:23.572
+If the size of the small decagon is a power of
+the golden
+
+20
+00:01:23.572 --> 00:01:26.988
+ratio, then a shortest walk has a Fibonacci
+number of steps.
+
+21
+00:01:26.988 --> 00:01:29.857
+For the eighth power, it has fifty five steps.
+
+22
+00:01:32.200 --> 00:01:36.014
+Which steps do we use? Only three directions.
+Straight on, a little to the
+
+23
+00:01:36.014 --> 00:01:39.827
+left, and a little to the right. In our
+example thirteen steps go straight
+
+24
+00:01:39.827 --> 00:01:42.963
+on, twenty one to the left, and twenty one to
+the right.
+
+25
+00:01:44.713 --> 00:01:48.840
+If all the points were there, every order
+would be good, and the number of ways would
+
+26
+00:01:48.840 --> 00:01:52.538
+have twenty four digits. But with the window,
+we must check every step.
+
+27
+00:01:54.900 --> 00:01:59.053
+So let us follow the same walk in the second
+plane. There also every step has
+
+28
+00:01:59.053 --> 00:02:03.206
+length one, but the directions are different.
+A straight step moves us by one
+
+29
+00:02:03.206 --> 00:02:06.746
+to the right. The other two go up or down, and
+a little back.
+
+30
+00:02:08.496 --> 00:02:12.401
+And the window is not much larger than one
+step. So there is place only
+
+31
+00:02:12.401 --> 00:02:16.061
+for three levels. One in the middle, one
+above, and one below.
+
+32
+00:02:17.811 --> 00:02:21.247
+The walk goes up and comes back, or it goes
+down and comes back. We
+
+33
+00:02:21.247 --> 00:02:24.471
+call it an excursion. In our example there are
+twenty one.
+
+34
+00:02:26.833 --> 00:02:31.535
+For every excursion we can choose, up or down.
+Two possibilities, twenty one
+
+35
+00:02:31.535 --> 00:02:35.621
+times. So we expect two multiplied by itself
+twenty one times.
+
+36
+00:02:37.371 --> 00:02:40.928
+But this is not the exact answer. The middle
+level is not exactly in
+
+37
+00:02:40.928 --> 00:02:44.275
+the middle of the window. So one of the outer
+levels is a little
+
+38
+00:02:44.275 --> 00:02:47.192
+longer than one, and the other is a little
+shorter.
+
+39
+00:02:48.942 --> 00:02:52.321
+Once in the journey, it happens that on the
+shorter level there is no
+
+40
+00:02:52.321 --> 00:02:55.461
+place at all, and on the longer level there
+are two places.
+
+41
+00:02:57.211 --> 00:03:01.968
+Now we can use the first place, or the second.
+Or we can arrive at the first, make
+
+42
+00:03:01.968 --> 00:03:06.338
+a step to the second, and go back from there.
+So the choices are three.
+
+43
+00:03:08.088 --> 00:03:12.764
+Twenty times two choices, and once three. The
+
+44
+00:03:12.764 --> 00:03:16.860
+number of shortest ways is 3 145 728.
+
+45
+00:03:19.200 --> 00:03:23.580
+How many times does this exception happen, if
+the journey is longer? Once
+
+46
+00:03:23.580 --> 00:03:27.371
+or twice, and never more. Also when the steps
+are millions.
+
+47
+00:03:29.121 --> 00:03:33.528
+The reason is in the arithmetic of the golden
+ratio. An exception must be a golden
+
+48
+00:03:33.528 --> 00:03:37.701
+number inside a small box, and in the box
+there are only five candidates.
+
+49
+00:03:39.451 --> 00:03:43.232
+Then there is a rule of even and odd, that
+comes back every three
+
+50
+00:03:43.232 --> 00:03:47.363
+sizes. It chooses one of them, or two. So the
+number of ways is a power
+
+51
+00:03:47.363 --> 00:03:50.812
+of two, multiplied by three halves or by nine
+quarters.
+
+52
+00:03:53.167 --> 00:03:57.534
+Now we make the window narrower. The walls
+move inside, and the choices disappear.
+
+53
+00:03:57.534 --> 00:04:01.672
+As long as every excursion has at least one
+place, there is still a path.
+
+54
+00:04:03.422 --> 00:04:06.670
+Then the last necessary place touches the
+wall. One
+
+55
+00:04:06.670 --> 00:04:09.467
+moment later, there is no shortest path.
+
+56
+00:04:11.217 --> 00:04:15.932
+For the eighth power this happens when the
+distance from the centre to the
+
+57
+00:04:15.932 --> 00:04:20.393
+side is 1.045. For longer journeys it changes
+a little, and it goes to
+
+58
+00:04:20.393 --> 00:04:24.276
+1.059. This is one quarter of one plus two
+golden ratios.
+
+59
+00:04:26.026 --> 00:04:30.625
+With this limit window all the journeys are
+possible, from the eighth power on.
+
+60
+00:04:32.967 --> 00:04:37.570
+So there is a narrow window, but the freedom
+is still large. With ten steps more,
+
+61
+00:04:37.570 --> 00:04:41.685
+the number of ways becomes, on average, about
+fourteen times larger.
+
+62
+00:04:43.435 --> 00:04:49.038
+And even at the last moment, with the smallest
+window for the eighth power, when
+
+63
+00:04:49.038 --> 00:04:54.260
+the walls touch the last place, we can still
+choose among 262 144 ways.
+
+64
+00:04:56.600 --> 00:05:01.069
+But a traveller on the quasicrystal does not
+see the second plane. It does not know
+
+65
+00:05:01.069 --> 00:05:05.033
+the window, and not even the destination. Can
+it find a shortest way?
+
+66
+00:05:06.783 --> 00:05:10.549
+Yes, and the rule is very simple. Look at the
+two near points, a little
+
+67
+00:05:10.549 --> 00:05:14.314
+to the left and a little to the right. If one
+of them exists, go there,
+
+68
+00:05:14.314 --> 00:05:17.428
+and then come back to the line with the
+opposite step.
+
+69
+00:05:19.178 --> 00:05:22.797
+If there is none, go straight on. With this
+rule the traveller
+
+70
+00:05:22.797 --> 00:05:26.316
+arrives exactly at the right place, in fifty
+five steps.
+
+71
+00:05:28.667 --> 00:05:31.989
+Now we send twenty travellers, two from every
+corner. They all
+
+72
+00:05:31.989 --> 00:05:35.186
+follow the same rule, and they all have the
+same speed.
+
+73
+00:05:36.936 --> 00:05:40.407
+On the way some paths cross, and the
+travellers simply go on.
+
+74
+00:05:40.407 --> 00:05:43.820
+Then they meet, two by two, at the ten corners
+of the larger
+
+75
+00:05:43.820 --> 00:05:46.630
+decagon. And from there they can start again.
+
+76
+00:05:48.380 --> 00:05:52.365
+One window is enough for all this. In an
+earlier construction there were
+
+77
+00:05:52.365 --> 00:05:56.324
+two, a small one to go straight on, and a
+larger one for the turns.
+
+78
+00:05:58.667 --> 00:06:01.511
+We do not know how much time we lose if the
+window is a
+
+79
+00:06:01.511 --> 00:06:04.356
+little narrower. And maybe a window that is
+not centred
+
+80
+00:06:04.356 --> 00:06:07.192
+could be smaller, at least for one of these
+roads.
+
+81
+00:06:09.533 --> 00:06:13.104
+So in a quasicrystal a distance depends on
+something that we do not
+
+82
+00:06:13.104 --> 00:06:16.729
+see. The two points are always the same. But
+if the hidden window is
+
+83
+00:06:16.729 --> 00:06:19.590
+too narrow, the road between them becomes
+longer.
