@@ -1,0 +1,372 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.844
+Among the whole numbers, only one and minus
+one have an inverse.
+
+2
+00:00:04.844 --> 00:00:08.544
+You cannot divide one by three, and find a
+whole number.
+
+3
+00:00:10.294 --> 00:00:15.272
+But if we accept also the golden number, φ,
+things change. φ times φ minus one
+
+4
+00:00:15.272 --> 00:00:19.925
+is exactly one. So φ has an inverse, and all
+its powers have one too.
+
+5
+00:00:21.675 --> 00:00:24.869
+Numbers like these are called units. Today we
+look for
+
+6
+00:00:24.869 --> 00:00:27.603
+them in a beautiful place, the lattice E₈.
+
+7
+00:00:36.567 --> 00:00:40.572
+We begin in dimension four. Here there is a
+figure with twenty four corners,
+
+8
+00:00:40.572 --> 00:00:44.578
+the twenty four cell. If we write its points
+as quaternions, we can multiply
+
+9
+00:00:44.578 --> 00:00:47.727
+them, and the product of two corners is again
+a corner.
+
+10
+00:00:49.477 --> 00:00:52.445
+So every corner has its inverse among the
+others.
+
+11
+00:00:54.195 --> 00:00:58.016
+With the golden number there is a larger
+figure, the six hundred cell.
+
+12
+00:00:58.016 --> 00:01:01.595
+It has one hundred and twenty corners, and the
+same property.
+
+13
+00:01:04.067 --> 00:01:08.565
+Every golden number has a twin, where φ
+becomes minus one over φ. So each of
+
+14
+00:01:08.565 --> 00:01:13.077
+these quaternions lives in two spaces, and
+four dimensions become eight.
+
+15
+00:01:14.827 --> 00:01:18.409
+There, we find two hundred and forty shortest
+vectors. They
+
+16
+00:01:18.409 --> 00:01:21.512
+are the roots of E₈, and all of them are
+units.
+
+17
+00:01:23.262 --> 00:01:27.005
+Is this a property of E₈, or of the golden
+number?
+
+18
+00:01:29.467 --> 00:01:33.428
+To answer, let us change the numbers. In place
+of the square root of
+
+19
+00:01:33.428 --> 00:01:37.506
+five, we take the square root of two, of
+thirteen, of twenty nine, and
+
+20
+00:01:37.506 --> 00:01:41.077
+so on. Each family has its discriminant, which
+we call D.
+
+21
+00:01:42.827 --> 00:01:46.201
+For many of these families the same
+construction works. The
+
+22
+00:01:46.201 --> 00:01:50.032
+quaternions change, their product changes. But
+the shortest vectors
+
+23
+00:01:50.032 --> 00:01:53.713
+form the same figure, the two hundred and
+forty roots of E₈.
+
+24
+00:01:56.167 --> 00:02:00.529
+Now we need a way to see which roots are
+units. Each root has two lengths, one for
+
+25
+00:02:00.529 --> 00:02:04.397
+each space. With the right weights, the sum of
+their squares is one.
+
+26
+00:02:06.147 --> 00:02:09.910
+So only the difference can change. And it
+moves by steps. It is
+
+27
+00:02:09.910 --> 00:02:13.146
+a whole number b, divided by the square root
+of D.
+
+28
+00:02:14.896 --> 00:02:19.288
+This whole number is the label of the root.
+Zero means that the two lengths
+
+29
+00:02:19.288 --> 00:02:23.228
+are equal. A large label means that one of
+them is almost zero.
+
+30
+00:02:25.700 --> 00:02:30.740
+The product of the two lengths decides
+everything. In our units, it is D minus b²,
+
+31
+00:02:30.740 --> 00:02:35.477
+divided by four. The root has an inverse
+exactly when this number is one.
+
+32
+00:02:37.227 --> 00:02:41.977
+So D must be a square plus four. Five is one
+plus four. Eight is four plus
+
+33
+00:02:41.977 --> 00:02:46.142
+four. Then we find thirteen, twenty nine,
+forty, fifty three.
+
+34
+00:02:47.892 --> 00:02:51.576
+For all the other families, not even one root
+is a unit.
+
+35
+00:02:54.033 --> 00:02:58.402
+Look at the golden case. D is five, and b must
+be odd, and smaller than
+
+36
+00:02:58.402 --> 00:03:02.344
+the square root of five. So b can only be one,
+or minus one.
+
+37
+00:03:04.094 --> 00:03:07.704
+In both cases the product is one. All the two
+hundred and forty
+
+38
+00:03:07.704 --> 00:03:11.392
+roots are units, because there is no room for
+anything else.
+
+39
+00:03:13.142 --> 00:03:17.724
+With D equal to eight, the labels are minus
+two, zero, and two. Ninety six
+
+40
+00:03:17.724 --> 00:03:22.061
+roots are units, and the other one hundred and
+forty four are not.
+
+41
+00:03:24.533 --> 00:03:28.303
+For the larger families we need one more fact.
+The roots of E₈ are
+
+42
+00:03:28.303 --> 00:03:32.131
+spread so evenly in space, that the sum of the
+squares of all their
+
+43
+00:03:32.131 --> 00:03:35.408
+labels is always the same. It is forty eight
+times D.
+
+44
+00:03:37.158 --> 00:03:40.062
+It is like a balance. If some roots have a
+large
+
+45
+00:03:40.062 --> 00:03:42.914
+label, many others must stay close to zero.
+
+46
+00:03:45.367 --> 00:03:50.025
+When D is thirteen or more, the units form two
+equal groups. Each of them has at
+
+47
+00:03:50.025 --> 00:03:54.527
+most twenty four points, and when it is full,
+it is our twenty four cell.
+
+48
+00:03:56.277 --> 00:03:59.784
+So at most forty eight roots are units. We can
+take D as large as
+
+49
+00:03:59.784 --> 00:04:03.023
+we like, and the maximum is always reached, by
+one system of
+
+50
+00:04:03.023 --> 00:04:05.863
+quaternions only, up to a change of
+coordinates.
+
+51
+00:04:07.613 --> 00:04:10.333
+This is the theorem. All the roots are units
+for
+
+52
+00:04:10.333 --> 00:04:12.567
+the golden number, and only for it.
+
+53
+00:04:15.033 --> 00:04:18.474
+And what about the others? Take away the forty
+eight units, and use the
+
+54
+00:04:18.474 --> 00:04:22.157
+balance. There are one hundred and ninety two
+roots left, and the sum of the
+
+55
+00:04:22.157 --> 00:04:25.266
+squares of their labels is also one hundred
+and ninety two.
+
+56
+00:04:27.016 --> 00:04:30.610
+If D is odd, the labels are odd, so each of
+them is one or
+
+57
+00:04:30.610 --> 00:04:34.204
+minus one. If D is even, one hundred and forty
+four labels
+
+58
+00:04:34.204 --> 00:04:37.367
+are zero, and forty eight are two or minus
+two.
+
+59
+00:04:39.117 --> 00:04:43.666
+The units move away to the two ends. All the
+others remain close to the middle.
+
+60
+00:04:46.133 --> 00:04:49.896
+There are also systems with fewer units. For D
+equal to forty, one
+
+61
+00:04:49.896 --> 00:04:53.603
+system has forty eight units. Another one has
+only sixteen, eight
+
+62
+00:04:53.603 --> 00:04:56.418
+in each group, along four perpendicular axes.
+
+63
+00:04:58.168 --> 00:05:01.224
+In the first system, the products of the other
+roots are
+
+64
+00:05:01.224 --> 00:05:04.203
+only nine and ten. In the second we find also
+six.
+
+65
+00:05:05.953 --> 00:05:10.078
+This is a general rule. To know if the number
+of units is the largest, we do
+
+66
+00:05:10.078 --> 00:05:13.748
+not need to look at the units. The other roots
+already tell us.
+
+67
+00:05:16.200 --> 00:05:20.927
+How often does a family contain a unit root?
+We need an odd number t, or twice
+
+68
+00:05:20.927 --> 00:05:25.359
+an odd number, such that the discriminant t²
+plus four is a good one.
+
+69
+00:05:27.109 --> 00:05:31.633
+Up to a large number X, these families are
+about zero point six seven times
+
+70
+00:05:31.633 --> 00:05:35.805
+the square root of X. So they are infinitely
+many, but very rare.
+
+71
+00:05:38.267 --> 00:05:41.909
+Not everything is known. Some groups of units
+are smaller still, and
+
+72
+00:05:41.909 --> 00:05:45.604
+made of the powers of a single element. In
+that case the units do not
+
+73
+00:05:45.604 --> 00:05:49.014
+fill the space, and we cannot yet describe the
+other roots.
+
+74
+00:05:51.467 --> 00:05:55.046
+The figure of E₈ is the same for all these
+families. But only
+
+75
+00:05:55.046 --> 00:05:58.347
+the golden number can invert every one of its
+roots.
