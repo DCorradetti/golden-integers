@@ -1,0 +1,352 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.351
+A golden integer, a + bφ, has two values. We
+have already
+
+2
+00:00:04.351 --> 00:00:07.863
+combined them in two ways. The trace adds
+them. The second
+
+3
+00:00:07.863 --> 00:00:11.322
+ruler adds them with different weights, and
+gives E₈.
+
+4
+00:00:13.072 --> 00:00:16.401
+There is a third possibility. We can subtract
+them.
+
+5
+00:00:18.151 --> 00:00:22.333
+The difference of the two values is b times
+the square root of five. So, if we
+
+6
+00:00:22.333 --> 00:00:26.390
+divide by the square root of five, we simply
+read the coefficient of φ.
+
+7
+00:00:37.300 --> 00:00:42.166
+What does it mean for the geometry? Look at
+the plane of the two values. If we add
+
+8
+00:00:42.166 --> 00:00:46.866
+the squares, the points at the same distance
+from the origin form a circle.
+
+9
+00:00:48.616 --> 00:00:52.198
+If we subtract the squares, they form a
+hyperbola. There are
+
+10
+00:00:52.198 --> 00:00:55.958
+vectors with positive length, vectors with
+negative length, and
+
+11
+00:00:55.958 --> 00:00:59.133
+vectors different from zero whose length is
+zero.
+
+12
+00:01:00.883 --> 00:01:04.752
+This is the geometry of relativity, where time
+enters with the
+
+13
+00:01:04.752 --> 00:01:08.995
+opposite sign. The vectors of length zero are
+the rays of light.
+
+14
+00:01:13.400 --> 00:01:17.210
+Let us do it with the golden octonions, the
+pairs of icosians. They have
+
+15
+00:01:17.210 --> 00:01:20.741
+eight coordinates in the first world, and
+eight in the second.
+
+16
+00:01:22.491 --> 00:01:26.832
+So we obtain a lattice in dimension sixteen.
+Eight directions are positive,
+
+17
+00:01:26.832 --> 00:01:30.903
+and eight are negative. We say that the
+signature is eight, eight.
+
+18
+00:01:32.653 --> 00:01:35.973
+Take the units, for example. Their norm is
+one, and in one
+
+19
+00:01:35.973 --> 00:01:39.466
+there is no φ. In this geometry all the two
+hundred and forty
+
+20
+00:01:39.466 --> 00:01:42.406
+units have length zero. They are rays of
+light.
+
+21
+00:01:44.156 --> 00:01:48.310
+Multiply a unit by φ. The norm becomes φ² = 1
++ φ. The
+
+22
+00:01:48.310 --> 00:01:52.176
+coefficient is one, and the length is
+positive.
+
+23
+00:01:56.567 --> 00:02:00.492
+We can write the matrix of the products, for a
+basis of one half. The
+
+24
+00:02:00.492 --> 00:02:04.496
+entries are small integers, and on the
+diagonal they are all even.
+
+25
+00:02:06.246 --> 00:02:09.476
+And the determinant is one. With the trace the
+lattice had
+
+26
+00:02:09.476 --> 00:02:13.403
+determinant five to the eighth. Here the room
+is perfectly filled.
+
+27
+00:02:17.800 --> 00:02:21.851
+A lattice of this kind is called even and
+unimodular. When all the
+
+28
+00:02:21.851 --> 00:02:25.962
+signs are positive such lattices are rare and
+special. In dimension
+
+29
+00:02:25.962 --> 00:02:30.074
+eight there is only one, E₈. In dimension
+sixteen there are two. In
+
+30
+00:02:30.074 --> 00:02:33.025
+dimension twenty four there are twenty four.
+
+31
+00:02:34.775 --> 00:02:38.714
+With mixed signs the situation is different. A
+classical theorem
+
+32
+00:02:38.714 --> 00:02:42.041
+says that for each signature there is at most
+one.
+
+33
+00:02:43.791 --> 00:02:47.456
+So we do not need any further computation. We
+know our lattice. It
+
+34
+00:02:47.456 --> 00:02:50.872
+is made of eight copies of the simplest
+hyperbolic plane.
+
+35
+00:02:52.622 --> 00:02:56.280
+It is also well known to the physicists. This
+kind of lattice appears in
+
+36
+00:02:56.280 --> 00:02:59.579
+string theory, when some dimensions are closed
+into circles.
+
+37
+00:03:03.967 --> 00:03:07.653
+The distance from E₈ is very small. Take the
+product of two
+
+38
+00:03:07.653 --> 00:03:10.777
+vectors, and multiply one of them by φ before.
+
+39
+00:03:12.527 --> 00:03:15.412
+The new product has only positive signs, and
+the
+
+40
+00:03:15.412 --> 00:03:18.007
+lattice is the sum of two copies of E₈.
+
+41
+00:03:19.757 --> 00:03:23.773
+The golden units are divided into two teams.
+The even powers of φ
+
+42
+00:03:23.773 --> 00:03:27.174
+give the split lattice, and the odd powers
+give E₈.
+
+43
+00:03:31.567 --> 00:03:35.851
+Now multiply all the vectors by the golden
+number. In the first world the lengths
+
+44
+00:03:35.851 --> 00:03:40.069
+grow by 1.618…. In the second world they
+become shorter by the same factor.
+
+45
+00:03:41.819 --> 00:03:45.462
+The space is stretched in eight directions,
+and compressed in
+
+46
+00:03:45.462 --> 00:03:48.817
+eight. But the lattice falls back exactly on
+itself.
+
+47
+00:03:50.567 --> 00:03:54.955
+On two coordinates this transformation is the
+matrix of Fibonacci. Sixteen
+
+48
+00:03:54.955 --> 00:03:58.941
+dimensions, and the engine is the oldest
+sequence of the world.
+
+49
+00:04:03.333 --> 00:04:07.039
+As in the other chapters we open a window in
+the second world. We take
+
+50
+00:04:07.039 --> 00:04:10.412
+a ball, and we keep the points whose hidden
+part is inside.
+
+51
+00:04:12.162 --> 00:04:16.215
+Follow a point under the inflation. Its hidden
+part becomes smaller and smaller,
+
+52
+00:04:16.215 --> 00:04:20.011
+so sooner or later the point enters the
+window, and it never goes out.
+
+53
+00:04:21.761 --> 00:04:25.271
+The points that we see form a quasicrystal in
+dimension eight.
+
+54
+00:04:25.271 --> 00:04:28.295
+When we multiply it by φ, it falls inside
+itself.
+
+55
+00:04:32.700 --> 00:04:37.016
+Around the origin there are two hundred and
+forty points, then two hundred and
+
+56
+00:04:37.016 --> 00:04:41.195
+forty again, larger by φ. Then fifteen
+thousand six hundred, and so on.
+
+57
+00:04:42.945 --> 00:04:47.362
+Up to a squared radius equal to ten, the
+points are forty six thousand five
+
+58
+00:04:47.362 --> 00:04:51.734
+hundred and sixty one. Each shell has the
+symmetries of two 600-cells.
+
+59
+00:04:56.133 --> 00:04:59.655
+We cannot see eight dimensions, but we can cut
+them with a plane.
+
+60
+00:04:59.655 --> 00:05:03.122
+If the plane contains a rotation of order
+five, the section is a
+
+61
+00:05:03.122 --> 00:05:05.864
+set of points that we know, the decagonal one.
+
+62
+00:05:07.614 --> 00:05:11.181
+In this disc there are one hundred and one
+points. On these circles,
+
+63
+00:05:11.181 --> 00:05:14.263
+whose radii are the powers of φ, we find rings
+of ten.
+
+64
+00:05:18.667 --> 00:05:22.420
+There is a last advantage. For the positive
+ruler the diffraction had
+
+65
+00:05:22.420 --> 00:05:25.771
+an address book finer than the lattice, with
+many labels.
+
+66
+00:05:27.521 --> 00:05:31.952
+Here the lattice is equal to its dual. The
+bright points are indexed by the same
+
+67
+00:05:31.952 --> 00:05:36.411
+octonions that give the positions. Points and
+peaks speak the same language.
+
+68
+00:05:40.800 --> 00:05:44.163
+When the two worlds are friends, a suitable
+sum gives E₈. When
+
+69
+00:05:44.163 --> 00:05:47.635
+they are enemies, the difference gives a space
+where multiplying
+
+70
+00:05:47.635 --> 00:05:50.597
+by the golden number is a symmetry of the
+lattice.
+
+71
+00:05:52.347 --> 00:05:55.424
+It is the same ring. We have changed only one
+sign.

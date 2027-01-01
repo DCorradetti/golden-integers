@@ -1,0 +1,328 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.569
+In nineteen seventy John Conway invented the
+Game of Life. There
+
+2
+00:00:04.569 --> 00:00:08.009
+is a grid of squares, and each cell is alive
+or dead. A very
+
+3
+00:00:08.009 --> 00:00:10.954
+simple rule says what happens at the next
+step.
+
+4
+00:00:12.704 --> 00:00:17.134
+The most famous inhabitant is the glider, five
+living cells. After four
+
+5
+00:00:17.134 --> 00:00:21.628
+steps it is the same figure, moved by one
+square along the diagonal.
+
+6
+00:00:23.378 --> 00:00:26.860
+Can something like this live on a
+quasicrystal?
+
+7
+00:00:38.700 --> 00:00:42.910
+At first sight no. To move and remain equal to
+itself, a figure needs a
+
+8
+00:00:42.910 --> 00:00:47.251
+translation that preserves the grid. In a
+quasicrystal there is none.
+
+9
+00:00:49.001 --> 00:00:52.483
+Other authors have found figures that travel
+on the tilings of
+
+10
+00:00:52.483 --> 00:00:55.991
+Penrose, along special roads. Here we follow
+another idea.
+
+11
+00:01:01.333 --> 00:01:04.701
+A quasicrystal has a different symmetry. If we
+enlarge it by the
+
+12
+00:01:04.701 --> 00:01:08.108
+golden number, every point falls on a point of
+the same set.
+
+13
+00:01:09.858 --> 00:01:14.225
+So we can ask for a different animal. A figure
+that after some steps is
+
+14
+00:01:14.225 --> 00:01:18.166
+equal to itself, but larger by φ. We call it a
+scale-glider.
+
+15
+00:01:23.500 --> 00:01:27.854
+Our cells are the points of the decagonal set,
+the one obtained with a decagonal
+
+16
+00:01:27.854 --> 00:01:32.077
+window. The coordinates are four integers, so
+every computation is exact.
+
+17
+00:01:33.827 --> 00:01:38.362
+We need neighbours. Let us say that two cells
+are neighbours when they
+
+18
+00:01:38.362 --> 00:01:42.694
+are at the smallest distance, which is one
+over φ², about 0.38.
+
+19
+00:01:44.444 --> 00:01:48.471
+A cell has zero, one, two or three neighbours,
+and no more.
+
+20
+00:01:53.800 --> 00:01:57.796
+Now the rule. We only count the living
+neighbours. A dead cell is born
+
+21
+00:01:57.796 --> 00:02:01.414
+if it has one or three of them. And every
+living cell dies.
+
+22
+00:02:03.164 --> 00:02:06.846
+How was it found? We did not guess it. We
+asked a computer to decide
+
+23
+00:02:06.846 --> 00:02:10.670
+whether there exist a rule and a figure with
+the property we want.
+
+24
+00:02:16.000 --> 00:02:20.086
+This is less obvious than it seems, because
+the set is infinite. But in a
+
+25
+00:02:20.086 --> 00:02:23.806
+few steps life cannot go far. Only finitely
+many cells matter.
+
+26
+00:02:25.556 --> 00:02:29.621
+So the question becomes a finite list of
+conditions on variables that are true
+
+27
+00:02:29.621 --> 00:02:33.206
+or false. For this kind of problem there are
+very good programs.
+
+28
+00:02:34.956 --> 00:02:39.097
+When they answer yes, they give the example,
+and we check it by hand. When
+
+29
+00:02:39.097 --> 00:02:42.817
+they answer no, it is a proof that the example
+does not exist.
+
+30
+00:02:48.167 --> 00:02:51.892
+And here is the first scale-glider. We start
+with three cells.
+
+31
+00:02:51.892 --> 00:02:55.567
+After one step they are nine. After two steps
+nine again.
+
+32
+00:02:57.317 --> 00:03:00.515
+At the third step there are three cells. Look
+at the initial
+
+33
+00:03:00.515 --> 00:03:04.123
+triangle, and multiply it by the golden
+number. It is the same.
+
+34
+00:03:09.467 --> 00:03:13.140
+There is a second one, even simpler, with a
+different rule. A cell is
+
+35
+00:03:13.140 --> 00:03:16.371
+born with one living neighbour, and survives
+with three.
+
+36
+00:03:18.121 --> 00:03:23.890
+Six cells form a hexagon. After one step they
+are the same hexagon, larger by φ.
+
+37
+00:03:29.233 --> 00:03:34.056
+What happens if we go on? One would like to
+see the figure grow again and again.
+
+38
+00:03:35.806 --> 00:03:39.852
+It does not. At the fourth step the first
+triangle comes back, and the
+
+39
+00:03:39.852 --> 00:03:43.666
+story begins again. The hexagon does the same,
+one step large, one
+
+40
+00:03:43.666 --> 00:03:47.036
+step small. These figures do not travel. They
+breathe.
+
+41
+00:03:52.367 --> 00:03:56.350
+The reason is in the map of the contacts. If
+we join only the points at the
+
+42
+00:03:56.350 --> 00:04:00.742
+smallest distance, we do not obtain a
+connected net. We obtain an archipelago.
+
+43
+00:04:02.492 --> 00:04:06.256
+There are isolated points, pentagons, groups
+of six, and islands of
+
+44
+00:04:06.256 --> 00:04:09.907
+twenty points. With exact arithmetic one can
+prove that no island
+
+45
+00:04:09.907 --> 00:04:12.797
+in the whole infinite set has more than
+twenty.
+
+46
+00:04:14.547 --> 00:04:17.471
+A cell can be born only if it has a living
+neighbour, so
+
+47
+00:04:17.471 --> 00:04:19.967
+life cannot pass from an island to another.
+
+48
+00:04:21.717 --> 00:04:25.477
+On a finite island there are finitely many
+figures. Sooner or later
+
+49
+00:04:25.477 --> 00:04:29.294
+one is repeated, and from there on everything
+is periodic. This is a
+
+50
+00:04:29.294 --> 00:04:32.351
+theorem, and it holds for every rule of this
+kind.
+
+51
+00:04:37.700 --> 00:04:40.683
+Could a figure at least grow by φ² in one
+cycle? No,
+
+52
+00:04:40.683 --> 00:04:43.113
+and the reason is in the hidden space.
+
+53
+00:04:44.863 --> 00:04:50.089
+There two neighbours are far from each other,
+at a distance φ², about 2.62. But a
+
+54
+00:04:50.089 --> 00:04:54.662
+point enlarged by φ² has a hidden position
+very near to the centre.
+
+55
+00:04:56.412 --> 00:05:00.383
+So its neighbours would be outside the window.
+The enlarged figure
+
+56
+00:05:00.383 --> 00:05:04.002
+would be made of isolated cells, and isolated
+cells die.
+
+57
+00:05:09.333 --> 00:05:13.626
+We asked the computer two hundred and eighty
+eight questions, changing the time,
+
+58
+00:05:13.626 --> 00:05:17.472
+the size, and a rotation or a reflection to be
+added to the growth.
+
+59
+00:05:19.222 --> 00:05:22.595
+Eighty eight have the answer yes. All of them
+have a
+
+60
+00:05:22.595 --> 00:05:25.634
+growth by φ, and none by φ², as it must be.
+
+61
+00:05:27.384 --> 00:05:30.707
+Which symmetries are possible at which time?
+Here is the table.
+
+62
+00:05:30.707 --> 00:05:33.647
+We do not know a simple explanation of its
+pattern.
+
+63
+00:05:38.967 --> 00:05:42.669
+On a crystal a figure can travel. On a
+quasicrystal it can
+
+64
+00:05:42.669 --> 00:05:46.047
+breathe, and change its size by the golden
+ratio.
+
+65
+00:05:47.797 --> 00:05:51.361
+To grow forever one needs a longer reach, or a
+different idea. The
+
+66
+00:05:51.361 --> 00:05:54.580
+next chapter has one, with only two signals
+and a wall.

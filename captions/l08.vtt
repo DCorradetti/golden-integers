@@ -1,0 +1,341 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.490
+Put a coin on a table, and surround it with
+equal coins. Six of
+
+2
+00:00:04.490 --> 00:00:07.761
+them fit perfectly, and their centres form a
+hexagon.
+
+3
+00:00:09.511 --> 00:00:12.856
+In space we can put twelve equal balls around
+a ball, with the
+
+4
+00:00:12.856 --> 00:00:16.363
+centres at the vertices of an icosahedron.
+Here the golden number
+
+5
+00:00:16.363 --> 00:00:19.418
+is present, but we have put it there with our
+hands.
+
+6
+00:00:21.168 --> 00:00:25.121
+In this film we do the opposite. We take a few
+balls that touch each
+
+7
+00:00:25.121 --> 00:00:28.800
+other, we do not say anything about pentagons,
+and we wait.
+
+8
+00:00:41.233 --> 00:00:44.186
+Take two circles that touch. If they are equal
+there is
+
+9
+00:00:44.186 --> 00:00:46.799
+a mirror between them, which exchanges them.
+
+10
+00:00:48.549 --> 00:00:52.360
+If they are different there is still something
+similar, an inversion
+
+11
+00:00:52.360 --> 00:00:56.228
+in a third circle. It is a reflection for the
+geometry of circles. It
+
+12
+00:00:56.228 --> 00:00:59.336
+sends circles to circles, and contacts to
+contacts.
+
+13
+00:01:01.086 --> 00:01:03.707
+So each contact carries one natural
+reflection,
+
+14
+00:01:03.707 --> 00:01:06.075
+and we do not have to choose anything.
+
+15
+00:01:12.033 --> 00:01:15.629
+Now we have a rule for walking. From a ball we
+go to another one that
+
+16
+00:01:15.629 --> 00:01:18.746
+touches it, and we apply the reflection of the
+contact.
+
+17
+00:01:20.496 --> 00:01:24.665
+We walk along the contacts, and in the end we
+return to the first ball. The ball
+
+18
+00:01:24.665 --> 00:01:28.512
+has come back to itself. But the space around
+it may have been moved.
+
+19
+00:01:30.262 --> 00:01:34.362
+What remains is a transformation, the memory
+of the walk. All these
+
+20
+00:01:34.362 --> 00:01:38.652
+returns form a group, and we call it the
+holonomy of the contacts.
+
+21
+00:01:44.600 --> 00:01:48.233
+The simplest walk goes around three balls that
+touch each other. The
+
+22
+00:01:48.233 --> 00:01:52.064
+result is clean. It is the reflection that
+exchanges the other two.
+
+23
+00:01:53.814 --> 00:01:56.677
+The walks around longer loops are products of
+such
+
+24
+00:01:56.677 --> 00:01:59.677
+things. The question is how large this group
+is.
+
+25
+00:02:05.633 --> 00:02:09.289
+Let us take the smallest interesting case.
+Three discs that touch
+
+26
+00:02:09.289 --> 00:02:12.408
+each other, and the two discs that touch all
+three.
+
+27
+00:02:14.158 --> 00:02:17.937
+They are five discs, with nine contacts. The
+transformations become
+
+28
+00:02:17.937 --> 00:02:22.022
+matrices with three rows, and all the entries
+are ordinary integers.
+
+29
+00:02:23.772 --> 00:02:27.695
+The group is infinite. Here is a walk of five
+steps, and here is its
+
+30
+00:02:27.695 --> 00:02:31.407
+matrix. If we repeat the walk, the numbers
+grow without end.
+
+31
+00:02:33.157 --> 00:02:36.199
+There is nothing golden here. The eigenvalues
+contain
+
+32
+00:02:36.199 --> 00:02:38.803
+the square root of two, not that of five.
+
+33
+00:02:44.767 --> 00:02:48.317
+But an integral matrix can be looked at in
+another way. We can keep
+
+34
+00:02:48.317 --> 00:02:51.799
+only the remainder of each number, when we
+divide it by five.
+
+35
+00:02:53.549 --> 00:02:56.565
+The infinite group is folded into a finite
+one. How many
+
+36
+00:02:56.565 --> 00:02:59.293
+elements does it have? One hundred and twenty.
+
+37
+00:03:01.043 --> 00:03:04.838
+And it is not an unknown group. It is the
+group of all the
+
+38
+00:03:04.838 --> 00:03:08.818
+symmetries of the icosahedron, rotations and
+reflections.
+
+39
+00:03:10.568 --> 00:03:15.538
+Five discs, nine contacts, and nobody had
+spoken of an icosahedron.
+
+40
+00:03:21.500 --> 00:03:25.112
+Why does it happen with five? Let us look for
+the golden
+
+41
+00:03:25.112 --> 00:03:28.457
+number among the remainders. We want x² = x +
+1.
+
+42
+00:03:30.207 --> 00:03:34.654
+We try zero, one, two, three. With three we
+have nine on one side, and four
+
+43
+00:03:34.654 --> 00:03:38.818
+on the other. The difference is five, so the
+remainders are equal.
+
+44
+00:03:40.568 --> 00:03:44.897
+Modulo five the golden number exists, and it
+is three. The reflections of the
+
+45
+00:03:44.897 --> 00:03:48.859
+icosahedron can be written with it, and the
+contacts produce them.
+
+46
+00:03:54.800 --> 00:03:58.507
+What about the other primes? For the five
+discs there is a precise
+
+47
+00:03:58.507 --> 00:04:02.495
+answer. The group contains the icosahedral
+symmetries when the prime is
+
+48
+00:04:02.495 --> 00:04:05.778
+five, or when divided by twenty it leaves one
+or nine.
+
+49
+00:04:07.528 --> 00:04:11.111
+After five, the first one is twenty nine.
+There the golden number is
+
+50
+00:04:11.111 --> 00:04:14.311
+six, because thirty six and seven differ by
+twenty nine.
+
+51
+00:04:16.061 --> 00:04:19.385
+Among twenty four thousand three hundred and
+sixty transformations,
+
+52
+00:04:19.385 --> 00:04:22.612
+one hundred and twenty are the symmetries of
+an icosahedron.
+
+53
+00:04:28.567 --> 00:04:32.494
+Now one dimension higher. Four equal balls
+that touch each other, a small one
+
+54
+00:04:32.494 --> 00:04:36.269
+in the hole between them, and the large sphere
+that encloses all. They are
+
+55
+00:04:36.269 --> 00:04:39.528
+six balls, if we count the outside of the
+sphere as a ball.
+
+56
+00:04:41.278 --> 00:04:46.255
+Here the matrices have four rows. For
+infinitely many primes the finite group
+contains
+
+57
+00:04:46.255 --> 00:04:50.671
+the symmetries of the 600-cell, that are
+fourteen thousand four hundred.
+
+58
+00:04:52.421 --> 00:04:55.906
+The first of these primes is nineteen. A
+computer has found
+
+59
+00:04:55.906 --> 00:04:59.451
+a walk of twenty eight contacts which, modulo
+nineteen, is a
+
+60
+00:04:59.451 --> 00:05:02.123
+rotation of order thirty of the polytope.
+
+61
+00:05:08.067 --> 00:05:10.573
+If we want the golden symmetry without
+remainders, we
+
+62
+00:05:10.573 --> 00:05:12.903
+must put it in the balls from the beginning.
+
+63
+00:05:14.653 --> 00:05:19.491
+Around a central ball we place ten equal
+balls, at the vertices of a decagon, each
+
+64
+00:05:19.491 --> 00:05:24.225
+touching its neighbours. Then the central ball
+has a radius √5 times larger.
+
+65
+00:05:25.975 --> 00:05:30.146
+The walks now give exactly the symmetries of
+the decagon. The same works with
+
+66
+00:05:30.146 --> 00:05:34.350
+thirty balls in space, and with one hundred
+and twenty in dimension four.
+
+67
+00:05:40.300 --> 00:05:44.890
+Contacts are a very poor information. We only
+say who touches whom.
+
+68
+00:05:46.640 --> 00:05:49.824
+And still the icosahedron was already there.
+It was waiting
+
+69
+00:05:49.824 --> 00:05:52.881
+for a prime number, in which five has a square
+root.

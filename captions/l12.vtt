@@ -1,0 +1,414 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.315
+When we send a beam of electrons through a
+
+2
+00:00:03.315 --> 00:00:06.324
+quasicrystal, we see a pattern of bright
+points.
+
+3
+00:00:08.074 --> 00:00:12.448
+Each point has an address, a list of integers.
+It is a vector of a lattice, but it
+
+4
+00:00:12.448 --> 00:00:16.539
+is not the lattice we started from. It is a
+second one, called the dual.
+
+5
+00:00:18.289 --> 00:00:22.148
+In this film we compare the two lattices. The
+difference between them
+
+6
+00:00:22.148 --> 00:00:25.586
+is a small finite object, and it has a very
+precise name.
+
+7
+00:00:34.433 --> 00:00:37.435
+What is the dual? It contains all the vectors
+whose product
+
+8
+00:00:37.435 --> 00:00:39.975
+with the points of the lattice is an integer.
+
+9
+00:00:41.725 --> 00:00:45.152
+For the lattices of this film it is finer than
+the original
+
+10
+00:00:45.152 --> 00:00:48.306
+one. Some of its points are old, and some are
+new.
+
+11
+00:00:50.056 --> 00:00:54.313
+If we forget the old ones, that is, if we
+consider equal two addresses that
+
+12
+00:00:54.313 --> 00:00:58.683
+differ by an old point, only a finite number
+of classes remains. They are the
+
+13
+00:00:58.683 --> 00:01:02.339
+labels. It is what the diffraction remembers
+of the lattice.
+
+14
+00:01:04.700 --> 00:01:07.851
+Let us begin with the plane, and with the
+tilings that have
+
+15
+00:01:07.851 --> 00:01:11.056
+ten directions. A point is a combination of
+the five vectors
+
+16
+00:01:11.056 --> 00:01:13.763
+of a pentagon, with five integral coordinates.
+
+17
+00:01:15.513 --> 00:01:19.714
+The points whose coordinates have sum zero
+form the first lattice.
+
+18
+00:01:19.714 --> 00:01:23.720
+Its name is A₄. The dual one contains all the
+combinations.
+
+19
+00:01:25.470 --> 00:01:29.522
+So the label of a point is the sum of its
+coordinates. And since the five
+
+20
+00:01:29.522 --> 00:01:33.851
+vectors together give zero, we can add one to
+all the coordinates, and the sum
+
+21
+00:01:33.851 --> 00:01:37.542
+changes by five. Only the remainder modulo
+five has a meaning.
+
+22
+00:01:39.292 --> 00:01:41.878
+The labels are five, from zero to four.
+
+23
+00:01:44.233 --> 00:01:48.304
+But these labels are more than a list. The
+combinations of the five vectors can
+
+24
+00:01:48.304 --> 00:01:52.161
+be multiplied, because they are complex
+numbers, and they form a ring.
+
+25
+00:01:53.911 --> 00:01:58.083
+When we multiply two points, their labels are
+multiplied too, modulo
+
+26
+00:01:58.083 --> 00:02:02.074
+five. So the set of the labels is a field with
+five elements.
+
+27
+00:02:03.824 --> 00:02:07.072
+Where is the golden number among them? It is
+three, because
+
+28
+00:02:07.072 --> 00:02:10.406
+three squared and three plus one are both
+equal to four.
+
+29
+00:02:12.156 --> 00:02:15.183
+In the tiling of Penrose the vertices use the
+labels from
+
+30
+00:02:15.183 --> 00:02:18.035
+one to four, and the inflation moves them
+around.
+
+31
+00:02:20.400 --> 00:02:24.986
+Now the icosians, in dimension four. We
+measure them with the trace.
+
+32
+00:02:26.736 --> 00:02:29.938
+The dual lattice is easy to describe. It is
+made of the
+
+33
+00:02:29.938 --> 00:02:32.751
+icosians divided by the square root of five.
+
+34
+00:02:34.500 --> 00:02:39.038
+Therefore the labels are the icosians,
+considered up to multiples of the square root
+
+35
+00:02:39.038 --> 00:02:43.177
+of five. They are five to the fourth power,
+six hundred and twenty five.
+
+36
+00:02:44.927 --> 00:02:48.319
+Seen from far it is only a large number. Out
+of six hundred and
+
+37
+00:02:48.319 --> 00:02:51.746
+twenty five addresses, six hundred and twenty
+four are new.
+
+38
+00:02:54.100 --> 00:02:57.366
+But again the labels can be multiplied, and
+the table of
+
+39
+00:02:57.366 --> 00:03:00.865
+multiplication is well known. They are the
+matrices with two
+
+40
+00:03:00.865 --> 00:03:03.856
+rows and two columns, with entries modulo
+five.
+
+41
+00:03:05.606 --> 00:03:10.003
+Here they are, all together. Each small square
+is a matrix. The column gives
+
+42
+00:03:10.003 --> 00:03:13.840
+the first row of the matrix, and the row gives
+the second one.
+
+43
+00:03:15.590 --> 00:03:18.470
+The norm of an icosian becomes the
+determinant,
+
+44
+00:03:18.470 --> 00:03:21.110
+and the determinant decides the colour.
+
+45
+00:03:23.467 --> 00:03:28.510
+The 600-cell has many symmetries, and they act
+on the labels. A rotation multiplies
+
+46
+00:03:28.510 --> 00:03:33.377
+the matrix on the left and on the right, by
+two matrices of determinant one.
+
+47
+00:03:35.127 --> 00:03:38.163
+So the small squares move. But a square never
+changes its
+
+48
+00:03:38.163 --> 00:03:40.970
+colour, because the determinant does not
+change.
+
+49
+00:03:42.720 --> 00:03:47.064
+And within one colour, how much is mixed? As
+much as possible. From any
+
+50
+00:03:47.064 --> 00:03:50.801
+matrix we can arrive at any other one of the
+same family.
+
+51
+00:03:53.167 --> 00:03:57.763
+In this way the labels are divided into six
+families. Zero is alone.
+
+52
+00:03:59.513 --> 00:04:03.321
+Then there are the matrices of determinant
+zero that are not zero.
+
+53
+00:04:03.321 --> 00:04:07.360
+They are one hundred and forty four. We can
+count them. Six directions
+
+54
+00:04:07.360 --> 00:04:10.726
+for the image, six for the kernel, and four
+multiples.
+
+55
+00:04:12.476 --> 00:04:16.300
+Then four families, one for each determinant
+from one to four.
+
+56
+00:04:16.300 --> 00:04:19.572
+Each of them has one hundred and twenty
+elements.
+
+57
+00:04:21.322 --> 00:04:24.562
+The sum is one, plus one hundred and forty
+four, plus four
+
+58
+00:04:24.562 --> 00:04:27.493
+hundred and eighty. Six hundred and twenty
+five.
+
+59
+00:04:29.833 --> 00:04:32.995
+The family with determinant one is an old
+friend. If we
+
+60
+00:04:32.995 --> 00:04:36.387
+reduce the one hundred and twenty units of the
+icosians, we
+
+61
+00:04:36.387 --> 00:04:39.339
+find exactly these matrices, each of them
+once.
+
+62
+00:04:41.089 --> 00:04:44.176
+So the binary group of the icosahedron is the
+group of the
+
+63
+00:04:44.176 --> 00:04:47.423
+matrices of determinant one, modulo five.
+Algebraists knew it
+
+64
+00:04:47.423 --> 00:04:50.068
+well. Here it is the label of a bright point.
+
+65
+00:04:52.433 --> 00:04:55.806
+We can now put the two cases side by side. In
+both of them there is
+
+66
+00:04:55.806 --> 00:04:58.774
+a ring, and the dual lattice comes from the
+same ring.
+
+67
+00:05:00.524 --> 00:05:04.140
+In both of them there is one special prime.
+Five is the only prime
+
+68
+00:05:04.140 --> 00:05:08.030
+which is ramified, that is, in the golden ring
+it becomes a square, and
+
+69
+00:05:08.030 --> 00:05:11.238
+in the ring of the pentagon it becomes a
+fourth power.
+
+70
+00:05:12.988 --> 00:05:17.426
+And the labels are what remains of the ring at
+that prime. In the plane a
+
+71
+00:05:17.426 --> 00:05:21.689
+field with five elements. For the icosians an
+algebra of matrices.
+
+72
+00:05:23.439 --> 00:05:26.780
+This is the residue principle. The labels of
+the diffraction are
+
+73
+00:05:26.780 --> 00:05:29.692
+not a table to be memorised. They are a small
+ring.
+
+74
+00:05:32.033 --> 00:05:36.069
+Can we get rid of the labels? For the icosians
+yes. If we change the
+
+75
+00:05:36.069 --> 00:05:40.343
+ruler, and give different weights to the two
+worlds, the lattice becomes
+
+76
+00:05:40.343 --> 00:05:43.976
+E₈, which is equal to its own dual. The labels
+disappear.
+
+77
+00:05:45.726 --> 00:05:49.403
+In the plane it is impossible, because in
+dimension four there is
+
+78
+00:05:49.403 --> 00:05:52.708
+no lattice like E₈. The five labels are there
+forever.
+
+79
+00:05:54.458 --> 00:05:57.722
+But the bright points do not move when we
+change the ruler. The
+
+80
+00:05:57.722 --> 00:06:00.925
+ruler is ours, and the points belong to the
+quasicrystal.
+
+81
+00:06:03.267 --> 00:06:07.318
+There is an open question for the physicists.
+Can the five families of new
+
+82
+00:06:07.318 --> 00:06:11.346
+labels be recognised, in an experiment, by
+looking at the brightness?
+
+83
+00:06:13.096 --> 00:06:16.449
+We do not know. We know what to look for. An
+experiment with
+
+84
+00:06:16.449 --> 00:06:19.829
+electrons, and at the bottom the arithmetic
+modulo five.

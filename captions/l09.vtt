@@ -1,0 +1,355 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.478
+Complex numbers are pairs of real numbers.
+Quaternions are pairs of
+
+2
+00:00:05.478 --> 00:00:09.555
+complex numbers. And octonions are pairs of
+quaternions.
+
+3
+00:00:11.305 --> 00:00:15.310
+Each time we double the dimension, and each
+time we pay something.
+
+4
+00:00:15.310 --> 00:00:19.376
+The complex numbers cannot be ordered on a
+line. The quaternions do
+
+5
+00:00:19.376 --> 00:00:22.782
+not commute. The octonions are not even
+associative.
+
+6
+00:00:24.532 --> 00:00:28.119
+After that the game ends. If we double once
+more, the norm of
+
+7
+00:00:28.119 --> 00:00:31.191
+a product is no longer the product of the
+norms.
+
+8
+00:00:42.833 --> 00:00:46.675
+What happens to the integers along this road?
+In dimension four we
+
+9
+00:00:46.675 --> 00:00:50.010
+have the integers of Hurwitz, with twenty four
+units.
+
+10
+00:00:51.760 --> 00:00:55.178
+Take pairs of them. The norm of a pair is the
+sum of the two
+
+11
+00:00:55.178 --> 00:00:58.653
+norms, so a pair has norm one only if one of
+the two is zero.
+
+12
+00:00:58.653 --> 00:01:01.353
+The units are twenty four plus twenty four.
+
+13
+00:01:03.103 --> 00:01:06.333
+Forty eight points in dimension eight are few.
+There is empty
+
+14
+00:01:06.333 --> 00:01:09.563
+room, and Coxeter fills it. One adds suitable
+halves, and the
+
+15
+00:01:09.563 --> 00:01:12.566
+units become two hundred and forty, the roots
+of E₈.
+
+16
+00:01:14.316 --> 00:01:17.664
+Two steps. First the double, then the
+enlargement.
+
+17
+00:01:22.800 --> 00:01:25.711
+Let us try the same with the icosians. We take
+the
+
+18
+00:01:25.711 --> 00:01:28.639
+pairs, and we have a ring of golden octonions.
+
+19
+00:01:30.389 --> 00:01:33.412
+The units are now one hundred and twenty plus
+one hundred and
+
+20
+00:01:33.412 --> 00:01:36.635
+twenty. Two hundred and forty, already after
+the first step.
+
+21
+00:01:38.385 --> 00:01:41.773
+They form two copies of the 600-cell, in two
+spaces of
+
+22
+00:01:41.773 --> 00:01:44.783
+dimension four, perpendicular to each other.
+
+23
+00:01:49.933 --> 00:01:54.410
+But why is there no unit with both components
+different from zero? The two norms
+
+24
+00:01:54.410 --> 00:01:58.689
+are golden integers, positive in both worlds,
+and their sum must be one.
+
+25
+00:02:00.439 --> 00:02:04.904
+A golden integer which is positive in both
+worlds has a trace of at least two.
+
+26
+00:02:04.904 --> 00:02:08.818
+The trace of one is two. So there is no space
+for a second term.
+
+27
+00:02:10.568 --> 00:02:13.138
+The number one cannot be divided in two. This
+
+28
+00:02:13.138 --> 00:02:15.672
+small remark controls the whole chapter.
+
+29
+00:02:20.833 --> 00:02:24.202
+Now the second step. We look for empty room,
+in order to add
+
+30
+00:02:24.202 --> 00:02:27.315
+something. The room is measured by the
+determinant.
+
+31
+00:02:29.065 --> 00:02:32.866
+For the double of Hurwitz it is sixteen, and
+there is a lot of room. For the
+
+32
+00:02:32.866 --> 00:02:36.517
+double of the icosians it is a golden unit.
+There is no room at all.
+
+33
+00:02:38.267 --> 00:02:42.788
+We can also try by force. We take the vectors
+with a denominator two, or with a
+
+34
+00:02:42.788 --> 00:02:47.367
+denominator square root of five, and we test
+them one direction after the other.
+
+35
+00:02:47.367 --> 00:02:51.853
+There are more than one hundred thousand
+directions, and all of them fail.
+
+36
+00:02:53.603 --> 00:02:56.852
+The golden road is shorter than the classical
+one. The first
+
+37
+00:02:56.852 --> 00:02:59.647
+step is so good that the second does not
+exist.
+
+38
+00:03:04.800 --> 00:03:08.811
+There is a geometric reason too. An
+enlargement would connect the two halves,
+
+39
+00:03:08.811 --> 00:03:12.343
+and we should find one single golden figure in
+dimension eight.
+
+40
+00:03:14.093 --> 00:03:17.751
+But we know the list of these figures. It ends
+in dimension four.
+
+41
+00:03:22.900 --> 00:03:26.203
+Are there other golden octonions with a
+determinant equal to
+
+42
+00:03:26.203 --> 00:03:29.506
+a unit? There is an obvious candidate. Take
+the octonions of
+
+43
+00:03:29.506 --> 00:03:31.903
+Coxeter, and allow golden coefficients.
+
+44
+00:03:33.653 --> 00:03:36.546
+The units are again two hundred and forty, but
+now
+
+45
+00:03:36.546 --> 00:03:39.283
+they form a single figure, the roots of E₈.
+
+46
+00:03:41.033 --> 00:03:45.079
+Is there a third one? A formula, called the
+mass formula, gives the total
+
+47
+00:03:45.079 --> 00:03:49.181
+weight of all the possible rings, each one
+counted with the inverse of its
+
+48
+00:03:49.181 --> 00:03:52.535
+symmetries. Our two rings are enough to fill
+it exactly.
+
+49
+00:03:54.285 --> 00:03:58.683
+So there are two, and only two. One comes from
+the number five. The
+
+50
+00:03:58.683 --> 00:04:03.133
+other is the old lattice of the crystals, with
+new coefficients.
+
+51
+00:04:08.267 --> 00:04:12.193
+Let us give it another chance. We measure our
+octonions with the trace,
+
+52
+00:04:12.193 --> 00:04:16.229
+and we have an ordinary lattice in dimension
+sixteen. Now the determinant
+
+53
+00:04:16.229 --> 00:04:19.576
+is five to the eighth power, and there is a
+lot of room.
+
+54
+00:04:21.326 --> 00:04:24.787
+We can fill it, and arrive at determinant one.
+For the icosians
+
+55
+00:04:24.787 --> 00:04:28.413
+there were twelve ways. Here the ways can be
+counted exactly. They
+
+56
+00:04:28.413 --> 00:04:31.410
+are thirty nine thousand three hundred and
+twelve.
+
+57
+00:04:33.160 --> 00:04:37.412
+Each of them is a beautiful lattice. The next
+question is natural. Is any of
+
+58
+00:04:37.412 --> 00:04:41.466
+them also a ring, or at least is it respected
+by the multiplication?
+
+59
+00:04:46.600 --> 00:04:48.365
+No. Not one of them.
+
+60
+00:04:50.115 --> 00:04:53.874
+With the icosians all the twelve lattices were
+preserved, on the left
+
+61
+00:04:53.874 --> 00:04:57.524
+or on the right. With the octonions, thirty
+nine thousand lattices,
+
+62
+00:04:57.524 --> 00:05:00.498
+and the multiplication by our ring preserves
+none.
+
+63
+00:05:02.248 --> 00:05:06.832
+The reason is the lost associativity. In an
+associative ring the multiplications on
+
+64
+00:05:06.832 --> 00:05:11.196
+the left are few, and they leave many
+subspaces in peace. In the octonions they
+
+65
+00:05:11.196 --> 00:05:15.423
+generate every possible linear map, and
+nothing can remain in its place.
+
+66
+00:05:20.567 --> 00:05:24.640
+It seems a paradox. When we lose a rule we
+expect more freedom. Here
+
+67
+00:05:24.640 --> 00:05:28.304
+we lose associativity, and the object becomes
+more rigid.
+
+68
+00:05:30.054 --> 00:05:33.266
+We shall see this again with the exceptional
+algebras.
+
+69
+00:05:38.400 --> 00:05:41.556
+The icosians have twelve copies of E₈ around
+them, and all of
+
+70
+00:05:41.556 --> 00:05:44.815
+them are respected by a multiplication. Their
+double has thirty
+
+71
+00:05:44.815 --> 00:05:47.445
+nine thousand lattices around it, and none is.
+
+72
+00:05:49.195 --> 00:05:51.715
+The geometry has thousands of possibilities.
+
+73
+00:05:51.715 --> 00:05:54.026
+The multiplication refuses them all.

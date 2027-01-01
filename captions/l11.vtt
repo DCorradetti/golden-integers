@@ -1,0 +1,338 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.075
+In April nineteen eighty two Dan Shechtman was
+looking at an
+
+2
+00:00:04.075 --> 00:00:07.303
+alloy of aluminium and manganese with an
+electron microscope.
+
+3
+00:00:07.303 --> 00:00:09.722
+He saw ten bright points around a centre.
+
+4
+00:00:11.472 --> 00:00:16.013
+Sharp points mean order, as in a crystal. But
+ten is forbidden to crystals.
+
+5
+00:00:16.013 --> 00:00:19.957
+He wrote ten fold in his notebook, with three
+question marks.
+
+6
+00:00:21.707 --> 00:00:26.676
+Many did not believe it. In two thousand and
+eleven he received the Nobel prize.
+
+7
+00:00:28.426 --> 00:00:31.343
+The question for us is how to make such an
+order. A
+
+8
+00:00:31.343 --> 00:00:34.738
+structure that never repeats itself, and is
+not random.
+
+9
+00:00:47.200 --> 00:00:51.660
+We have already the instrument. A golden
+integer has two values, x and its star,
+
+10
+00:00:51.660 --> 00:00:55.813
+and in the plane of the two values the golden
+integers form a lattice.
+
+11
+00:00:57.563 --> 00:01:01.995
+The first value is where we live. Let us call
+it the physical space. The
+
+12
+00:01:01.995 --> 00:01:05.815
+second value is hidden, and we call it the
+internal space.
+
+13
+00:01:11.767 --> 00:01:15.859
+We open a window in the internal space. A
+point is accepted only if its
+
+14
+00:01:15.859 --> 00:01:20.087
+hidden value is in the window. Then we look at
+the first values only.
+
+15
+00:01:21.837 --> 00:01:25.161
+Take a window of length φ. On the line we find
+a chain with
+
+16
+00:01:25.161 --> 00:01:28.058
+two steps, a long one, φ, and a short one,
+one.
+
+17
+00:01:29.808 --> 00:01:32.839
+How do we choose the next step? If we add one,
+the hidden
+
+18
+00:01:32.839 --> 00:01:35.977
+value also grows by one. If we are still in
+the window, the
+
+19
+00:01:35.977 --> 00:01:38.726
+step is short. If we are out, the step is
+long.
+
+20
+00:01:40.476 --> 00:01:43.732
+Long, short, long, long, short, long, short,
+long. This is the
+
+21
+00:01:43.732 --> 00:01:47.094
+Fibonacci chain. The long steps are more
+frequent than the short
+
+22
+00:01:47.094 --> 00:01:50.442
+ones, and the ratio between their numbers
+tends again to φ.
+
+23
+00:01:56.400 --> 00:01:59.451
+Why do the points never collide? If two of
+them were very
+
+24
+00:01:59.451 --> 00:02:02.501
+near in the physical space, they would be very
+far in the
+
+25
+00:02:02.501 --> 00:02:05.320
+internal one. The window could not contain
+both.
+
+26
+00:02:07.070 --> 00:02:11.266
+And why is there no period? Suppose that a
+translation preserves the set. We
+
+27
+00:02:11.266 --> 00:02:15.461
+can repeat it as many times as we like. Every
+time the hidden value moves by
+
+28
+00:02:15.461 --> 00:02:18.913
+the same amount, and sooner or later it leaves
+the window.
+
+29
+00:02:20.663 --> 00:02:24.126
+Unless the hidden part of the translation is
+zero. But the only
+
+30
+00:02:24.126 --> 00:02:27.510
+golden number which is zero in one world is
+zero in both.
+
+31
+00:02:33.467 --> 00:02:36.941
+In the plane we do the same with the numbers
+of the decagon.
+
+32
+00:02:36.941 --> 00:02:40.299
+Each point has a visible position in a plane,
+and a hidden
+
+33
+00:02:40.299 --> 00:02:43.560
+position in another plane. The window is now a
+disc.
+
+34
+00:02:45.310 --> 00:02:49.131
+When the disc is small the points are few. We
+open it, and new points
+
+35
+00:02:49.131 --> 00:02:53.145
+appear in the empty places. The symmetry of
+order ten is never lost.
+
+36
+00:02:59.100 --> 00:03:02.347
+The most famous example was found before the
+quasicrystals.
+
+37
+00:03:02.347 --> 00:03:05.484
+In the seventies Roger Penrose discovered two
+rhombi that
+
+38
+00:03:05.484 --> 00:03:08.210
+cover the plane, but never in a periodic way.
+
+39
+00:03:09.960 --> 00:03:14.767
+A few years later Nicolaas de Bruijn explained
+them. Each vertex is a sum of the
+
+40
+00:03:14.767 --> 00:03:19.162
+five unit vectors of a pentagon, so it has
+five integral coordinates.
+
+41
+00:03:20.912 --> 00:03:25.744
+Take their sum, and keep the remainder modulo
+five. De Bruijn called it the index of
+
+42
+00:03:25.744 --> 00:03:30.192
+the vertex. It takes the values one, two,
+three and four, and never zero.
+
+43
+00:03:31.942 --> 00:03:36.748
+So the vertices have four colours, and two
+vertices joined by an edge have
+
+44
+00:03:36.748 --> 00:03:42.064
+consecutive indices. Each colour is a model
+set, and its window is a pentagon.
+
+45
+00:03:48.000 --> 00:03:51.755
+When we multiply by φ the colours change.
+Among the remainders modulo
+
+46
+00:03:51.755 --> 00:03:55.455
+five the golden number is three. So one
+becomes three, three becomes
+
+47
+00:03:55.455 --> 00:03:58.426
+four, four becomes two, and two becomes one
+again.
+
+48
+00:04:00.176 --> 00:04:03.863
+After four inflations every colour has come
+back to its place.
+
+49
+00:04:09.800 --> 00:04:13.594
+And the ten points of Shechtman? When a beam
+crosses the set, the points
+
+50
+00:04:13.594 --> 00:04:17.270
+interfere, and there are bright spots only in
+certain directions.
+
+51
+00:04:19.020 --> 00:04:23.276
+For a crystal these directions form a lattice.
+For our set they are
+
+52
+00:04:23.276 --> 00:04:26.956
+everywhere, they are dense. This should be a
+grey fog.
+
+53
+00:04:28.706 --> 00:04:32.709
+But the brightness of a spot depends on its
+hidden position. If it is large the spot
+
+54
+00:04:32.709 --> 00:04:36.295
+is too weak to be seen. Only a few of them
+remain, and they are sharp.
+
+55
+00:04:38.045 --> 00:04:41.305
+In this picture every spot is computed with
+the formula. The
+
+56
+00:04:41.305 --> 00:04:44.815
+symmetry of order ten is the one that a
+crystal cannot have.
+
+57
+00:04:50.767 --> 00:04:54.383
+We are not obliged to stay in the plane. With
+the icosians the
+
+58
+00:04:54.383 --> 00:04:58.249
+physical space has dimension four, and the
+internal space too.
+
+59
+00:04:59.999 --> 00:05:03.282
+Around the origin the points lie on spheres.
+On the first one
+
+60
+00:05:03.282 --> 00:05:06.565
+there are one hundred and twenty points, on
+the third one six
+
+61
+00:05:06.565 --> 00:05:09.722
+hundred. All the symmetries of the 600-cell
+are there.
+
+62
+00:05:11.472 --> 00:05:15.726
+With the golden octonions we arrive at
+dimension eight. The first sphere has two
+
+63
+00:05:15.726 --> 00:05:20.071
+hundred and forty points, and the third one
+has fifteen thousand six hundred.
+
+64
+00:05:21.821 --> 00:05:25.883
+And if we take slices of the sets in dimension
+four, we find in our space
+
+65
+00:05:25.883 --> 00:05:29.638
+figures with the symmetry of the icosahedron,
+as in the alloys.
+
+66
+00:05:35.600 --> 00:05:38.580
+The rule is always the same. A golden ring,
+two
+
+67
+00:05:38.580 --> 00:05:40.985
+worlds, and a window between them.
+
+68
+00:05:42.735 --> 00:05:46.025
+A quasicrystal is a golden order, seen through
+a window.
