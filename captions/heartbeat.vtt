@@ -1,0 +1,423 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.712
+Here is a dark point, in the diffraction
+picture of a quasicrystal. A
+
+2
+00:00:04.712 --> 00:00:08.664
+bright spot should be here, but the rules of
+the crystal forbid it.
+
+3
+00:00:10.414 --> 00:00:14.884
+Let us look at it with a microscope. We
+enlarge the picture eighteen times, and we
+
+4
+00:00:14.884 --> 00:00:19.277
+make it brighter. We find other spots, very
+weak, all around the dark point.
+
+5
+00:00:21.027 --> 00:00:24.757
+We enlarge it again, eighteen times. And we
+see almost exactly the
+
+6
+00:00:24.757 --> 00:00:28.342
+same picture. The darkness has a structure,
+and it repeats.
+
+7
+00:00:37.200 --> 00:00:40.827
+A quasicrystal is an ordered solid that never
+repeats itself. When a
+
+8
+00:00:40.827 --> 00:00:44.668
+beam goes through it, on the screen there are
+infinitely many spots, and
+
+9
+00:00:44.668 --> 00:00:47.798
+in every small disc there are infinitely many
+of them.
+
+10
+00:00:49.548 --> 00:00:53.451
+In an ordinary crystal, we can draw a small
+circle around a missing spot,
+
+11
+00:00:53.451 --> 00:00:57.230
+and be sure that inside there is nothing. Here
+it is not possible.
+
+12
+00:00:58.980 --> 00:01:03.390
+Also around a dark point there is a little
+light. We draw a circle around it, and we
+
+13
+00:01:03.390 --> 00:01:07.368
+sum the light of all the spots inside. Then we
+make the circle smaller.
+
+14
+00:01:09.118 --> 00:01:12.528
+How does the light disappear? This is our
+question.
+
+15
+00:01:14.867 --> 00:01:18.271
+Who decides that a spot is forbidden? Every
+spot has six
+
+16
+00:01:18.271 --> 00:01:21.979
+indices. In one of these quasicrystals, a spot
+exists only if
+
+17
+00:01:21.979 --> 00:01:25.026
+they are whole numbers, and their sum is even.
+
+18
+00:01:26.776 --> 00:01:30.907
+At our dark point the sum is odd, so the spot
+cannot be there. But its
+
+19
+00:01:30.907 --> 00:01:35.111
+neighbours have an even sum, and they can come
+as close as we want.
+
+20
+00:01:37.467 --> 00:01:41.523
+The answer has two parts. The first part is a
+power, the sixth. On
+
+21
+00:01:41.523 --> 00:01:45.768
+average, with half the radius the light is
+sixty four times less.
+
+22
+00:01:47.518 --> 00:01:50.714
+But only on average. If we divide the light by
+the sixth
+
+23
+00:01:50.714 --> 00:01:53.966
+power of the radius, we do not find a
+constant. We find a
+
+24
+00:01:53.966 --> 00:01:56.842
+number that goes up and down, and never stops.
+
+25
+00:01:59.200 --> 00:02:02.565
+And it goes up and down with a rhythm. Each
+time that the circle
+
+26
+00:02:02.565 --> 00:02:05.929
+becomes eighteen times smaller, the same
+values come back. It is
+
+27
+00:02:05.929 --> 00:02:09.018
+like a heart that beats, when we go down in
+the scale.
+
+28
+00:02:10.768 --> 00:02:15.987
+The exact factor is the sixth power of the
+golden ratio, 17.94.
+
+29
+00:02:17.737 --> 00:02:20.761
+So we cannot describe this darkness with a
+single number.
+
+30
+00:02:20.761 --> 00:02:23.399
+We need a whole curve, the curve of one beat.
+
+31
+00:02:25.149 --> 00:02:28.979
+This curve has also jumps. Each time that the
+circle touches a
+
+32
+00:02:28.979 --> 00:02:32.623
+new spot, there is a little step. And because
+the spots are
+
+33
+00:02:32.623 --> 00:02:35.714
+everywhere, in every interval there is a jump.
+
+34
+00:02:38.067 --> 00:02:41.776
+Where does this rhythm come from? Our
+quasicrystal is a shadow.
+
+35
+00:02:41.776 --> 00:02:45.661
+Behind it there is an ordinary lattice in
+dimension six, and every
+
+36
+00:02:45.661 --> 00:02:49.031
+spot is the shadow of a point with six whole
+numbers.
+
+37
+00:02:50.781 --> 00:02:54.188
+In dimension six there is a transformation
+that moves the lattice onto
+
+38
+00:02:54.188 --> 00:02:57.838
+itself. On our screen it makes everything
+smaller, and in the second space,
+
+39
+00:02:57.838 --> 00:03:01.300
+that we do not see, it makes everything larger
+by the same factor.
+
+40
+00:03:03.050 --> 00:03:06.863
+If we use it an even number of times, the dark
+point goes to itself,
+
+41
+00:03:06.863 --> 00:03:10.620
+and its neighbours go to other neighbours,
+closer to the centre. So
+
+42
+00:03:10.620 --> 00:03:13.505
+the positions are the same again, only
+smaller.
+
+43
+00:03:15.867 --> 00:03:20.243
+So when we use the microscope with the right
+factor, the spots do not move at all.
+
+44
+00:03:20.243 --> 00:03:24.442
+Only their brightness changes a little, and at
+every step it changes less.
+
+45
+00:03:26.192 --> 00:03:29.711
+We follow one spot. At the first step its
+brightness is fifty
+
+46
+00:03:29.711 --> 00:03:33.056
+six thousandths. Then it is a little more than
+six, then a
+
+47
+00:03:33.056 --> 00:03:35.844
+little more than five. And there it remains.
+
+48
+00:03:37.594 --> 00:03:40.429
+In the other family of dark points we follow a
+spot which is
+
+49
+00:03:40.429 --> 00:03:43.358
+much brighter. It begins at twenty three point
+eight five, and
+
+50
+00:03:43.358 --> 00:03:45.639
+it arrives at twenty three point one eight.
+
+51
+00:03:47.389 --> 00:03:51.064
+In the end we have a limit picture, with a
+fixed brightness for every
+
+52
+00:03:51.064 --> 00:03:54.829
+spot. And it has points in every place, also
+in the smallest disc.
+
+53
+00:03:57.167 --> 00:04:01.589
+Now, why the sixth power? The brightness of a
+spot depends on a solid in the
+
+54
+00:04:01.589 --> 00:04:05.505
+second space. It has thirty faces, and every
+face is a rhombus.
+
+55
+00:04:07.255 --> 00:04:11.785
+A wave that crosses this solid becomes weak
+three times. Once for each of the two
+
+56
+00:04:11.785 --> 00:04:16.396
+sides of the rhombus, and once more when we go
+from the surface to the inside.
+
+57
+00:04:18.146 --> 00:04:22.916
+The brightness is the square of the wave. So
+three factors become six.
+
+58
+00:04:25.267 --> 00:04:29.170
+But this is true only if the dark point is
+well placed. Every spot
+
+59
+00:04:29.170 --> 00:04:33.192
+has six indices, one for each axis of the
+icosahedron. And there are
+
+60
+00:04:33.192 --> 00:04:36.400
+two conditions, that must be true for all the
+six.
+
+61
+00:04:38.150 --> 00:04:41.611
+The first one says that the waves on the sides
+of the rhombus are not
+
+62
+00:04:41.611 --> 00:04:45.172
+zero. So the light does not disappear faster
+than the sixth power.
+
+63
+00:04:46.922 --> 00:04:51.207
+The second one says that no neighbour goes
+exactly along a face. So the light does
+
+64
+00:04:51.207 --> 00:04:55.272
+not disappear more slowly. One condition for
+each side, and we need both.
+
+65
+00:04:57.633 --> 00:05:01.137
+There is still a danger. The faces are thirty,
+in fifteen pairs,
+
+66
+00:05:01.137 --> 00:05:04.508
+and their waves are summed. Could they cancel
+each other?
+
+67
+00:05:06.258 --> 00:05:10.674
+To see that they do not, we look exactly in
+the direction of one face. There, its
+
+68
+00:05:10.674 --> 00:05:14.904
+wave is much stronger than the other fourteen,
+and nothing can cancel it.
+
+69
+00:05:16.654 --> 00:05:21.034
+We only need one face with a wave that is not
+zero. And a small table of six
+
+70
+00:05:21.034 --> 00:05:25.146
+rows, with determinant two, says that there is
+always at least one.
+
+71
+00:05:27.500 --> 00:05:31.122
+We have two families of dark points, twelve in
+the directions of
+
+72
+00:05:31.122 --> 00:05:34.914
+the corners of the icosahedron, and twenty in
+the directions of the
+
+73
+00:05:34.914 --> 00:05:37.881
+faces. In both families the conditions are
+true.
+
+74
+00:05:39.631 --> 00:05:43.830
+For the directions of the faces, the indices
+are not whole numbers. They are
+
+75
+00:05:43.830 --> 00:05:47.947
+halves, and the calculation is more delicate.
+But the law is the same.
+
+76
+00:05:50.300 --> 00:05:54.653
+A real instrument has no perfect circle. Its
+border is soft. If we use a
+
+77
+00:05:54.653 --> 00:05:58.712
+soft border, the jumps disappear, and the
+curve becomes smooth.
+
+78
+00:06:00.462 --> 00:06:04.380
+But the beating remains. The soft border
+multiplies each frequency of the beat
+
+79
+00:06:04.380 --> 00:06:08.247
+by a certain number, and this number is never
+zero. So it is not an effect of
+
+80
+00:06:08.247 --> 00:06:11.360
+the border of the circle. It belongs to the
+quasicrystal.
+
+81
+00:06:13.700 --> 00:06:17.312
+All this is for a mathematical model, with
+equal atoms, and with
+
+82
+00:06:17.312 --> 00:06:20.867
+a cube in dimension six. If one of the two
+conditions is false,
+
+83
+00:06:20.867 --> 00:06:23.657
+we do not know yet what the microscope shows.
+
+84
+00:06:26.000 --> 00:06:29.593
+So a missing spot is not simply an empty
+place. If we look closer
+
+85
+00:06:29.593 --> 00:06:33.241
+and closer, we find always the same picture,
+with the same rhythm.
+
+86
+00:06:33.241 --> 00:06:35.978
+Eighteen times smaller, and again, and again.
