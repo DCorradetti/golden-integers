@@ -1,0 +1,435 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.015
+Grind a crystal into a fine powder, and send
+X-rays through it. Every
+
+2
+00:00:05.015 --> 00:00:08.783
+grain is turned in its own way, so the
+directions are lost.
+
+3
+00:00:10.533 --> 00:00:14.770
+What remains is a list of distances, and how
+often each one occurs.
+
+4
+00:00:16.520 --> 00:00:19.644
+Can two different structures have exactly the
+same list? And
+
+5
+00:00:19.644 --> 00:00:22.445
+what is the smallest thing that tells them
+apart?
+
+6
+00:00:31.300 --> 00:00:35.522
+Let us begin with a pentagon of side one. Its
+diagonals all have the same
+
+7
+00:00:35.522 --> 00:00:39.590
+length. It is the golden number, φ, about one
+point six one eight.
+
+8
+00:00:41.340 --> 00:00:45.593
+Two diagonals from the same corner make an
+angle of thirty six degrees.
+
+9
+00:00:45.593 --> 00:00:49.496
+With the opposite side they form a triangle,
+tall and narrow.
+
+10
+00:00:51.246 --> 00:00:55.275
+We make it smaller, until the two long sides
+have length one. The short side
+
+11
+00:00:55.275 --> 00:00:59.025
+is now one over φ. Remember this triangle. It
+will be our witness.
+
+12
+00:01:01.367 --> 00:01:05.730
+Now we go to dimension eight. There we build
+two sets of points, whose
+
+13
+00:01:05.730 --> 00:01:10.095
+coordinates are made with the golden integers,
+the numbers a + bφ.
+
+14
+00:01:11.844 --> 00:01:15.756
+At distance one from the origin, each of them
+has two hundred and forty
+
+15
+00:01:15.756 --> 00:01:19.722
+points. In the first set they form two copies
+of a figure called the six
+
+16
+00:01:19.722 --> 00:01:22.891
+hundred cell. In the second they are the roots
+of E₈.
+
+17
+00:01:24.641 --> 00:01:27.058
+And we can look at them from a direction where
+the
+
+18
+00:01:27.058 --> 00:01:29.290
+two shadows are the same, point by point.
+
+19
+00:01:31.633 --> 00:01:34.705
+Now join two points when, in dimension eight,
+they
+
+20
+00:01:34.705 --> 00:01:37.167
+make an angle of thirty six degrees.
+
+21
+00:01:38.917 --> 00:01:41.791
+On the left we find one thousand four hundred
+and forty
+
+22
+00:01:41.791 --> 00:01:44.392
+segments. On the right there is not even one.
+
+23
+00:01:46.142 --> 00:01:49.900
+Stand on one point of the first figure, and
+you see twelve others
+
+24
+00:01:49.900 --> 00:01:53.774
+at thirty six degrees. In E₈ the only angles
+are sixty, ninety, one
+
+25
+00:01:53.774 --> 00:01:56.741
+hundred and twenty, and one hundred and
+eighty.
+
+26
+00:01:59.100 --> 00:02:02.737
+From these points we make two quasicrystals.
+Every golden
+
+27
+00:02:02.737 --> 00:02:06.630
+integer has a second value, where φ becomes
+minus one over φ.
+
+28
+00:02:06.630 --> 00:02:09.751
+So every point has a twin, in a second space.
+
+29
+00:02:11.501 --> 00:02:16.300
+We keep a point only if its twin falls inside
+a ball, the window. On a line the recipe
+
+30
+00:02:16.300 --> 00:02:20.568
+looks like this. What remains has an order,
+but it never repeats itself.
+
+31
+00:02:22.933 --> 00:02:26.994
+Take a window of radius one, and count the
+points at each distance from the
+
+32
+00:02:26.994 --> 00:02:31.001
+origin. Two hundred and forty, two hundred and
+forty, fifteen thousand six
+
+33
+00:02:31.001 --> 00:02:34.608
+hundred, and so on. The two sets always give
+the same numbers.
+
+34
+00:02:36.358 --> 00:02:40.333
+The reason is a function with a great many
+symmetries. There is room for only
+
+35
+00:02:40.333 --> 00:02:43.939
+one function of this kind, and it counts the
+points of both sets.
+
+36
+00:02:45.689 --> 00:02:49.137
+If we take the average over all the centres,
+the two lists are
+
+37
+00:02:49.137 --> 00:02:52.418
+again the same. So the two powders are
+identical. This is a
+
+38
+00:02:52.418 --> 00:02:55.615
+theorem, and it holds for every radius of the
+window.
+
+39
+00:02:57.967 --> 00:03:01.270
+And our triangle? In the first quasicrystal it
+appears
+
+40
+00:03:01.270 --> 00:03:04.455
+again and again. In the second it never
+appears.
+
+41
+00:03:06.205 --> 00:03:10.207
+But the window must be large enough. In the
+second space the triangle changes
+
+42
+00:03:10.207 --> 00:03:14.104
+its shape. The equal sides are still one, and
+the short side becomes φ. The
+
+43
+00:03:14.104 --> 00:03:17.576
+angle opens, from thirty six to one hundred
+and eight degrees.
+
+44
+00:03:19.326 --> 00:03:23.022
+To contain it, the radius must be larger than
+one half of φ,
+
+45
+00:03:23.022 --> 00:03:26.718
+about zero point eight one. If the window is
+smaller, we use
+
+46
+00:03:26.718 --> 00:03:29.678
+the same triangle, enlarged by a power of φ.
+
+47
+00:03:32.033 --> 00:03:36.332
+Can a triangle tell us more than yes or no?
+Mark one corner. Add the squares of the
+
+48
+00:03:36.332 --> 00:03:40.156
+two sides that meet there, and subtract the
+square of the third side.
+
+49
+00:03:41.906 --> 00:03:45.954
+The result is a golden integer, so it has two
+values. Multiply them, and
+
+50
+00:03:45.954 --> 00:03:49.859
+you find an ordinary integer. This is the
+number of the triangle.
+
+51
+00:03:51.609 --> 00:03:55.841
+For our witness the result is φ, and φ times
+its twin is minus one.
+
+52
+00:03:55.841 --> 00:03:59.817
+For the triangle with three equal sides, the
+number is one.
+
+53
+00:04:02.167 --> 00:04:05.590
+The square of each side is a golden integer, a
++
+
+54
+00:04:05.590 --> 00:04:08.763
+bφ. Let us call the sum a + b its height.
+
+55
+00:04:10.513 --> 00:04:14.134
+Now take all the triangles with a corner at
+the origin, and
+
+56
+00:04:14.134 --> 00:04:17.755
+two sides of heights m and k. Square their
+numbers, and add
+
+57
+00:04:17.755 --> 00:04:20.706
+them all. Do it for both sets, and subtract.
+
+58
+00:04:22.456 --> 00:04:27.569
+The difference is twenty three thousand and
+forty, times τ of m, times τ of k.
+
+59
+00:04:29.933 --> 00:04:35.140
+Tau is the function of Ramanujan. Take this
+infinite product, with all the powers
+
+60
+00:04:35.140 --> 00:04:39.890
+of q, and raise every factor to the power
+twenty four. Then expand it.
+
+61
+00:04:41.640 --> 00:04:45.265
+The coefficients are one, minus twenty four,
+two hundred and
+
+62
+00:04:45.265 --> 00:04:48.838
+fifty two, and so on. Nothing here speaks of
+triangles.
+
+63
+00:04:51.200 --> 00:04:55.627
+Let us find minus twenty four with our hands.
+We fix one side of length one, and
+
+64
+00:04:55.627 --> 00:04:59.639
+the other side has height two. There are only
+five possible lengths.
+
+65
+00:05:01.389 --> 00:05:04.633
+For each one we compare the two sets, and
+divide by twenty
+
+66
+00:05:04.633 --> 00:05:08.045
+four. We find one, twenty, minus ninety,
+twenty, one. The sum
+
+67
+00:05:08.045 --> 00:05:10.868
+is minus forty eight, twice minus twenty four.
+
+68
+00:05:12.618 --> 00:05:15.255
+The minus sign comes from a single shell, with
+
+69
+00:05:15.255 --> 00:05:18.085
+thirty thousand two hundred and forty points.
+
+70
+00:05:20.433 --> 00:05:23.917
+Why does it work? When we square the numbers
+and remove their mean,
+
+71
+00:05:23.917 --> 00:05:27.297
+the sums become the coefficients of a new
+function, with the same
+
+72
+00:05:27.297 --> 00:05:30.458
+symmetries as before. Again, there is room for
+only one.
+
+73
+00:05:32.208 --> 00:05:36.066
+It has two variables, one for each space. When
+we make them equal, it
+
+74
+00:05:36.066 --> 00:05:40.091
+becomes twice the function of Ramanujan. There
+is one copy for each side
+
+75
+00:05:40.091 --> 00:05:43.360
+of the triangle, and this is why we see tau
+two times.
+
+76
+00:05:45.700 --> 00:05:49.035
+In fact, one quasicrystal is enough. Remove
+the mean, and the
+
+77
+00:05:49.035 --> 00:05:52.316
+first set gives one hundred and twenty times
+tau. The second
+
+78
+00:05:52.316 --> 00:05:54.971
+gives one hundred and sixty eight times tau.
+
+79
+00:05:56.721 --> 00:05:59.911
+And we do not need the whole space. To read τ
+of m, it is
+
+80
+00:05:59.911 --> 00:06:03.183
+enough to look up to a distance less than two
+times m.
+
+81
+00:06:05.533 --> 00:06:09.574
+All this is proved. A computer has also
+checked the formulas up to height
+
+82
+00:06:09.574 --> 00:06:13.201
+seven, where each set has almost four hundred
+million points.
+
+83
+00:06:14.951 --> 00:06:18.895
+But is tau ever zero? This is a famous
+question of Lehmer, and it is
+
+84
+00:06:18.895 --> 00:06:22.840
+still open. Here it becomes a question about
+triangles. When the two
+
+85
+00:06:22.840 --> 00:06:26.164
+heights are equal, are the two sums always
+different?
+
+86
+00:06:27.914 --> 00:06:30.984
+And we do not know the smallest dimension
+where one triangle
+
+87
+00:06:30.984 --> 00:06:33.896
+can separate two quasicrystals with the same
+powder.
+
+88
+00:06:36.233 --> 00:06:39.873
+Two points know only their distance, and the
+distances are the same.
+
+89
+00:06:39.873 --> 00:06:43.281
+We add a third point, and we find the numbers
+of Ramanujan.
