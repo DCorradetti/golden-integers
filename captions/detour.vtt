@@ -1,0 +1,402 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.588
+Every morning we go to work, and we always
+take the shortest road.
+
+2
+00:00:04.588 --> 00:00:07.855
+One day, the road is closed. How much time do
+we lose?
+
+3
+00:00:09.605 --> 00:00:13.156
+Maybe a lot, maybe only a little. It depends
+on the city.
+
+4
+00:00:14.906 --> 00:00:19.544
+There is a city where the answer is always the
+same. We lose one step, also if
+
+5
+00:00:19.544 --> 00:00:23.778
+the journey has a million steps. But almost
+all of the road is new.
+
+6
+00:00:32.633 --> 00:00:37.612
+The city is a quasicrystal. Two points are
+connected when their distance is exactly
+
+7
+00:00:37.612 --> 00:00:42.181
+one. From a point we can go in ten directions,
+if the next point exists.
+
+8
+00:00:43.931 --> 00:00:47.297
+Who decides if it exists? Every point has a
+second position,
+
+9
+00:00:47.297 --> 00:00:50.383
+in another plane. The point is there only if
+its second
+
+10
+00:00:50.383 --> 00:00:53.270
+position is inside a window, a regular
+decagon.
+
+11
+00:00:55.020 --> 00:00:58.263
+So while we walk in the city, a second walker
+moves in the
+
+12
+00:00:58.263 --> 00:01:01.755
+window. If the second walker goes out, the
+road is closed.
+
+13
+00:01:04.100 --> 00:01:07.035
+We want to go to the right. The best
+directions are three.
+
+14
+00:01:07.035 --> 00:01:10.371
+Straight on, a little to the left, and a
+little to the right.
+
+15
+00:01:12.121 --> 00:01:15.692
+If we use only these three, no other way can
+be shorter.
+
+16
+00:01:17.442 --> 00:01:21.558
+Now look at the second walker. When we go
+straight on, it makes a step to the
+
+17
+00:01:21.558 --> 00:01:25.444
+right. In the other two cases it goes up or
+down, and a little back.
+
+18
+00:01:27.800 --> 00:01:32.271
+From the centre of the window to the wall,
+there is place for one step only. So
+
+19
+00:01:32.271 --> 00:01:36.314
+it must go up and come down again, and very
+soon it is in a corner.
+
+20
+00:01:38.064 --> 00:01:41.636
+In our example we can try everything. There
+are only three walks,
+
+21
+00:01:41.636 --> 00:01:44.688
+and after six steps at most, all of them must
+stop.
+
+22
+00:01:46.438 --> 00:01:49.261
+So for a long journey, every shortest road is
+
+23
+00:01:49.261 --> 00:01:51.832
+closed. Not one of them, all of them.
+
+24
+00:01:54.167 --> 00:01:57.718
+Then we must use other directions. And each of
+them has a
+
+25
+00:01:57.718 --> 00:02:00.896
+price. It tells us what part of a step we
+lose.
+
+26
+00:02:02.646 --> 00:02:05.914
+Three directions are free. Two directions cost
+one
+
+27
+00:02:05.914 --> 00:02:08.517
+half. The others are more expensive.
+
+28
+00:02:10.267 --> 00:02:14.384
+We cannot lose only a half, because the number
+of steps is a whole
+
+29
+00:02:14.384 --> 00:02:18.314
+number. So the smallest loss is one. And one
+is two halves.
+
+30
+00:02:20.667 --> 00:02:25.135
+And this is exactly what happens. In every
+shortest detour, there are two special
+
+31
+00:02:25.135 --> 00:02:29.302
+steps. One is in the first seven steps, the
+other is in the last seven.
+
+32
+00:02:31.052 --> 00:02:35.362
+After the first one, the second walker is on
+two new levels. There it can
+
+33
+00:02:35.362 --> 00:02:39.096
+go up and down for a very long time, and it
+never goes out.
+
+34
+00:02:40.846 --> 00:02:44.806
+Near the end, the second special step brings
+it back to the right place.
+
+35
+00:02:47.167 --> 00:02:50.946
+Why do we need both? On the map, one special
+step goes up, and it is
+
+36
+00:02:50.946 --> 00:02:54.475
+very steep. If we use it alone, we arrive at
+another point.
+
+37
+00:02:56.225 --> 00:02:59.278
+The other one goes down in the same way.
+Together they are in
+
+38
+00:02:59.278 --> 00:03:02.130
+balance, and the journey finishes in the right
+town.
+
+39
+00:03:03.880 --> 00:03:07.419
+And if we read the road from the end to the
+beginning, the rules
+
+40
+00:03:07.419 --> 00:03:10.766
+are the same. So there is one special step at
+each side.
+
+41
+00:03:13.100 --> 00:03:17.487
+Let us count the steps. Without the window, we
+would use thirteen steps straight on,
+
+42
+00:03:17.487 --> 00:03:21.549
+twenty one to the left, and twenty one to the
+right. They are fifty five.
+
+43
+00:03:23.299 --> 00:03:26.286
+In the detour, we have fourteen, twenty, and
+twenty.
+
+44
+00:03:26.286 --> 00:03:29.120
+And the two special ones. They are fifty six.
+
+45
+00:03:31.467 --> 00:03:35.861
+In a city with square blocks, this is not
+possible. We can colour the crossings
+
+46
+00:03:35.861 --> 00:03:39.726
+in two colours, like a chessboard. Every step
+changes the colour.
+
+47
+00:03:41.476 --> 00:03:45.561
+So two roads between the same points are both
+even, or both odd.
+
+48
+00:03:45.561 --> 00:03:49.130
+A detour can cost two steps, or four. But
+never one.
+
+49
+00:03:50.880 --> 00:03:54.874
+In our city there are pentagons. If we walk
+around a pentagon, we
+
+50
+00:03:54.874 --> 00:03:58.689
+are at home after five steps. So the loss can
+also be odd.
+
+51
+00:04:01.033 --> 00:04:03.641
+On the map the two roads are very similar.
+They go in
+
+52
+00:04:03.641 --> 00:04:06.105
+the same direction, and they are always near.
+
+53
+00:04:07.855 --> 00:04:11.442
+But between the two special steps they have no
+point in common. The
+
+54
+00:04:11.442 --> 00:04:15.118
+detour goes only through points that a
+shortest road never uses.
+
+55
+00:04:17.467 --> 00:04:21.499
+Is there only one detour? No. In many places
+we can move a straight step, a
+
+56
+00:04:21.499 --> 00:04:25.029
+little before, or a little after, and the walk
+is still good.
+
+57
+00:04:26.779 --> 00:04:30.186
+These choices do not depend on each other. So
+when the journey
+
+58
+00:04:30.186 --> 00:04:33.623
+becomes longer, the number of detours grows
+exponentially.
+
+59
+00:04:35.967 --> 00:04:40.178
+This works when the second positions of the
+two towns are near the centre of the
+
+60
+00:04:40.178 --> 00:04:43.903
+window. In the city,they can be as far from
+each other as we like.
+
+61
+00:04:45.653 --> 00:04:49.209
+And the loss does not grow with the distance.
+We pay only at the two
+
+62
+00:04:49.209 --> 00:04:52.493
+sides of the journey. The long part in the
+middle is free.
+
+63
+00:04:54.833 --> 00:04:58.492
+Now we take a special journey. From a corner
+of a decagon, to
+
+64
+00:04:58.492 --> 00:05:02.211
+a corner of the next one, which is larger by
+the golden ratio.
+
+65
+00:05:02.211 --> 00:05:04.920
+This is our example with fifty six steps.
+
+66
+00:05:06.670 --> 00:05:11.447
+We close the window, very slowly, and we count
+again. Fifty six. Still fifty six.
+
+67
+00:05:11.447 --> 00:05:16.297
+Then, before the size ninety nine per cent,
+one of the last points disappears.
+
+68
+00:05:18.047 --> 00:05:21.904
+And the journey becomes fifty eight steps. It
+is never fifty seven.
+
+69
+00:05:23.654 --> 00:05:26.957
+To arrive from the other side, we need a step
+that costs
+
+70
+00:05:26.957 --> 00:05:29.860
+two. With the two halves, the price is three.
+
+71
+00:05:31.610 --> 00:05:34.614
+We close it a little more, and there is no
+road at all.
+
+72
+00:05:36.967 --> 00:05:39.806
+With the next decagon, the story is different.
+There, as
+
+73
+00:05:39.806 --> 00:05:42.338
+long as a road exists, we lose only one step.
+
+74
+00:05:44.088 --> 00:05:48.134
+And it goes on like this. One size loses three
+steps, before the road is
+
+75
+00:05:48.134 --> 00:05:52.293
+closed. The next one loses only one. The
+powers of the golden ratio have a
+
+76
+00:05:52.293 --> 00:05:55.802
+sign in the second plane, and the sign changes
+every time.
+
+77
+00:05:58.167 --> 00:06:02.528
+And if we open the window? Up to one point
+zero five nine, a very long
+
+78
+00:06:02.528 --> 00:06:07.076
+journey still loses one step. Then the
+shortest roads are open again.
+
+79
+00:06:08.826 --> 00:06:11.256
+And which is the best road when the window has
+
+80
+00:06:11.256 --> 00:06:13.988
+another shape? We do not know a general
+answer.
+
+81
+00:06:16.333 --> 00:06:19.451
+A closed road costs only one step. But to lose
+only one
+
+82
+00:06:19.451 --> 00:06:22.422
+step, we must be ready to change the whole
+road.
