@@ -1,0 +1,440 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.935
+If you look at a photograph in a mirror, left
+and right are
+
+2
+00:00:03.935 --> 00:00:07.021
+exchanged. And if you look at the mirror in a
+second mirror,
+
+3
+00:00:07.021 --> 00:00:10.048
+everything is back in its place. Two steps are
+enough.
+
+4
+00:00:11.798 --> 00:00:15.811
+The golden ratio has a mirror too. It
+exchanges φ with its
+
+5
+00:00:15.811 --> 00:00:20.144
+companion, minus one over φ. Do it twice, and
+you are back.
+
+6
+00:00:21.894 --> 00:00:25.792
+But now we ask an entire lattice, in dimension
+twenty four, to follow this
+
+7
+00:00:25.792 --> 00:00:29.255
+mirror. And there is one that needs eight
+steps to come back.
+
+8
+00:00:38.100 --> 00:00:41.627
+The number of steps that we need to come back
+is called the order of a
+
+9
+00:00:41.627 --> 00:00:45.303
+symmetry. A reflection has order two. A
+quarter turn has order four.
+
+10
+00:00:47.053 --> 00:00:51.286
+We say that a symmetry follows the golden
+mirror, if it moves the points of a
+
+11
+00:00:51.286 --> 00:00:55.275
+lattice, and at the same time it changes every
+φ into its companion.
+
+12
+00:00:57.025 --> 00:01:01.316
+Then the order is always even, because after
+an odd number of steps φ is
+
+13
+00:01:01.316 --> 00:01:05.142
+still exchanged with its companion. But how
+small can it be?
+
+14
+00:01:07.500 --> 00:01:10.457
+Our points have three coordinates, and each
+coordinate is an
+
+15
+00:01:10.457 --> 00:01:13.661
+icosian. These are the quaternions that we can
+build with the one
+
+16
+00:01:13.661 --> 00:01:16.572
+hundred and twenty symmetries of the six
+hundred cell.
+
+17
+00:01:18.322 --> 00:01:22.598
+Every icosian contains eight whole numbers. So
+three of them give
+
+18
+00:01:22.598 --> 00:01:26.795
+dimension twenty four, and here we find two
+famous lattices.
+
+19
+00:01:28.545 --> 00:01:31.769
+One is made of three copies of E₈. The other
+is the Leech
+
+20
+00:01:31.769 --> 00:01:35.074
+lattice, which has no points at the shortest
+distance.
+
+21
+00:01:37.433 --> 00:01:40.761
+Now we take a lattice with a few points less
+than these two.
+
+22
+00:01:40.761 --> 00:01:43.617
+And we ask in how many ways we can complete
+it.
+
+23
+00:01:45.367 --> 00:01:48.719
+There are always six ways. We can draw them
+like the petals
+
+24
+00:01:48.719 --> 00:01:52.014
+of a flower. In the centre there is our
+lattice, and every
+
+25
+00:01:52.014 --> 00:01:54.706
+petal is a larger lattice that contains it.
+
+26
+00:01:56.456 --> 00:02:00.894
+Why six? Because the choice is made in the
+world of the number five. We have
+
+27
+00:02:00.894 --> 00:02:05.056
+the five numbers from zero to four, and one
+more point at infinity.
+
+28
+00:02:07.400 --> 00:02:11.321
+With this size, there are only four flowers.
+In the first two, all the
+
+29
+00:02:11.321 --> 00:02:15.131
+petals are of the same kind, three copies of
+E₈. But the centres are
+
+30
+00:02:15.131 --> 00:02:18.996
+different. In the first, two hundred and forty
+points are at distance
+
+31
+00:02:18.996 --> 00:02:21.935
+one. In the second, only one hundred and
+twenty.
+
+32
+00:02:23.685 --> 00:02:26.776
+In the third flower only one petal is made of
+three
+
+33
+00:02:26.776 --> 00:02:29.934
+copies of E₈. The other five are Leech
+lattices.
+
+34
+00:02:31.684 --> 00:02:35.659
+And in the fourth flower, all the six petals
+are Leech lattices.
+
+35
+00:02:38.000 --> 00:02:42.122
+And now, the mirror. We fix how it acts on the
+icosians, and for each
+
+36
+00:02:42.122 --> 00:02:46.316
+centre we look for the symmetry with the
+smallest number of steps.
+
+37
+00:02:48.066 --> 00:02:52.293
+For the first flower, two steps are enough.
+For the second one, we need
+
+38
+00:02:52.293 --> 00:02:56.235
+four. For the third one, eight. And for the
+fourth, two again.
+
+39
+00:02:57.985 --> 00:03:01.888
+The third and the fourth are very similar. The
+only difference that
+
+40
+00:03:01.888 --> 00:03:05.458
+we see is that one special petal. Why is it so
+important?
+
+41
+00:03:07.800 --> 00:03:10.939
+A symmetry of the centre can exchange the
+petals. But it can
+
+42
+00:03:10.939 --> 00:03:13.595
+only send a petal to another of the same kind.
+
+43
+00:03:15.345 --> 00:03:20.515
+In the third flower, the special petal has no
+companion. So it must go to itself. And
+
+44
+00:03:20.515 --> 00:03:25.266
+inside it, the three copies of E₈ can only
+change places among themselves.
+
+45
+00:03:27.016 --> 00:03:30.123
+This leaves very little freedom. And we can
+see it in a
+
+46
+00:03:30.123 --> 00:03:33.028
+small world, where there are only five
+numbers.
+
+47
+00:03:35.367 --> 00:03:40.084
+Imagine a clock with five hours, from zero to
+four. We do all our calculations on
+
+48
+00:03:40.084 --> 00:03:44.411
+this clock. So three times three is nine, but
+on the clock it is four.
+
+49
+00:03:46.161 --> 00:03:49.876
+Here our symmetry becomes two simple tables of
+numbers. One acts on
+
+50
+00:03:49.876 --> 00:03:53.176
+the points from the left, and the other from
+the right.
+
+51
+00:03:54.926 --> 00:03:58.058
+On the left, two steps of the mirror are the
+same as a
+
+52
+00:03:58.058 --> 00:04:01.597
+multiplication by three. Four steps give four.
+Six steps give
+
+53
+00:04:01.597 --> 00:04:04.573
+two. And only after eight steps, we are at
+one.
+
+54
+00:04:06.933 --> 00:04:10.248
+On the right, the special petal gives a strong
+condition. The
+
+55
+00:04:10.248 --> 00:04:13.650
+three parts must all have the same number on
+the diagonal.
+
+56
+00:04:15.400 --> 00:04:19.287
+For this reason, after one, two or three steps
+the table on the
+
+57
+00:04:19.287 --> 00:04:22.865
+right is never a simple multiplication. It can
+be one only
+
+58
+00:04:22.865 --> 00:04:26.077
+after four steps, and then it multiplies by
+one.
+
+59
+00:04:28.433 --> 00:04:31.819
+Now we put the two sides together. After four
+steps, the right
+
+60
+00:04:31.819 --> 00:04:35.206
+side is at home. But the left side has
+multiplied by four. And
+
+61
+00:04:35.206 --> 00:04:37.859
+on our clock, four is the same as minus one.
+
+62
+00:04:39.609 --> 00:04:43.337
+So every point is now in the opposite place.
+We need four more
+
+63
+00:04:43.337 --> 00:04:46.834
+steps, to change the sign again. Four and
+four, eight.
+
+64
+00:04:48.584 --> 00:04:52.117
+And some symmetries move the three copies of
+E₈ in a circle.
+
+65
+00:04:52.117 --> 00:04:55.135
+For these the steps are even more, twenty
+four.
+
+66
+00:04:57.500 --> 00:05:01.490
+We can also count. With a fixed action on the
+icosians, the third centre
+
+67
+00:05:01.490 --> 00:05:05.590
+has exactly three thousand symmetries that
+follow the mirror. Two thousand
+
+68
+00:05:05.590 --> 00:05:09.054
+have order eight, and one thousand have order
+twenty four.
+
+69
+00:05:10.804 --> 00:05:14.002
+If we permit every action on the icosians,
+they become one
+
+70
+00:05:14.002 --> 00:05:17.309
+hundred and eighty thousand. And now there is
+a shorter way.
+
+71
+00:05:17.309 --> 00:05:19.874
+One third of them come back in four steps.
+
+72
+00:05:22.233 --> 00:05:25.315
+For the fourth flower we want two steps only.
+But how can we
+
+73
+00:05:25.315 --> 00:05:28.398
+find such a mirror? At the number five we see
+nothing. So we
+
+74
+00:05:28.398 --> 00:05:30.908
+leave the five, and we go to the number two.
+
+75
+00:05:32.658 --> 00:05:35.766
+We start from the first centre, where we
+already have a good mirror,
+
+76
+00:05:35.766 --> 00:05:39.012
+and we change the lattice a little, only at
+two. There are five ways to
+
+77
+00:05:39.012 --> 00:05:41.730
+complete it again, and the mirror keeps three
+of them.
+
+78
+00:05:43.480 --> 00:05:47.896
+One is the old lattice. The other two are new,
+and the mirror still works with
+
+79
+00:05:47.896 --> 00:05:51.939
+two steps. So they cannot be the third centre.
+They are the fourth.
+
+80
+00:05:54.300 --> 00:05:58.145
+These lattices also live inside a larger
+object, a cubic. It is a
+
+81
+00:05:58.145 --> 00:06:02.285
+formula of degree three, and if we mark one of
+its points, the formula
+
+82
+00:06:02.285 --> 00:06:06.143
+gives us a cut. Each centre of a flower is one
+of these cuts.
+
+83
+00:06:07.893 --> 00:06:11.740
+And the mirrors that we have counted are the
+mirrors of the cubic that keep the
+
+84
+00:06:11.740 --> 00:06:15.300
+mark and the cut in their place. They need the
+same number of steps.
+
+85
+00:06:17.667 --> 00:06:21.646
+We do not know yet how many really different
+mirrors with two steps the fourth
+
+86
+00:06:21.646 --> 00:06:25.773
+centre has. And there are larger flowers,
+where the petals are not only six.
+
+87
+00:06:28.133 --> 00:06:31.419
+Two flowers, almost the same. In one there is
+a petal that is
+
+88
+00:06:31.419 --> 00:06:34.650
+different from the others. And because of that
+single petal,
+
+89
+00:06:34.650 --> 00:06:37.162
+the mirror needs eight steps to come home.

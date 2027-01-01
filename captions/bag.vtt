@@ -1,0 +1,420 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.102
+Here is a bag with two hundred and forty
+balls. On every ball there is a whole
+
+2
+00:00:05.102 --> 00:00:09.069
+number. We shake the bag, so nobody knows
+where each ball comes from.
+
+3
+00:00:10.819 --> 00:00:13.711
+From these numbers alone, we want to recover
+an entire
+
+4
+00:00:13.711 --> 00:00:16.585
+multiplication. Like a person from a
+fingerprint.
+
+5
+00:00:25.433 --> 00:00:29.498
+The balls come from the roots of E₈. They are
+two hundred and forty points
+
+6
+00:00:29.498 --> 00:00:33.099
+in dimension eight, all at the same distance
+from the origin.
+
+7
+00:00:34.849 --> 00:00:37.986
+Now suppose that these points are also
+numbers. They are
+
+8
+00:00:37.986 --> 00:00:41.234
+quaternions, and we can multiply them. The
+same figure can
+
+9
+00:00:41.234 --> 00:00:44.172
+carry infinitely many different
+multiplications.
+
+10
+00:00:45.922 --> 00:00:50.392
+If we only measure distances, they all look
+the same. So we need something more.
+
+11
+00:00:52.733 --> 00:00:56.402
+The coordinates of our quaternions contain a
+square root. And a
+
+12
+00:00:56.402 --> 00:01:00.071
+square root can be taken with plus or with
+minus. So every root
+
+13
+00:01:00.071 --> 00:01:02.942
+has two squared lengths, one for each choice.
+
+14
+00:01:04.692 --> 00:01:08.330
+When one is large, the other is small. We
+multiply them, and the
+
+15
+00:01:08.330 --> 00:01:12.048
+product is a whole number. This is what we
+write on the ball.
+
+16
+00:01:13.798 --> 00:01:17.666
+The sum of the two lengths is always the same,
+so the product is not
+
+17
+00:01:17.666 --> 00:01:21.535
+free. With the square root of eighty five it
+can only be one of five
+
+18
+00:01:21.535 --> 00:01:24.743
+numbers. One, nine, fifteen, nineteen or
+twenty one.
+
+19
+00:01:26.493 --> 00:01:28.925
+When the number is one, the root has an
+inverse
+
+20
+00:01:28.925 --> 00:01:31.089
+inside the system. We call it a unit.
+
+21
+00:01:33.433 --> 00:01:37.322
+Let us see an example. With the square root of
+eighty five, here are three
+
+22
+00:01:37.322 --> 00:01:41.197
+different systems. In each of them, twelve
+balls have the number one.
+
+23
+00:01:42.947 --> 00:01:46.241
+But look at the nine. It appears twelve times
+in the first bag,
+
+24
+00:01:46.241 --> 00:01:49.430
+forty eight times in the second, thirty six in
+the third. And
+
+25
+00:01:49.430 --> 00:01:52.033
+in the second bag there is no fifteen at all.
+
+26
+00:01:53.783 --> 00:01:57.710
+So these three systems are different, even if
+their units are the same.
+
+27
+00:02:00.067 --> 00:02:03.828
+Now we learn how to read a bag. First, we add
+all the numbers. The
+
+28
+00:02:03.828 --> 00:02:07.417
+roots of E₈ are so well spread in space, that
+the sum is always
+
+29
+00:02:07.417 --> 00:02:10.744
+forty eight times D, the number under the
+square root.
+
+30
+00:02:12.494 --> 00:02:17.095
+Let us try with the first bag. Twelve ones
+give twelve, and twelve nines give
+
+31
+00:02:17.095 --> 00:02:21.517
+one hundred and eight. Then seventy two times
+fifteen, nineteen and twenty
+
+32
+00:02:21.517 --> 00:02:25.531
+one. Together, they give three thousand nine
+hundred and sixty.
+
+33
+00:02:27.281 --> 00:02:31.873
+For our three bags the sum is four thousand
+and eighty. Divide by forty
+
+34
+00:02:31.873 --> 00:02:36.521
+eight, and we have eighty five. The bag has
+told us its square root.
+
+35
+00:02:38.867 --> 00:02:42.975
+Then we count the ones. They are twelve, in
+two groups of six.
+
+36
+00:02:42.975 --> 00:02:46.538
+And six units of this kind form a regular
+hexagon.
+
+37
+00:02:48.288 --> 00:02:52.169
+So inside our system there is a smaller one,
+that we know very well. To
+
+38
+00:02:52.169 --> 00:02:55.917
+multiply by a corner of the hexagon is to turn
+by sixty degrees.
+
+39
+00:02:58.267 --> 00:03:02.072
+The hexagon divides the space of dimension
+eight into two parts, of
+
+40
+00:03:02.072 --> 00:03:05.422
+dimension four, perpendicular to each other.
+The first part
+
+41
+00:03:05.422 --> 00:03:08.739
+contains the hexagon, and we know everything
+about it.
+
+42
+00:03:10.489 --> 00:03:16.480
+The second part is the mystery. There, the
+square root acts like a small table, with
+
+43
+00:03:16.480 --> 00:03:22.079
+two unknowns. A whole number d, and a complex
+number z. And d² + 4|z|² = D.
+
+44
+00:03:23.829 --> 00:03:27.141
+If we find d and z, we have the whole
+multiplication.
+
+45
+00:03:29.500 --> 00:03:33.524
+To find d, there is a beautiful trick. First
+we take away the twelve ones. Then we
+
+46
+00:03:33.524 --> 00:03:37.111
+divide every count by thirty six, and we look
+only at the remainder.
+
+47
+00:03:38.861 --> 00:03:42.473
+In the first bag we have twelve, and three
+times seventy two. Only
+
+48
+00:03:42.473 --> 00:03:45.867
+the nine leaves a remainder. In the second
+bag, it is the nine
+
+49
+00:03:45.867 --> 00:03:49.018
+again. In the third one, it is the number
+twenty one.
+
+50
+00:03:50.768 --> 00:03:53.879
+All the other balls come in full groups of
+thirty six. The
+
+51
+00:03:53.879 --> 00:03:56.542
+one that leaves a remainder is the mark of d.
+
+52
+00:03:58.900 --> 00:04:02.728
+Now we take away all the balls that depend on
+d. What remains
+
+53
+00:04:02.728 --> 00:04:06.054
+depends only on z, and it gives us three
+numbers.
+
+54
+00:04:07.804 --> 00:04:11.776
+They are the shadows of z on the three axes of
+the hexagon. We do not
+
+55
+00:04:11.776 --> 00:04:15.748
+know which shadow belongs to which axis. But
+this changes z only by a
+
+56
+00:04:15.748 --> 00:04:19.337
+rotation or a reflection, and the system
+remains the same.
+
+57
+00:04:21.087 --> 00:04:25.032
+So we have d, and we have z. The
+multiplication is back.
+
+58
+00:04:27.367 --> 00:04:31.218
+Not every system has a hexagon. In some of
+them the units form a
+
+59
+00:04:31.218 --> 00:04:34.778
+square, and we work with the Gaussian
+integers, a + bi.
+
+60
+00:04:36.528 --> 00:04:39.969
+Here the reading is different, and there are
+two cases. But the
+
+61
+00:04:39.969 --> 00:04:43.606
+remainders work again. They also tell us in
+which case we are.
+
+62
+00:04:45.356 --> 00:04:48.699
+For example, with D equal to one hundred and
+four there are two
+
+63
+00:04:48.699 --> 00:04:52.095
+systems that are very similar. But the number
+ten appears thirty
+
+64
+00:04:52.095 --> 00:04:55.051
+two times in one bag, and forty times in the
+other.
+
+65
+00:04:57.400 --> 00:05:00.582
+So this is the theorem. If in the bag there
+are more than
+
+66
+00:05:00.582 --> 00:05:03.876
+four ones, then the bag determines the square
+root, and the
+
+67
+00:05:03.876 --> 00:05:06.582
+whole system, up to a change of coordinates.
+
+68
+00:05:08.332 --> 00:05:11.783
+It is not important in which order the balls
+come out. And two systems of
+
+69
+00:05:11.783 --> 00:05:15.058
+this kind that are really different can never
+have the same bag.
+
+70
+00:05:17.400 --> 00:05:20.457
+From this there is a beautiful consequence.
+Let us exchange
+
+71
+00:05:20.457 --> 00:05:23.565
+plus and minus in the square root. The two
+lengths of a root
+
+72
+00:05:23.565 --> 00:05:26.095
+change place, but their product is the same.
+
+73
+00:05:27.845 --> 00:05:31.916
+So the new system has exactly the same bag as
+the old one. But then, by the
+
+74
+00:05:31.916 --> 00:05:36.149
+theorem, it must be the same system. In other
+words, every system of this kind
+
+75
+00:05:36.149 --> 00:05:39.710
+has a hidden symmetry, a mirror that exchanges
+the two signs.
+
+76
+00:05:42.067 --> 00:05:46.155
+How strong is this? We can keep the same
+units, a hexagon, and ask how
+
+77
+00:05:46.155 --> 00:05:50.009
+many different systems have them. When D
+grows, for almost all the
+
+78
+00:05:50.009 --> 00:05:53.412
+values of this family, they become as many as
+we like.
+
+79
+00:05:55.162 --> 00:05:59.038
+So the units alone say very little. But each
+system has its own bag.
+
+80
+00:05:59.038 --> 00:06:02.743
+A computer has built one thousand eight
+hundred and forty four of
+
+81
+00:06:02.743 --> 00:06:05.843
+them, and from each bag it found the system
+again.
+
+82
+00:06:08.200 --> 00:06:12.820
+And when there are only four ones? Then the
+units give no hexagon and no square. They
+
+83
+00:06:12.820 --> 00:06:16.984
+leave a space of dimension six, and we do not
+know if the bag is enough.
+
+84
+00:06:19.333 --> 00:06:22.788
+We have lost every position, and we have kept
+only the numbers. And
+
+85
+00:06:22.788 --> 00:06:26.132
+this was enough to find again how the points
+are multiplied.
