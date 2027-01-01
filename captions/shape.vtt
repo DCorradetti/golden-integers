@@ -1,0 +1,422 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.709
+Take twelve tiles, and make a rectangle. There
+are only a few ways. One by
+
+2
+00:00:05.709 --> 00:00:10.444
+twelve, two by six, three by four. Each
+rectangle is a factorisation.
+
+3
+00:00:12.194 --> 00:00:15.073
+If I also tell you the two sides, three and
+four,
+
+4
+00:00:15.073 --> 00:00:17.497
+then there is nothing left to choose.
+
+5
+00:00:19.247 --> 00:00:23.799
+But there are other numbers, in dimension
+eight, where the same question has two
+
+6
+00:00:23.799 --> 00:00:28.145
+hundred and forty answers. And the answers,
+all together, form a figure.
+
+7
+00:00:37.000 --> 00:00:41.220
+These numbers are the octonions. An octonion
+has eight coordinates, and there is a
+
+8
+00:00:41.220 --> 00:00:44.970
+way to multiply two of them, so that the
+lengths are multiplied too.
+
+9
+00:00:46.720 --> 00:00:49.948
+The order of the factors counts, and even the
+brackets
+
+10
+00:00:49.948 --> 00:00:53.068
+count. But we can always divide, except by
+zero.
+
+11
+00:00:54.818 --> 00:01:00.088
+Among all the octonions we keep a net of
+points, with golden coordinates, a + bφ.
+
+12
+00:01:00.088 --> 00:01:05.216
+These are our integers. And inside the net,
+not every division is possible.
+
+13
+00:01:07.567 --> 00:01:11.184
+There are two nets that we can use. In both of
+them, two hundred
+
+14
+00:01:11.184 --> 00:01:14.430
+and forty points are at distance one from the
+origin.
+
+15
+00:01:16.180 --> 00:01:19.795
+All these points have an inverse inside the
+net. They play the role
+
+16
+00:01:19.795 --> 00:01:22.906
+of plus one and minus one among the ordinary
+numbers.
+
+17
+00:01:24.656 --> 00:01:28.529
+In the first net they are the roots of E₈, a
+single figure that
+
+18
+00:01:28.529 --> 00:01:32.463
+cannot be divided. In the second one, they are
+two copies of the
+
+19
+00:01:32.463 --> 00:01:35.541
+six hundred cell, in two perpendicular spaces.
+
+20
+00:01:37.291 --> 00:01:41.715
+To tell them apart, look for an angle of
+thirty six degrees. In the two cells,
+
+21
+00:01:41.715 --> 00:01:45.992
+every point has twelve companions at this
+angle. In E₈, there are none.
+
+22
+00:01:48.333 --> 00:01:52.414
+Now choose an octonion of the net, and call it
+z. We want to write it as
+
+23
+00:01:52.414 --> 00:01:56.065
+a product of two, and the lengths of both
+factors are given.
+
+24
+00:01:57.815 --> 00:02:00.975
+If z has no common divisor, the first factor
+can always be
+
+25
+00:02:00.975 --> 00:02:04.081
+chosen in two hundred and forty ways. We can
+change z, or
+
+26
+00:02:04.081 --> 00:02:06.892
+change the lengths. The number does not
+change.
+
+27
+00:02:08.642 --> 00:02:12.808
+But the figure does. Sometimes the first
+factors form E₈, and
+
+28
+00:02:12.808 --> 00:02:17.224
+sometimes the two cells. In the same net, both
+things happen.
+
+29
+00:02:19.567 --> 00:02:24.387
+What decides the shape? The answer is a
+construction that is called a neighbour.
+
+30
+00:02:26.137 --> 00:02:29.282
+We take our net, and we keep only the points
+that are in
+
+31
+00:02:29.282 --> 00:02:32.651
+agreement with z. Many points disappear. Then
+we add one new
+
+32
+00:02:32.651 --> 00:02:35.315
+vector, a fraction of z, with all the sums.
+
+33
+00:02:37.065 --> 00:02:41.851
+We have again a net, as dense as the old one.
+But it can be of the other kind.
+
+34
+00:02:43.601 --> 00:02:46.917
+And here is the theorem. The first factors of
+z have the same
+
+35
+00:02:46.917 --> 00:02:50.179
+shape as the shortest vectors of this
+neighbour. The product
+
+36
+00:02:50.179 --> 00:02:53.039
+chooses the net, and the net chooses the
+figure.
+
+37
+00:02:55.400 --> 00:02:58.531
+How often does each shape appear? Let us take
+factors of
+
+38
+00:02:58.531 --> 00:03:01.830
+squared length two. Then the products are
+divided into five
+
+39
+00:03:01.830 --> 00:03:04.707
+thousand five hundred and twenty five
+families.
+
+40
+00:03:06.457 --> 00:03:11.178
+If we start from the first net, three thousand
+one hundred and fifty families give the
+
+41
+00:03:11.178 --> 00:03:15.435
+two cells. The other two thousand three
+hundred and seventy five give E₈.
+
+42
+00:03:17.185 --> 00:03:20.255
+And if we start from the second net, the two
+cells win more
+
+43
+00:03:20.255 --> 00:03:23.429
+often. Three thousand six hundred and fifty
+families, against
+
+44
+00:03:23.429 --> 00:03:25.968
+one thousand eight hundred and seventy five.
+
+45
+00:03:28.333 --> 00:03:31.135
+To find these numbers, we do not need to see
+the
+
+46
+00:03:31.135 --> 00:03:33.778
+figures. It is enough to count one angle.
+
+47
+00:03:35.528 --> 00:03:39.622
+We mark a point at distance one, and we go to
+a larger sphere, at distance two.
+
+48
+00:03:39.622 --> 00:03:43.500
+There, we count the points that make thirty
+six degrees with our mark.
+
+49
+00:03:45.250 --> 00:03:48.208
+In the first net they are seven thousand five
+hundred and
+
+50
+00:03:48.208 --> 00:03:51.218
+sixty. Divide by twelve, multiply by five, and
+we have the
+
+51
+00:03:51.218 --> 00:03:53.855
+three thousand one hundred and fifty families.
+
+52
+00:03:56.200 --> 00:03:59.802
+And inside these numbers there is another one.
+From three thousand six
+
+53
+00:03:59.802 --> 00:04:03.353
+hundred and fifty, take away three thousand
+one hundred and fifty. We
+
+54
+00:04:03.353 --> 00:04:06.331
+have five hundred, and its fifth part is one
+hundred.
+
+55
+00:04:08.081 --> 00:04:10.702
+Now take away sixteen and sixty four, two
+
+56
+00:04:10.702 --> 00:04:13.510
+powers of four. We are left with twenty.
+
+57
+00:04:15.260 --> 00:04:20.024
+This twenty is well known. It is a coefficient
+of a modular form, a function with a
+
+58
+00:04:20.024 --> 00:04:24.674
+great many symmetries. With a prime of size
+five the same calculation gives minus
+
+59
+00:04:24.674 --> 00:04:28.541
+ninety, and with one of size eleven, two
+hundred and fifty two.
+
+60
+00:04:30.900 --> 00:04:34.590
+Mathematicians had already observed something
+about this function.
+
+61
+00:04:34.590 --> 00:04:38.337
+Take one, plus the fifth power of four, and
+minus twenty. It is one
+
+62
+00:04:38.337 --> 00:04:41.606
+thousand and five, which is sixty seven times
+fifteen.
+
+63
+00:04:43.356 --> 00:04:46.135
+For the other primes the number is different,
+but
+
+64
+00:04:46.135 --> 00:04:48.369
+sixty seven always divides it. Why?
+
+65
+00:04:50.119 --> 00:04:53.398
+Here we can give a simple reason. The points
+at our angle are
+
+66
+00:04:53.398 --> 00:04:56.515
+this number, times five hundred and four,
+divided by sixty
+
+67
+00:04:56.515 --> 00:04:59.345
+seven. And we cannot have a fraction of a
+point.
+
+68
+00:05:01.700 --> 00:05:05.772
+For larger and larger primes, the two shapes
+find a balance. The two
+
+69
+00:05:05.772 --> 00:05:09.664
+cells come close to forty two parts out of
+sixty seven, and E₈ to
+
+70
+00:05:09.664 --> 00:05:13.507
+twenty five. And it does not matter from which
+net we start.
+
+71
+00:05:15.867 --> 00:05:19.514
+And if z has a common divisor? For example,
+take z equal to
+
+72
+00:05:19.514 --> 00:05:23.100
+two, and both factors of squared length two.
+Now the first
+
+73
+00:05:23.100 --> 00:05:26.317
+factor has fifteen thousand six hundred
+choices.
+
+74
+00:05:28.067 --> 00:05:32.285
+It is two hundred and forty times sixty five.
+And sixty five is one plus the
+
+75
+00:05:32.285 --> 00:05:36.419
+cube of four. We find again the divisors, as
+for the ordinary numbers.
+
+76
+00:05:38.767 --> 00:05:42.267
+And we can use three factors, or four. Let us
+take z without
+
+77
+00:05:42.267 --> 00:05:45.710
+divisors, fix the lengths, and fix also the
+position of the
+
+78
+00:05:45.710 --> 00:05:48.994
+brackets, because with octonions the brackets
+count.
+
+79
+00:05:50.744 --> 00:05:54.973
+For two factors the ways are two hundred and
+forty. For three factors they are
+
+80
+00:05:54.973 --> 00:05:59.039
+two hundred and forty times two hundred and
+forty, fifty seven thousand six
+
+81
+00:05:59.039 --> 00:06:02.758
+hundred. Every new factor opens two hundred
+and forty new roads.
+
+82
+00:06:05.100 --> 00:06:09.364
+Something is still open. In our count, each
+family has the same weight. But
+
+83
+00:06:09.364 --> 00:06:13.229
+if we fix also the length of the product, some
+families contain more
+
+84
+00:06:13.229 --> 00:06:16.947
+products than others. Then, how often does
+each shape appear?
+
+85
+00:06:19.300 --> 00:06:23.753
+For the ordinary numbers, a factorisation is a
+rectangle. Here it is a figure with
+
+86
+00:06:23.753 --> 00:06:27.859
+two hundred and forty points. And the product
+decides which one we see.
