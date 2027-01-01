@@ -127,3 +127,53 @@
     new ResizeObserver(show).observe(clock); show();
   }
 }
+
+// Playlists of the page of the films. Without this script they are plain lists of links.
+{
+  const lists = [...document.querySelectorAll('.playlist')], el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  const open = new Map();
+  const build = sec => {
+    const T = sec.lang === 'it' ? ['Precedente', 'Guarda tutto', 'Successivo', 'Passa da solo al film successivo', '', 'Copia il link', 'Link copiato', 'Fine della playlist.', 'Film', 'di'] : ['Previous', 'Play all', 'Next', 'Go to the next film by itself', 'Use the short versions', 'Copy the link', 'Link copied', 'End of the playlist.', 'Film', 'of'];
+    const items = [...sec.querySelectorAll('.plist>li')], box = sec.querySelector('.pbox'), stage = el('div', 'stage'), frame = el('div', 'video'), v = el('video');
+    v.controls = true; v.playsInline = true; v.preload = 'none'; frame.append(v);
+    const bar = el('div', 'bar'), mk = (x, c) => { const b = el('button', 'btn ' + c, x); b.type = 'button'; bar.append(b); return b; };
+    const prev = mk(T[0], 'alt'), play = mk(T[1], ''), next = mk(T[2], 'alt'), link = mk(T[5], 'alt');
+    const opts = el('div', 'opts'), tick = (x, on) => { const l = el('label'), c = el('input'); c.type = 'checkbox'; c.checked = on; l.append(c, ' ' + x); opts.append(l); return c; };
+    const auto = tick(T[3], true), short = sec.querySelector('.ver') ? tick(T[4], false) : null;
+    const say = el('p', 'no'), name = el('h3'), info = el('div', 'info'); say.setAttribute('role', 'status');
+    stage.append(frame, bar, opts, say, name, info); box.prepend(stage); box.classList.add('on');
+    let at = 0;
+    const pick = i => short && short.checked && items[i].querySelector('.ver') || items[i].querySelector('.pi');
+    const load = (i, go, a = pick(i)) => {
+      const d = a.dataset, caps = [...v.textTracks].some(t => t.mode === 'showing');
+      at = i; frame.classList.toggle('shorts', d.dir === 'shorts');
+      v.replaceChildren(); v.poster = 'posters/' + d.id + '.jpg'; v.src = d.dir + '/' + d.id + '.mp4'; v.setAttribute('aria-label', d.title);
+      const t = el('track'); t.kind = 'captions'; t.srclang = d.lang; t.label = d.lang === 'it' ? 'Italiano' : 'English'; t.src = 'captions/' + d.id + '.vtt'; v.append(t); t.track.mode = caps ? 'showing' : 'disabled';
+      items.forEach((l, k) => { l.classList.toggle('now', k === i); l.querySelectorAll('a[data-id]').forEach(x => x === a ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')); });
+      prev.disabled = i === 0; next.disabled = i === items.length - 1;
+      say.textContent = `${T[8]} ${i + 1} ${T[9]} ${items.length}, ${d.len}`; name.innerHTML = items[i].querySelector('strong').innerHTML; info.innerHTML = items[i].querySelector('.pm').innerHTML;
+      const ol = items[i].parentNode, y = items[i].offsetTop; if (y < ol.scrollTop || y + items[i].offsetHeight > ol.scrollTop + ol.clientHeight) ol.scrollTop = y - 8;
+      if (go) { v.play().catch(() => {}); if (!document.fullscreenElement) { const q = frame.getBoundingClientRect(); if (q.top < 50 || q.top > innerHeight * .6) frame.scrollIntoView({ block: 'start' }); } }
+    };
+    prev.onclick = () => load(at - 1, true); next.onclick = () => load(at + 1, true);
+    play.onclick = () => { auto.checked = true; load(0, true); };
+    if (short) short.onchange = () => { if (v.paused) load(at, false); };
+    link.onclick = async () => { try { await navigator.clipboard.writeText(location.href.split('#')[0] + '#' + sec.id); link.textContent = T[6]; setTimeout(() => { link.textContent = T[5]; }, 2500); } catch { prompt(T[5], location.href.split('#')[0] + '#' + sec.id); } };
+    v.addEventListener('ended', () => { if (at === items.length - 1) say.textContent = T[7]; else if (auto.checked) load(at + 1, true); });
+    items.forEach((l, i) => l.querySelectorAll('a[data-id]').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); load(i, true, a); })));
+    load(0, false); return v;
+  };
+  const route = user => {
+    const id = location.hash.slice(1), sec = lists.find(s => s.id === id);
+    if (!sec && id !== 'playlists') return;
+    for (const s of lists) { s.classList.toggle('open', s === sec); if (s !== sec && open.has(s)) open.get(s).pause(); }
+    document.querySelectorAll('#playlists .card').forEach(c => c.getAttribute('href') === '#' + id ? c.setAttribute('aria-current', 'true') : c.removeAttribute('aria-current'));
+    if (!sec) { document.getElementById(id).scrollIntoView(); return; }
+    if (!open.has(sec)) open.set(sec, build(sec));
+    sec.scrollIntoView({ behavior: 'instant' }); if (user) sec.querySelector('h2').focus({ preventScroll: true });
+  };
+  if (lists.length) {
+    addEventListener('hashchange', () => route(true)); route(false);
+    document.addEventListener('play', e => document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); }), true);
+  }
+}
