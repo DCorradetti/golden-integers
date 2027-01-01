@@ -1,0 +1,399 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.609
+Some decisions change our life for ever.
+Others are forgotten after one minute.
+
+2
+00:00:07.359 --> 00:00:11.158
+In this film a traveller crosses a
+quasicrystal, and there are many small
+
+3
+00:00:11.158 --> 00:00:14.582
+decisions. Leave now, or make one more step,
+and leave after.
+
+4
+00:00:16.332 --> 00:00:20.180
+A decision can disturb the next one, but never
+the one after that. And
+
+5
+00:00:20.180 --> 00:00:24.334
+because the memory is so short, we can count
+all the possible journeys.
+
+6
+00:00:33.200 --> 00:00:36.424
+The points of this quasicrystal are chosen by
+a window. Every
+
+7
+00:00:36.424 --> 00:00:39.542
+point has a second position in another plane,
+and the point
+
+8
+00:00:39.542 --> 00:00:42.541
+exists if this position is inside a regular
+decagon.
+
+9
+00:00:44.291 --> 00:00:48.380
+We go from a corner of a decagon to a corner
+of the next one, which
+
+10
+00:00:48.380 --> 00:00:52.109
+is larger by the golden ratio. Every step has
+length one.
+
+11
+00:00:53.859 --> 00:00:57.834
+With all the points, fifty five steps would be
+enough. But with this window,
+
+12
+00:00:57.834 --> 00:01:01.484
+all these roads are closed. The best that we
+can do is fifty six.
+
+13
+00:01:03.234 --> 00:01:07.399
+So every shortest journey is a detour. How
+many detours are there?
+
+14
+00:01:09.733 --> 00:01:13.375
+In every detour there are two special steps.
+One is among the
+
+15
+00:01:13.375 --> 00:01:16.788
+first seven steps, the other is among the last
+seven.
+
+16
+00:01:18.538 --> 00:01:21.952
+Each of them costs a half of a step. So with
+one step more,
+
+17
+00:01:21.952 --> 00:01:25.038
+we can pay for two of them, and for nothing
+else.
+
+18
+00:01:26.788 --> 00:01:29.391
+Between them, the second position moves on two
+
+19
+00:01:29.391 --> 00:01:31.792
+levels only. Up and down, up and down.
+
+20
+00:01:33.542 --> 00:01:36.942
+On a level, we can only go to the right. So we
+have only one
+
+21
+00:01:36.942 --> 00:01:40.196
+freedom. We can choose the point from which we
+leave.
+
+22
+00:01:42.533 --> 00:01:45.095
+Often there is only one good point. If we
+leave
+
+23
+00:01:45.095 --> 00:01:47.633
+from another one, we go out of the window.
+
+24
+00:01:49.383 --> 00:01:52.701
+But sometimes there are two. We can leave from
+the first, or
+
+25
+00:01:52.701 --> 00:01:55.495
+make one more step, and leave from the second.
+
+26
+00:01:57.245 --> 00:02:01.199
+If the next departure has only one point, both
+ways arrive there.
+
+27
+00:02:01.199 --> 00:02:04.856
+The decision is forgotten. So here we have a
+factor two.
+
+28
+00:02:06.606 --> 00:02:08.909
+It is like two friends who leave home at
+different
+
+29
+00:02:08.909 --> 00:02:11.047
+times, and then they take the same train.
+
+30
+00:02:13.400 --> 00:02:16.773
+Sometimes two departures with two points come
+one after the
+
+31
+00:02:16.773 --> 00:02:19.882
+other. Then the two decisions are not
+independent.
+
+32
+00:02:21.632 --> 00:02:24.864
+If we leave late the first time, we cannot
+leave early the
+
+33
+00:02:24.864 --> 00:02:27.984
+second time, because we should walk back. So
+of the four
+
+34
+00:02:27.984 --> 00:02:31.466
+combinations, three are good. Here we have a
+factor three.
+
+35
+00:02:33.216 --> 00:02:37.581
+And three in a row? It never happens. This is
+why the memory is short.
+
+36
+00:02:39.933 --> 00:02:44.161
+Now the journey is a chain of small pieces,
+and we only have to multiply.
+
+37
+00:02:45.911 --> 00:02:49.587
+There are two families of detours, because the
+first special step
+
+38
+00:02:49.587 --> 00:02:53.038
+can go up or down. In one family we find six
+singles and four
+
+39
+00:02:53.038 --> 00:02:56.059
+pairs. In the other, five singles and five
+pairs.
+
+40
+00:02:57.809 --> 00:03:01.886
+Then there are the two ends of the journey,
+with their own choices. They give
+
+41
+00:03:01.886 --> 00:03:05.578
+eighty eight for the first family, and sixty
+four for the second.
+
+42
+00:03:07.328 --> 00:03:11.014
+We multiply, and we add the two families. The
+number of detours is
+
+43
+00:03:11.014 --> 00:03:14.559
+nine hundred fifty three thousand, eight
+hundred fifty six.
+
+44
+00:03:16.900 --> 00:03:21.239
+We can check this number in another way. A
+computer goes step by step, and it tries
+
+45
+00:03:21.239 --> 00:03:25.304
+all the ten directions. When a point is
+missing, it throws the walk away.
+
+46
+00:03:27.054 --> 00:03:30.531
+At every point it only remembers how many ways
+arrive there. After
+
+47
+00:03:30.531 --> 00:03:33.942
+fifty six steps we read the last number, and
+it is the same.
+
+48
+00:03:36.300 --> 00:03:40.690
+But where are the double points? We can see it
+on a clock. At every second
+
+49
+00:03:40.690 --> 00:03:44.678
+departure, the hand turns by the golden angle,
+always the same.
+
+50
+00:03:46.428 --> 00:03:50.868
+If the hand is in the gold part, there are two
+points. If it is outside, there
+
+51
+00:03:50.868 --> 00:03:54.989
+is only one. The gold part is a little less
+than half of the circle.
+
+52
+00:03:56.739 --> 00:03:59.892
+The hand never comes back to the same place.
+But after a
+
+53
+00:03:59.892 --> 00:04:03.159
+Fibonacci number of turns, it is very near. So
+we can know
+
+54
+00:04:03.159 --> 00:04:06.168
+exactly how many times it falls in the gold
+part.
+
+55
+00:04:08.533 --> 00:04:13.141
+In this way we have a formula for every size
+of the decagon. A power of two,
+
+56
+00:04:13.141 --> 00:04:18.362
+multiplied by a power of three. And the
+exponents are made with Fibonacci numbers.
+
+57
+00:04:20.112 --> 00:04:24.411
+In front there is a small number, that comes
+from the two ends. It is one hundred
+
+58
+00:04:24.411 --> 00:04:28.694
+eighty four for the even sizes, and one
+hundred eighty six for the odd ones.
+
+59
+00:04:30.444 --> 00:04:34.464
+For the next decagon, the detours are more
+than one billion. For the one
+
+60
+00:04:34.464 --> 00:04:38.120
+after, they are more than one hundred seventy
+three trillion.
+
+61
+00:04:39.870 --> 00:04:42.740
+On a very long journey, every step multiplies
+the
+
+62
+00:04:42.740 --> 00:04:45.683
+number of detours by about one point two four.
+
+63
+00:04:48.033 --> 00:04:52.041
+We can also move the walls of the window, only
+a little. Then the number of
+
+64
+00:04:52.041 --> 00:04:56.299
+detours does not change slowly. It jumps, like
+on the steps of a staircase.
+
+65
+00:04:58.049 --> 00:05:02.530
+Each jump is a moment in which a wall touches
+a new point. And the wall is a part of
+
+66
+00:05:02.530 --> 00:05:06.513
+the window. So at that exact value, we are
+already on the higher step.
+
+67
+00:05:08.263 --> 00:05:11.650
+If we use the right scale, all the even sizes
+have the same
+
+68
+00:05:11.650 --> 00:05:14.540
+staircase. And the odd sizes have another one.
+
+69
+00:05:16.900 --> 00:05:20.244
+Now we take one of these detours by chance,
+and we count how
+
+70
+00:05:20.244 --> 00:05:23.700
+many times the traveller leaves late. When the
+journeys become
+
+71
+00:05:23.700 --> 00:05:26.458
+longer, we find the famous curve of the bell.
+
+72
+00:05:28.208 --> 00:05:31.439
+In our example, it happens a little more than
+seven
+
+73
+00:05:31.439 --> 00:05:34.097
+times on average. And at most fifteen.
+
+74
+00:05:35.847 --> 00:05:38.597
+It is like throwing many coins. But among
+them,
+
+75
+00:05:38.597 --> 00:05:41.364
+there are also some coins with three faces.
+
+76
+00:05:43.700 --> 00:05:47.291
+And if the window is larger? Then a decision
+could disturb more
+
+77
+00:05:47.291 --> 00:05:50.825
+than one of the next. The memory becomes
+longer, and the count
+
+78
+00:05:50.825 --> 00:05:53.640
+must be done again. This is an open question.
+
+79
+00:05:55.390 --> 00:05:59.178
+And when the window is a little smaller, some
+journeys need three
+
+80
+00:05:59.178 --> 00:06:02.866
+more steps. To count them, we must look at
+more directions.
+
+81
+00:06:05.200 --> 00:06:08.191
+Almost one million journeys. We can count them
+all,
+
+82
+00:06:08.191 --> 00:06:10.846
+because every decision is soon forgotten.
