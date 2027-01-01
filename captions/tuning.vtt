@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.443
+We turn the knob of an old radio. Almost
+everywhere there is
+
+2
+00:00:04.443 --> 00:00:08.059
+noise. But in some positions, suddenly, there
+is silence.
+
+3
+00:00:09.809 --> 00:00:13.590
+In this film the knob changes the size of a
+window. And the silence is
+
+4
+00:00:13.590 --> 00:00:16.865
+around a beam of light that goes through a
+quasicrystal.
+
+5
+00:00:18.615 --> 00:00:23.118
+The quiet positions are very many. Between any
+two of them there is always another
+
+6
+00:00:23.118 --> 00:00:27.157
+one. But if we turn the knob by chance, we
+never stop on a quiet one.
+
+7
+00:00:36.000 --> 00:00:40.111
+When light goes through a crystal, a part of
+it goes straight on. This is
+
+8
+00:00:40.111 --> 00:00:43.853
+the forward beam. And around it there are
+other bright points.
+
+9
+00:00:45.603 --> 00:00:49.402
+In a quasicrystal there are such points at
+every distance, also very
+
+10
+00:00:49.402 --> 00:00:53.004
+near to the centre. But the nearest ones are
+also very weak.
+
+11
+00:00:55.367 --> 00:00:58.486
+So we take a small ball around the centre,
+without the centre
+
+12
+00:00:58.486 --> 00:01:01.657
+itself, and we add all the light inside. When
+the ball becomes
+
+13
+00:01:01.657 --> 00:01:04.157
+smaller, how fast does this light disappear?
+
+14
+00:01:05.907 --> 00:01:10.247
+We compare it with the volume. If the radius
+becomes a half, the volume is eight
+
+15
+00:01:10.247 --> 00:01:14.640
+times smaller. If the light goes down faster
+than the volume, the quasicrystal is
+
+16
+00:01:14.640 --> 00:01:18.687
+called hyperuniform. Its points are
+distributed in a very regular way.
+
+17
+00:01:20.437 --> 00:01:23.789
+With the second power of the radius, the light
+is only four times
+
+18
+00:01:23.789 --> 00:01:27.347
+smaller, and this is not enough. With the
+fourth power, it is sixteen
+
+19
+00:01:27.347 --> 00:01:30.381
+times smaller. So the volume is exactly in the
+middle.
+
+20
+00:01:32.733 --> 00:01:36.156
+How do we make this quasicrystal? We take the
+points with
+
+21
+00:01:36.156 --> 00:01:39.759
+whole coordinates in dimension six. Three
+dimensions are our
+
+22
+00:01:39.759 --> 00:01:42.712
+space, the other three are an internal space.
+
+23
+00:01:44.462 --> 00:01:48.719
+In the internal space there is a window, a
+solid with thirty equal faces. If
+
+24
+00:01:48.719 --> 00:01:52.835
+the internal position of a point is in the
+window, we keep the point.
+
+25
+00:01:54.585 --> 00:01:57.760
+And this is our knob. We change only the size
+of the window,
+
+26
+00:01:57.760 --> 00:02:00.762
+not its shape. When it is larger, new points
+appear.
+
+27
+00:02:03.100 --> 00:02:06.371
+Here is the rule. Take two times the size. If
+it is a whole
+
+28
+00:02:06.371 --> 00:02:10.030
+number, plus another whole number times the
+golden ratio, there is
+
+29
+00:02:10.030 --> 00:02:13.108
+silence. The light goes down with the fourth
+power.
+
+30
+00:02:14.858 --> 00:02:18.338
+In all the other cases there is noise. Again
+and again, when the ball
+
+31
+00:02:18.338 --> 00:02:21.816
+becomes smaller, we find light of the order of
+the second power.
+
+32
+00:02:23.566 --> 00:02:27.152
+So the window with size one is quiet. Also one
+half is quiet,
+
+33
+00:02:27.152 --> 00:02:30.518
+and a half of the golden ratio. But one third
+is not.
+
+34
+00:02:32.867 --> 00:02:37.193
+We can see it in a calculation. Here the light
+is divided by the volume, and to
+
+35
+00:02:37.193 --> 00:02:41.057
+the right the ball is smaller. With size one,
+the curve goes down.
+
+36
+00:02:42.807 --> 00:02:46.805
+With size one third, it goes up. The shape is
+the same, and the numbers
+
+37
+00:02:46.805 --> 00:02:50.322
+in dimension six are the same. Only the size
+is different.
+
+38
+00:02:52.667 --> 00:02:56.577
+Why? The window has thirty faces, in fifteen
+couples of parallel
+
+39
+00:02:56.577 --> 00:03:00.676
+faces. Each couple gives a straight line in
+the internal space.
+
+40
+00:03:02.426 --> 00:03:06.906
+If the internal frequency of a bright point is
+on one of these fifteen lines, the
+
+41
+00:03:06.906 --> 00:03:11.470
+point can be strong. All the other points
+together give only the fourth power.
+
+42
+00:03:13.220 --> 00:03:15.989
+So a question in dimension three becomes
+fifteen
+
+43
+00:03:15.989 --> 00:03:18.489
+copies of the same question, on a line.
+
+44
+00:03:20.833 --> 00:03:24.702
+On a line, the light comes from the two
+parallel faces, like from
+
+45
+00:03:24.702 --> 00:03:28.226
+two small lamps. So we have two waves, and we
+add them.
+
+46
+00:03:29.976 --> 00:03:33.580
+If their distance is right, one wave goes up
+when the other
+
+47
+00:03:33.580 --> 00:03:37.129
+goes down, and they cancel. If not, something
+remains.
+
+48
+00:03:38.879 --> 00:03:42.569
+This is also the reason of the number two in
+our rule. What matters is
+
+49
+00:03:42.569 --> 00:03:46.035
+the distance from one face to the other, not
+from the centre.
+
+50
+00:03:48.400 --> 00:03:52.236
+Now we go nearer and nearer to the centre. At
+each step the distance is
+
+51
+00:03:52.236 --> 00:03:56.127
+divided by the golden ratio, and the two waves
+have a new delay. We draw
+
+52
+00:03:56.127 --> 00:03:59.403
+it as the hand of a clock. At the top, the
+waves cancel.
+
+53
+00:04:01.153 --> 00:04:04.356
+These delays follow a rule like the one of
+Fibonacci. Each
+
+54
+00:04:04.356 --> 00:04:07.313
+of them is the difference between the two
+before.
+
+55
+00:04:09.063 --> 00:04:12.034
+With size one, the hand goes to the top, and
+it
+
+56
+00:04:12.034 --> 00:04:14.370
+stays there. This is the silence.
+
+57
+00:04:16.120 --> 00:04:19.672
+With size one third, the hand jumps for ever
+between three
+
+58
+00:04:19.672 --> 00:04:23.045
+positions. It visits the top, but it never
+remains.
+
+59
+00:04:25.400 --> 00:04:29.588
+We can also follow only one bright point,
+every four steps. We divide its
+
+60
+00:04:29.588 --> 00:04:33.510
+strength by the law of the silence, and we
+look at what remains.
+
+61
+00:04:35.260 --> 00:04:39.706
+With size one, the number is almost the same
+every time. With one third it is
+
+62
+00:04:39.706 --> 00:04:44.326
+one, then almost seven, then forty six, then
+three hundred and twelve. This is a
+
+63
+00:04:44.326 --> 00:04:48.098
+single point, not all the light. But it tells
+the same story.
+
+64
+00:04:50.433 --> 00:04:54.890
+And if the size is chosen by chance? Then we
+put two consecutive delays together, and
+
+65
+00:04:54.890 --> 00:04:58.914
+we have a point on a square. The opposite
+sides of the square are glued.
+
+66
+00:05:00.664 --> 00:05:03.853
+The colour tells us how much light there is.
+Only one point of
+
+67
+00:05:03.853 --> 00:05:06.777
+the square is completely dark, and it is the
+corner.
+
+68
+00:05:08.527 --> 00:05:12.308
+At every step the point jumps, and with the
+time it visits all the parts
+
+69
+00:05:12.308 --> 00:05:16.037
+of the square in an equal way. So sometimes it
+is very near to the dark
+
+70
+00:05:16.037 --> 00:05:19.176
+corner, and it is almost silent. But then it
+goes away.
+
+71
+00:05:20.926 --> 00:05:25.423
+This is different from one third. There the
+three positions never go near to the
+
+72
+00:05:25.423 --> 00:05:29.439
+dark corner, and the light always remains
+between two fixed levels.
+
+73
+00:05:31.800 --> 00:05:35.507
+There is also a lesson for a laboratory. We
+measure the size of the
+
+74
+00:05:35.507 --> 00:05:39.215
+window, with any precision that we like. In
+the small interval that
+
+75
+00:05:39.215 --> 00:05:42.452
+remains, there are always quiet sizes and
+noisy sizes.
+
+76
+00:05:44.202 --> 00:05:47.770
+So a measure of the size, alone, can never
+decide.
+
+77
+00:05:50.133 --> 00:05:53.508
+And if the couples of faces have different
+distances? Each line
+
+78
+00:05:53.508 --> 00:05:56.882
+should still see its own couple. But the rest
+of the light must
+
+79
+00:05:56.882 --> 00:05:59.650
+be studied again, and this is an open
+question.
+
+80
+00:06:02.000 --> 00:06:05.572
+Silence is possible near every position of the
+knob. But to
+
+81
+00:06:05.572 --> 00:06:08.606
+find it, we must know a golden number exactly.
