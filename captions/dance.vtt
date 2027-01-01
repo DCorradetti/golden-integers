@@ -1,0 +1,419 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.119
+Some dancers stand in front of a mirror. When
+the music stops,
+
+2
+00:00:04.119 --> 00:00:07.329
+each of them goes to the place where there was
+its image.
+
+3
+00:00:09.079 --> 00:00:13.651
+Then the music stops again, and they do the
+same. Is everybody back at home?
+
+4
+00:00:15.401 --> 00:00:19.075
+It seems obvious. Two reflections should do
+nothing. But in our dance
+
+5
+00:00:19.075 --> 00:00:22.307
+hall, sometimes, two steps are not enough. We
+need four.
+
+6
+00:00:31.167 --> 00:00:34.891
+The mirror is the one of the golden ratio. It
+exchanges phi with
+
+7
+00:00:34.891 --> 00:00:38.574
+minus one over phi, and it does not move the
+whole numbers.
+
+8
+00:00:40.324 --> 00:00:43.554
+For example, the image of three plus phi is
+four minus
+
+9
+00:00:43.554 --> 00:00:46.316
+phi. And the product of the two is eleven.
+
+10
+00:00:48.066 --> 00:00:50.960
+So some numbers have a partner on the other
+side.
+
+11
+00:00:50.960 --> 00:00:53.749
+Others, like eleven, are their own partner.
+
+12
+00:00:56.100 --> 00:01:00.197
+Now the dancers. Each one is a space of
+dimension eight, made with the
+
+13
+00:01:00.197 --> 00:01:03.782
+icosians, that are the golden numbers of the
+icosahedron.
+
+14
+00:01:05.532 --> 00:01:09.490
+We can change its lengths with a golden
+number, and this is the number that the
+
+15
+00:01:09.490 --> 00:01:13.497
+dancer wears. Then we put some of these spaces
+together, all perpendicular.
+
+16
+00:01:15.247 --> 00:01:18.294
+We ask for a motion that follows the mirror
+and keeps the
+
+17
+00:01:18.294 --> 00:01:21.502
+lengths. It exists only when the numbers of
+the dancers, all
+
+18
+00:01:21.502 --> 00:01:23.997
+together, are equal to their mirror image.
+
+19
+00:01:26.333 --> 00:01:30.369
+A dancer that is its own partner can turn
+alone. But sometimes, to
+
+20
+00:01:30.369 --> 00:01:34.466
+keep the lengths, it must use the golden
+ratio. And after two steps
+
+21
+00:01:34.466 --> 00:01:37.590
+we find phi times its image, that is minus
+one.
+
+22
+00:01:39.340 --> 00:01:44.196
+So every vector comes back with the wrong
+sign. We need two more steps.
+
+23
+00:01:45.946 --> 00:01:48.925
+Can we repair this sign in some other way? We
+look at the
+
+24
+00:01:48.925 --> 00:01:52.322
+remainders, at the square root of five. There
+are one hundred and
+
+25
+00:01:52.322 --> 00:01:55.289
+twenty possible corrections, and none of them
+works.
+
+26
+00:01:57.039 --> 00:02:01.408
+It depends on how many times the number
+contains the square root of five. If it is an
+
+27
+00:02:01.408 --> 00:02:05.307
+odd number of times, two steps are enough. If
+it is even, they are not.
+
+28
+00:02:07.667 --> 00:02:11.182
+But two equal dancers can help each other.
+They exchange their
+
+29
+00:02:11.182 --> 00:02:14.471
+places, and only one of them takes a minus
+sign. After two
+
+30
+00:02:14.471 --> 00:02:17.272
+steps the signs cancel, and both are at home.
+
+31
+00:02:19.022 --> 00:02:23.842
+The same works for two partners, like three
+plus phi and four minus phi.
+
+32
+00:02:25.592 --> 00:02:28.452
+So we have the rule. Look at the dancers that
+are their own
+
+33
+00:02:28.452 --> 00:02:31.458
+partner, and contain the square root of five
+an even number of
+
+34
+00:02:31.458 --> 00:02:34.278
+times. Everyone of them must find an equal
+companion.
+
+35
+00:02:36.633 --> 00:02:40.573
+Here is an example with three dancers. Three
+minus phi contains
+
+36
+00:02:40.573 --> 00:02:44.324
+the square root of five one time, so it can
+dance alone.
+
+37
+00:02:46.074 --> 00:02:50.128
+The other two are eleven and one. They do not
+contain it, and they are
+
+38
+00:02:50.128 --> 00:02:53.794
+not equal. So nobody can help them, and we
+need four steps.
+
+39
+00:02:55.544 --> 00:02:58.776
+But if we take three plus phi and four minus
+phi in place
+
+40
+00:02:58.776 --> 00:03:01.578
+of eleven and one, then two steps are enough.
+
+41
+00:03:03.933 --> 00:03:07.094
+Now we look at the same dancers with special
+glasses,
+
+42
+00:03:07.094 --> 00:03:09.789
+that see only one prime number at a time.
+
+43
+00:03:11.539 --> 00:03:14.806
+With the glasses of five, eleven and one look
+the same, and
+
+44
+00:03:14.806 --> 00:03:18.017
+they can make a couple. With the glasses of
+eleven we find
+
+45
+00:03:18.017 --> 00:03:20.648
+another couple. And so on, for every prime.
+
+46
+00:03:22.398 --> 00:03:25.803
+So at each prime, alone, two steps are enough.
+But these
+
+47
+00:03:25.803 --> 00:03:28.850
+couples do not fit together in only one dance.
+
+48
+00:03:30.600 --> 00:03:35.456
+This happens often with numbers. A thing is
+possible at every prime, and it is
+
+49
+00:03:35.456 --> 00:03:39.877
+not possible with whole numbers. Here we can
+see why with our eyes.
+
+50
+00:03:42.233 --> 00:03:45.800
+How often does this happen? First, the motion
+itself is not
+
+51
+00:03:45.800 --> 00:03:49.185
+for everybody. If we look only at one prime at
+a time, a
+
+52
+00:03:49.185 --> 00:03:52.276
+fixed part of all the groups of dancers has
+it.
+
+53
+00:03:54.026 --> 00:03:57.581
+But the groups that have it really, with the
+same dancers on the two sides
+
+54
+00:03:57.581 --> 00:04:00.858
+of the mirror, become more and more rare when
+the numbers grow.
+
+55
+00:04:03.200 --> 00:04:07.145
+We look only at these rare ones. We take the
+groups of three dancers for
+
+56
+00:04:07.145 --> 00:04:10.925
+which the motion exists, and that contain the
+square root of five, in
+
+57
+00:04:10.925 --> 00:04:14.462
+total, an odd number of times. We put them in
+order of size.
+
+58
+00:04:16.212 --> 00:04:20.081
+In the limit, of every sixteen, five have a
+problem already at
+
+59
+00:04:20.081 --> 00:04:23.575
+the prime five. Ten are good at every prime,
+but not all
+
+60
+00:04:23.575 --> 00:04:26.696
+together. And only one can dance in two steps.
+
+61
+00:04:28.446 --> 00:04:32.524
+The limit comes slowly. For small sizes the
+last part is larger.
+
+62
+00:04:34.867 --> 00:04:39.534
+And with other numbers of dancers? With two,
+it is one in six.
+
+63
+00:04:39.534 --> 00:04:44.352
+With three, one in sixteen. With four, one in
+56. With five, one
+
+64
+00:04:44.352 --> 00:04:48.065
+in 176. So it becomes more and more difficult.
+
+65
+00:04:49.815 --> 00:04:53.986
+There is only one condition. The square root
+of five must appear in
+
+66
+00:04:53.986 --> 00:04:58.032
+total an even number of times if the dancers
+are even, and odd if
+
+67
+00:04:58.032 --> 00:05:01.332
+they are odd. If not, two steps are never
+enough.
+
+68
+00:05:03.082 --> 00:05:07.152
+Now we take away the powers of two. Three,
+four, seven, eleven.
+
+69
+00:05:07.152 --> 00:05:11.351
+Each number is the sum of the two before. They
+are the numbers of
+
+70
+00:05:11.351 --> 00:05:14.508
+Lucas, the brothers of the Fibonacci numbers.
+
+71
+00:05:16.867 --> 00:05:20.333
+Where do they come from? In the limit, each
+dancer contains the
+
+72
+00:05:20.333 --> 00:05:23.799
+square root of five zero times, or one, or
+two. And every time,
+
+73
+00:05:23.799 --> 00:05:26.744
+the weight is divided by the square root of
+five.
+
+74
+00:05:28.494 --> 00:05:31.689
+When two steps are enough, almost always
+everybody dances
+
+75
+00:05:31.689 --> 00:05:34.995
+alone, with an odd number. So we compare the
+odd cases with
+
+76
+00:05:34.995 --> 00:05:37.991
+all the cases that have the same parity in
+total.
+
+77
+00:05:39.741 --> 00:05:43.948
+In this comparison we find the root of five
+plus one, and the root of
+
+78
+00:05:43.948 --> 00:05:48.216
+five minus one. They are two times the golden
+ratio, and two times its
+
+79
+00:05:48.216 --> 00:05:51.942
+inverse. Their powers together make the
+numbers of Lucas.
+
+80
+00:05:54.300 --> 00:05:58.761
+All this is for spaces that we can divide in
+perpendicular pieces. For the others,
+
+81
+00:05:58.761 --> 00:06:02.819
+a piece can hide a more complicated problem,
+and the question is open.
+
+82
+00:06:04.569 --> 00:06:07.515
+And we can also change the mirror. With other
+square roots in
+
+83
+00:06:07.515 --> 00:06:10.364
+place of the root of five, the numbers can
+have less simple
+
+84
+00:06:10.364 --> 00:06:12.642
+factors, and the rule must be found again.
+
+85
+00:06:15.000 --> 00:06:19.254
+The mirror was very simple. But the golden
+ratio, when it meets its image,
+
+86
+00:06:19.254 --> 00:06:22.954
+gives minus one. And so the dancers remember
+the first step.
