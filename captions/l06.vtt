@@ -1,0 +1,403 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.836
+The icosians form a ring in dimension four
+with golden
+
+2
+00:00:03.836 --> 00:00:07.566
+coordinates, or a lattice in dimension eight
+with ordinary ones.
+
+3
+00:00:09.316 --> 00:00:13.059
+If we measure them with the trace, the most
+natural ruler, the lattice has
+
+4
+00:00:13.059 --> 00:00:17.052
+determinant six hundred and twenty five. This
+is five to the fourth power.
+
+5
+00:00:18.802 --> 00:00:23.491
+The determinant of E₈ is one. What is the
+relation between the two? The answer
+
+6
+00:00:23.491 --> 00:00:27.589
+is a small surprise, and at the end we shall
+see an icosahedron.
+
+7
+00:00:36.433 --> 00:00:39.374
+What does it mean to have a large determinant?
+It means
+
+8
+00:00:39.374 --> 00:00:41.976
+that there is empty room between the points.
+
+9
+00:00:43.726 --> 00:00:47.669
+We can add new points in the holes, and keep
+the scalar products integral.
+
+10
+00:00:47.669 --> 00:00:51.383
+Every time the lattice becomes denser, and the
+determinant falls.
+
+11
+00:00:53.133 --> 00:00:56.263
+If we add enough points to have five squared
+classes instead
+
+12
+00:00:56.263 --> 00:00:59.393
+of one, the determinant is divided by five to
+the fourth. It
+
+13
+00:00:59.393 --> 00:01:01.678
+becomes one, and we have arrived at E₈.
+
+14
+00:01:03.428 --> 00:01:05.447
+In how many ways can we do it?
+
+15
+00:01:07.800 --> 00:01:11.209
+The points that we can add belong to a larger
+lattice, called the
+
+16
+00:01:11.209 --> 00:01:14.724
+dual. It contains our lattice, and it is
+divided in six hundred and
+
+17
+00:01:14.724 --> 00:01:17.859
+twenty five classes. The empty room is a
+finite object.
+
+18
+00:01:19.608 --> 00:01:22.824
+And it is not a shapeless set. The dual is
+made of the
+
+19
+00:01:22.824 --> 00:01:25.693
+icosians divided by the square root of five.
+
+20
+00:01:27.443 --> 00:01:31.757
+So the classes are the icosians, considered up
+to multiples of the square
+
+21
+00:01:31.757 --> 00:01:35.834
+root of five. When we do this, the golden
+numbers become the integers
+
+22
+00:01:35.834 --> 00:01:40.148
+modulo five, and φ becomes three. Indeed three
+squared is nine, and three
+
+23
+00:01:40.148 --> 00:01:43.470
+plus one is four, and modulo five they are the
+same.
+
+24
+00:01:45.220 --> 00:01:48.661
+The icosians become the matrices with two rows
+and two columns,
+
+25
+00:01:48.661 --> 00:01:52.102
+with entries from zero to four. There are five
+to the fourth of
+
+26
+00:01:52.102 --> 00:01:54.646
+them, exactly six hundred and twenty five.
+
+27
+00:01:57.000 --> 00:02:00.216
+In this translation nothing is lost. The
+product of two
+
+28
+00:02:00.216 --> 00:02:03.782
+icosians becomes the product of two matrices,
+and the norm of
+
+29
+00:02:03.782 --> 00:02:06.780
+an icosian becomes the determinant of a
+matrix.
+
+30
+00:02:08.530 --> 00:02:11.482
+So we can now forget the lattice for a moment,
+and solve a
+
+31
+00:02:11.482 --> 00:02:14.277
+problem of linear algebra with very small
+numbers.
+
+32
+00:02:16.027 --> 00:02:19.769
+We must choose twenty five matrices, such that
+the sum of two of them is
+
+33
+00:02:19.769 --> 00:02:23.085
+again in the choice, and all of them have
+determinant zero.
+
+34
+00:02:25.433 --> 00:02:28.048
+A matrix has determinant zero when it crushes
+
+35
+00:02:28.048 --> 00:02:30.332
+the plane on a line, or on a point.
+
+36
+00:02:32.082 --> 00:02:35.766
+We can choose the matrices that kill a given
+direction. The first
+
+37
+00:02:35.766 --> 00:02:39.563
+column can be zero, for example, and the
+second column is free. The
+
+38
+00:02:39.563 --> 00:02:42.590
+choices are five times five, that is twenty
+five.
+
+39
+00:02:44.340 --> 00:02:48.629
+Or we can choose the matrices that send the
+plane inside a given direction. The
+
+40
+00:02:48.629 --> 00:02:52.896
+second row is zero, and the first row is free.
+Again they are twenty five.
+
+41
+00:02:54.646 --> 00:02:57.622
+There are no other possibilities. Each
+solution is
+
+42
+00:02:57.622 --> 00:03:00.253
+of the first kind or of the second kind.
+
+43
+00:03:02.600 --> 00:03:05.455
+How many directions are there, in a plane
+where the
+
+44
+00:03:05.455 --> 00:03:07.776
+coordinates are integers modulo five?
+
+45
+00:03:09.526 --> 00:03:13.183
+The plane has twenty five points. Without the
+origin they are
+
+46
+00:03:13.183 --> 00:03:16.840
+twenty four. Each direction contains four of
+them, because we
+
+47
+00:03:16.840 --> 00:03:20.087
+can multiply a vector by one, two, three and
+four.
+
+48
+00:03:21.837 --> 00:03:24.367
+Twenty four divided by four is six.
+
+49
+00:03:26.117 --> 00:03:30.148
+So we have six solutions of the first kind,
+and six of the
+
+50
+00:03:30.148 --> 00:03:34.220
+second. Twelve lattices in all, and each of
+them is E₈.
+
+51
+00:03:36.567 --> 00:03:40.562
+The two families have a meaning also for the
+icosians. Quaternions do
+
+52
+00:03:40.562 --> 00:03:44.344
+not commute, and we can multiply on the left
+or on the right.
+
+53
+00:03:46.094 --> 00:03:48.948
+Six of our lattices are preserved when we
+multiply by any
+
+54
+00:03:48.948 --> 00:03:51.751
+icosian on the left. The other six are
+preserved when we
+
+55
+00:03:51.751 --> 00:03:54.755
+multiply on the right. None is preserved on
+both sides.
+
+56
+00:03:56.505 --> 00:04:00.431
+And we can write them. Take an icosian of norm
+2 + φ, for
+
+57
+00:04:00.431 --> 00:04:04.702
+example 1 + φi. Multiply all the icosians by
+it, and divide by
+
+58
+00:04:04.702 --> 00:04:08.465
+the square root of five. This is one of the
+twelve.
+
+59
+00:04:10.800 --> 00:04:14.580
+Six is also another number that we know. An
+icosahedron has twelve
+
+60
+00:04:14.580 --> 00:04:18.266
+vertices, and if we join the opposite ones we
+have six axes.
+
+61
+00:04:20.016 --> 00:04:24.640
+It is not a coincidence. When we rotate the
+icosahedron, the six axes are
+
+62
+00:04:24.640 --> 00:04:29.519
+exchanged among them. The same rotation,
+written as an icosian, exchanges the
+
+63
+00:04:29.519 --> 00:04:33.507
+six directions modulo five, and it does it in
+the same way.
+
+64
+00:04:35.257 --> 00:04:39.419
+So every copy of E₈ in the first family can be
+labelled by an axis of the
+
+65
+00:04:39.419 --> 00:04:43.261
+icosahedron. The second family corresponds to
+its mirror image.
+
+66
+00:04:45.600 --> 00:04:49.151
+Behind this there is a chain of old
+isomorφsms. The
+
+67
+00:04:49.151 --> 00:04:52.116
+rotations of the icosahedron are sixty.
+
+68
+00:04:53.866 --> 00:04:56.785
+The matrices of determinant one, modulo five,
+are one
+
+69
+00:04:56.785 --> 00:05:00.008
+hundred and twenty, and up to the sign they
+are sixty.
+
+70
+00:05:01.758 --> 00:05:04.494
+The matrices of determinant one, over the
+field
+
+71
+00:05:04.494 --> 00:05:06.840
+with four elements, are sixty again.
+
+72
+00:05:08.590 --> 00:05:13.584
+These are three descriptions of the same
+group. The icosians explain why. It is one
+
+73
+00:05:13.584 --> 00:05:18.107
+group, seen at infinity, at the prime above
+five, and at the prime two.
+
+74
+00:05:20.467 --> 00:05:24.341
+There is also a second way to see the
+relation, with diagrams.
+
+75
+00:05:24.341 --> 00:05:28.028
+The diagram of E₈ has eight points. We can
+fold it, so that
+
+76
+00:05:28.028 --> 00:05:31.152
+they fall two by two on the four points of H₄.
+
+77
+00:05:32.902 --> 00:05:36.411
+Each golden mirror is the product of two
+ordinary mirrors.
+
+78
+00:05:38.161 --> 00:05:41.588
+The same lattice can be made golden in many
+ways, one for each
+
+79
+00:05:41.588 --> 00:05:45.071
+choice of the multiplication by φ of this
+kind. The choices are
+
+80
+00:05:45.071 --> 00:05:48.140
+forty eight thousand three hundred and eighty
+four.
+
+81
+00:05:50.500 --> 00:05:55.723
+So, is E₈ hidden among the icosians? The
+question now has a precise answer.
+
+82
+00:05:57.473 --> 00:06:02.053
+With the natural ruler the lattice of the
+icosians is not E₈. It is what twelve
+
+83
+00:06:02.053 --> 00:06:06.129
+copies of E₈ have in common, six on the left
+and six on the right.

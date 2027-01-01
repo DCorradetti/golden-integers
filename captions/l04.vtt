@@ -1,0 +1,356 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.271
+Some systems of roots have two lengths. Take
+the four unit
+
+2
+00:00:04.271 --> 00:00:07.310
+vectors of a square, and add the four
+diagonals.
+
+3
+00:00:09.060 --> 00:00:12.629
+Reflect any arrow in any other, and you remain
+in the figure. The short
+
+4
+00:00:12.629 --> 00:00:16.398
+arrows have squared length one, the long ones
+have squared length two.
+
+5
+00:00:18.148 --> 00:00:22.538
+With the hexagon the same is possible, and
+there the ratio is three.
+
+6
+00:00:24.288 --> 00:00:27.867
+For the crystals the story ends here. The
+ratio between the squares
+
+7
+00:00:27.867 --> 00:00:30.947
+of the two lengths is two or three, and
+nothing else.
+
+8
+00:00:41.400 --> 00:00:44.510
+With the golden integers a new ratio is
+possible. It
+
+9
+00:00:44.510 --> 00:00:47.152
+can be the golden number, or its square.
+
+10
+00:00:48.902 --> 00:00:52.585
+So we ask a natural question. Is there a
+system with two shells, where
+
+11
+00:00:52.585 --> 00:00:56.045
+the second one is larger than the first by the
+golden number?
+
+12
+00:00:57.795 --> 00:01:01.056
+It would be a new object, a golden brother of
+the classical
+
+13
+00:01:01.056 --> 00:01:04.206
+ones. In dimension four there is a famous
+system with two
+
+14
+00:01:04.206 --> 00:01:07.385
+shells, called F₄, and we could hope for a
+golden F₄.
+
+15
+00:01:11.333 --> 00:01:16.339
+There is an obvious example. Take the decagon,
+and draw it again, larger by φ.
+
+16
+00:01:18.089 --> 00:01:22.051
+All the rules are satisfied. But nothing
+really happens, because a reflection
+
+17
+00:01:22.051 --> 00:01:26.160
+depends only on the direction of an arrow, and
+the directions are the same.
+
+18
+00:01:27.910 --> 00:01:31.683
+The second shell adds no mirror. It is a
+shadow of the first.
+
+19
+00:01:33.433 --> 00:01:38.202
+So the true question is another one. Can the
+second shell have new directions?
+
+20
+00:01:42.167 --> 00:01:45.656
+Let us look at a concrete case, in dimension
+four. The first
+
+21
+00:01:45.656 --> 00:01:48.813
+shell is made of the twenty four units of
+Hurwitz.
+
+22
+00:01:50.563 --> 00:01:54.501
+We look for vectors longer by φ, whose
+products with the first shell are golden
+
+23
+00:01:54.501 --> 00:01:58.240
+integers. One can list them all, and they are
+two hundred and sixteen.
+
+24
+00:01:59.990 --> 00:02:03.589
+Twenty four of them are the shadow. The other
+one hundred and ninety
+
+25
+00:02:03.589 --> 00:02:06.750
+two have new directions, so there is a lot of
+material.
+
+26
+00:02:08.500 --> 00:02:12.112
+Now we try the mirrors, one vector at a time.
+Each of the new vectors
+
+27
+00:02:12.112 --> 00:02:15.829
+sends some of the twenty four units outside
+the shell. And it is always
+
+28
+00:02:15.829 --> 00:02:19.220
+the same number. Eighteen of the twenty four
+units are lost.
+
+29
+00:02:20.970 --> 00:02:24.360
+All the new vectors fail. Only the shadow
+survives.
+
+30
+00:02:28.300 --> 00:02:31.243
+Is it an accident of this example? No. It is a
+
+31
+00:02:31.243 --> 00:02:34.116
+theorem, and it holds in every dimension.
+
+32
+00:02:35.866 --> 00:02:40.642
+If a finite system with golden coefficients,
+which does not split into orthogonal
+
+33
+00:02:40.642 --> 00:02:45.301
+pieces, has two shells, and the ratio of the
+squared lengths is φ or φ², or the
+
+34
+00:02:45.301 --> 00:02:49.797
+inverse of one of them, then the large shell
+is the small one, enlarged.
+
+35
+00:02:51.547 --> 00:02:54.756
+The ratio φ for the squares never occurs, and
+φ²
+
+36
+00:02:54.756 --> 00:02:57.479
+occurs only with the same directions.
+
+37
+00:03:01.433 --> 00:03:03.902
+The proof is short, and we can follow it.
+
+38
+00:03:05.652 --> 00:03:08.899
+Take a short root and a long one, with two
+different kinds of
+
+39
+00:03:08.899 --> 00:03:12.395
+mirrors. There are two coefficients, one for
+each reflection.
+
+40
+00:03:14.145 --> 00:03:18.987
+Their product depends only on the angle. It is
+four times the square of the cosine.
+
+41
+00:03:18.987 --> 00:03:23.613
+Their quotient depends only on the lengths. It
+is the ratio of the squares.
+
+42
+00:03:25.363 --> 00:03:28.325
+Now multiply the product by the quotient. One
+coefficient
+
+43
+00:03:28.325 --> 00:03:31.381
+disappears, and we obtain the square of the
+other one.
+
+44
+00:03:35.333 --> 00:03:38.717
+So we have a condition. Four times the cosine
+squared, times
+
+45
+00:03:38.717 --> 00:03:41.786
+the ratio, must be the square of a golden
+integer.
+
+46
+00:03:43.536 --> 00:03:47.105
+When two mirrors are of different kinds, the
+theory of the
+
+47
+00:03:47.105 --> 00:03:50.858
+kaleidoscopes leaves few angles. Among those
+that are golden,
+
+48
+00:03:50.858 --> 00:03:53.815
+the first factor is two, or three, or 2 + φ.
+
+49
+00:03:55.565 --> 00:03:59.087
+Suppose that the ratio is φ². It is already a
+square,
+
+50
+00:03:59.087 --> 00:04:02.194
+so the first factor alone must be a square.
+
+51
+00:04:03.944 --> 00:04:08.116
+Is two the square of a golden number? No, the
+square root of two is
+
+52
+00:04:08.116 --> 00:04:12.164
+not golden. Is three? No, for the same reason.
+And 2 + φ has norm
+
+53
+00:04:12.164 --> 00:04:15.715
+five, which is not the square of an ordinary
+integer.
+
+54
+00:04:17.465 --> 00:04:21.224
+Suppose instead that the ratio is φ. Then the
+norm of the product
+
+55
+00:04:21.224 --> 00:04:24.712
+is negative, and the norm of a square is never
+negative.
+
+56
+00:04:26.462 --> 00:04:29.451
+Every door is closed. There is only one kind
+of mirror,
+
+57
+00:04:29.451 --> 00:04:32.417
+therefore the two shells have the same
+directions.
+
+58
+00:04:36.367 --> 00:04:39.812
+Is the hypothesis on the ratio necessary? Look
+again at the
+
+59
+00:04:39.812 --> 00:04:42.924
+three values, because the last one is
+suspicious.
+
+60
+00:04:44.674 --> 00:04:47.996
+If the ratio itself is 2 + φ, the product is 2
++
+
+61
+00:04:47.996 --> 00:04:50.944
+φ, squared. The condition is satisfied.
+
+62
+00:04:52.694 --> 00:04:56.550
+And the system exists. In the plane we take a
+decagon, and a
+
+63
+00:04:56.550 --> 00:05:00.405
+second decagon, rotated by eighteen degrees.
+They are twenty
+
+64
+00:05:00.405 --> 00:05:03.161
+arrows, in twenty different directions.
+
+65
+00:05:04.911 --> 00:05:07.758
+It is a true exception, and it lives only in
+the
+
+66
+00:05:07.758 --> 00:05:10.558
+plane. The theorem stops exactly before it.
+
+67
+00:05:14.500 --> 00:05:18.563
+The proof tells us also what would happen
+elsewhere. If we used the square root of two
+
+68
+00:05:18.563 --> 00:05:22.214
+in our numbers, two would be a square, and the
+obstruction would vanish.
+
+69
+00:05:23.964 --> 00:05:27.178
+With the square root of three, the same would
+happen to three.
+
+70
+00:05:28.928 --> 00:05:32.209
+The golden ring is rigid because it contains
+neither of them.
+
+71
+00:05:36.167 --> 00:05:40.604
+This is what rigidity means. The golden number
+can enlarge a figure, or
+
+72
+00:05:40.604 --> 00:05:44.916
+make it smaller, again and again. But it
+cannot invent a new one.
+
+73
+00:05:46.666 --> 00:05:50.961
+Two lengths in the ratio of a golden unit are
+the same length, seen twice.

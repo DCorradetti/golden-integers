@@ -1,0 +1,364 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.239
+Put two mirrors on a table, with an angle
+between them, and a
+
+2
+00:00:04.239 --> 00:00:07.117
+coin in the middle. You see the coin many
+times.
+
+3
+00:00:08.867 --> 00:00:12.356
+If the angle is a simple fraction of a turn,
+the images close up
+
+4
+00:00:12.356 --> 00:00:15.441
+into a finite figure. If it is not, they never
+stop.
+
+5
+00:00:17.191 --> 00:00:21.632
+Kaleidoscopes of this kind exist in every
+dimension, and they are described by a
+
+6
+00:00:21.632 --> 00:00:25.713
+few arrows, orthogonal to the mirrors. These
+arrows are called roots.
+
+7
+00:00:27.463 --> 00:00:30.573
+The rule is only one. Reflect any root in the
+mirror of
+
+8
+00:00:30.573 --> 00:00:33.480
+any other root, and you must find a root
+again.
+
+9
+00:00:43.933 --> 00:00:46.723
+How does a reflection work? We take the root
+beta, and
+
+10
+00:00:46.723 --> 00:00:49.092
+we subtract a multiple of the root alpha.
+
+11
+00:00:50.842 --> 00:00:53.307
+For roots of the same length, this multiple is
+
+12
+00:00:53.307 --> 00:00:55.861
+twice the cosine of the angle between them.
+
+13
+00:00:57.611 --> 00:01:01.179
+In a crystal the roots must generate a
+lattice, so the multiple has
+
+14
+00:01:01.179 --> 00:01:04.693
+to be an ordinary integer. Twice a cosine is
+between minus two and
+
+15
+00:01:04.693 --> 00:01:08.260
+two. There are only five integers there, and
+the angles that remain
+
+16
+00:01:08.260 --> 00:01:10.800
+are those of the square and of the hexagon.
+
+17
+00:01:14.733 --> 00:01:19.449
+Now we change one word, and we say that the
+multiple can be a golden integer.
+
+18
+00:01:21.199 --> 00:01:24.949
+It seems that we have opened the door to
+everybody, because there are
+
+19
+00:01:24.949 --> 00:01:28.351
+infinitely many golden integers between minus
+two and two.
+
+20
+00:01:30.101 --> 00:01:33.379
+But remember that a golden integer has two
+values. When the
+
+21
+00:01:33.379 --> 00:01:36.658
+figure is finite, the second value is again
+twice a cosine,
+
+22
+00:01:36.658 --> 00:01:39.464
+and it too must lie between minus two and two.
+
+23
+00:01:41.214 --> 00:01:45.201
+Very few numbers pass both tests. They are the
+old five, and then φ,
+
+24
+00:01:45.201 --> 00:01:48.617
+its inverse, and their opposites. Nine numbers
+in all.
+
+25
+00:01:50.367 --> 00:01:54.498
+So only four new values enter. Which figures
+can we build with them?
+
+26
+00:01:58.433 --> 00:02:03.299
+The first one is in the plane. Take ten arrows
+of the same length, at thirty six
+
+27
+00:02:03.299 --> 00:02:07.684
+degrees from each other. They are the vertices
+of a regular decagon.
+
+28
+00:02:09.434 --> 00:02:13.323
+The product of a root with its neighbour gives
+exactly φ. Each mirror
+
+29
+00:02:13.323 --> 00:02:16.673
+sends the decagon to itself, and the rule is
+satisfied.
+
+30
+00:02:18.423 --> 00:02:22.595
+This system is called H₂. For the crystals it
+does not exist.
+
+31
+00:02:26.533 --> 00:02:31.206
+The second one is in space. Take the
+icosahedron, and mark the middle of every
+
+32
+00:02:31.206 --> 00:02:35.650
+edge. The edges are thirty, and the thirty
+points are the roots of H₃.
+
+33
+00:02:37.400 --> 00:02:42.176
+They are the vertices of a solid with twenty
+triangles and twelve pentagons.
+
+34
+00:02:43.926 --> 00:02:47.941
+The mirrors are fifteen, one for each pair of
+opposite points. Together
+
+35
+00:02:47.941 --> 00:02:51.899
+they cut the sphere in one hundred and twenty
+equal triangles, and the
+
+36
+00:02:51.899 --> 00:02:55.486
+triangles are as many as the symmetries of the
+icosahedron.
+
+37
+00:02:57.236 --> 00:03:00.594
+Many viruses have the rotations of this group.
+A small
+
+38
+00:03:00.594 --> 00:03:04.141
+protein is copied sixty times, and it closes a
+shell.
+
+39
+00:03:08.100 --> 00:03:12.351
+The third one is in dimension four, and we
+cannot see it directly. It has
+
+40
+00:03:12.351 --> 00:03:16.544
+one hundred and twenty roots, and they are the
+vertices of the 600-cell,
+
+41
+00:03:16.544 --> 00:03:19.880
+a regular polytope bounded by six hundred
+tetrahedra.
+
+42
+00:03:21.630 --> 00:03:24.453
+We can look at its shadow on a plane. The
+points are
+
+43
+00:03:24.453 --> 00:03:27.471
+arranged on rings, with a symmetry of order
+thirty.
+
+44
+00:03:29.221 --> 00:03:33.138
+Its group has fourteen thousand four hundred
+elements, one hundred
+
+45
+00:03:33.138 --> 00:03:36.475
+and twenty times one hundred and twenty. This
+is H₄.
+
+46
+00:03:40.433 --> 00:03:44.281
+And in dimension five? Let us try. These
+figures are described by a
+
+47
+00:03:44.281 --> 00:03:47.727
+chain of mirrors. Consecutive mirrors make an
+angle of sixty
+
+48
+00:03:47.727 --> 00:03:51.021
+degrees, except the first two, which make
+thirty six.
+
+49
+00:03:52.771 --> 00:03:57.425
+For each chain there is a number, a
+determinant, which measures the volume of the
+
+50
+00:03:57.425 --> 00:04:01.582
+roots. If it is positive, the figure can be
+built in ordinary space.
+
+51
+00:04:03.332 --> 00:04:10.891
+For H₂ it is 1.38. For H₃ it is 0.76. For H₄
+only 0.15 is left.
+
+52
+00:04:12.641 --> 00:04:16.552
+For the next one we find −0.47. There is no
+room any more. The
+
+53
+00:04:16.552 --> 00:04:20.084
+kaleidoscope does not close on a sphere, it
+opens into a
+
+54
+00:04:20.084 --> 00:04:23.677
+hyperbolic space, and it has infinitely many
+mirrors.
+
+55
+00:04:27.633 --> 00:04:30.682
+A theorem says that nothing else exists. The
+golden root
+
+56
+00:04:30.682 --> 00:04:33.895
+systems that do not split in smaller pieces
+are three, with
+
+57
+00:04:33.895 --> 00:04:36.595
+ten, thirty and one hundred and twenty roots.
+
+58
+00:04:38.345 --> 00:04:41.871
+One could expect a flood, and we find three
+figures. They are
+
+59
+00:04:41.871 --> 00:04:44.896
+among the most beautiful ones that geometry
+has.
+
+60
+00:04:48.833 --> 00:04:53.266
+Is the golden number so special? One can try
+with the square root of two, and the
+
+61
+00:04:53.266 --> 00:04:57.238
+octagon enters. With the square root of three,
+the dodecagon enters.
+
+62
+00:04:58.988 --> 00:05:02.372
+But these new worlds remain in the plane. Only
+the golden one
+
+63
+00:05:02.372 --> 00:05:05.451
+continues in dimension three and in dimension
+four.
+
+64
+00:05:07.201 --> 00:05:10.635
+The first quasicrystals, found in a laboratory
+in nineteen
+
+65
+00:05:10.635 --> 00:05:13.728
+eighty two, had the symmetry of the
+icosahedron.
+
+66
+00:05:17.667 --> 00:05:20.679
+There is a last surprise. In every formula we
+can
+
+67
+00:05:20.679 --> 00:05:24.002
+replace φ with the other solution of its
+equation.
+
+68
+00:05:25.752 --> 00:05:29.288
+The ten points of the decagon move, and they
+are again the ten points
+
+69
+00:05:29.288 --> 00:05:32.874
+of a decagon, but in a different order. Those
+that were neighbours are
+
+70
+00:05:32.874 --> 00:05:35.634
+now joined by a long diagonal, and we see a
+star.
+
+71
+00:05:37.384 --> 00:05:40.486
+Every golden figure has a twin of this kind.
+It is the
+
+72
+00:05:40.486 --> 00:05:43.033
+same algebra, seen from the other world.
+
+73
+00:05:46.967 --> 00:05:50.837
+The passage from the crystals to the
+quasicrystals is not a passage from
+
+74
+00:05:50.837 --> 00:05:54.797
+order to disorder. It is a change of the
+numbers with which we count.

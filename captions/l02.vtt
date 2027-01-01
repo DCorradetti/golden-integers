@@ -1,0 +1,386 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.589
+What is an integer? On the line everybody
+knows the answer.
+
+2
+00:00:04.589 --> 00:00:07.653
+Zero, one, two, three, and the negative ones.
+
+3
+00:00:09.403 --> 00:00:13.171
+But numbers exist also in other dimensions.
+The complex numbers live in
+
+4
+00:00:13.171 --> 00:00:16.991
+the plane, the quaternions in dimension four,
+the octonions in dimension
+
+5
+00:00:16.991 --> 00:00:19.948
+eight. Which of them deserve to be called
+integers?
+
+6
+00:00:21.698 --> 00:00:25.770
+It seems a question of taste. It is not. It
+took more than a century to
+
+7
+00:00:25.770 --> 00:00:29.347
+answer it well, and the best mathematicians
+made mistakes.
+
+8
+00:00:38.233 --> 00:00:41.669
+Let us begin with Gauss. He took the complex
+numbers with two
+
+9
+00:00:41.669 --> 00:00:44.904
+integral coordinates, and they form a square
+lattice.
+
+10
+00:00:46.654 --> 00:00:50.607
+The norm of a number is the square of its
+distance from the
+
+11
+00:00:50.607 --> 00:00:54.676
+origin. For 1 + 2i it is five, for 2 + 3i it
+is thirteen.
+
+12
+00:00:56.426 --> 00:01:01.028
+Multiply the two numbers, and you find −4 +
+7i. Its norm is sixteen
+
+13
+00:01:01.028 --> 00:01:05.193
+plus forty nine, that is sixty five, five
+times thirteen.
+
+14
+00:01:06.943 --> 00:01:11.262
+The norm of a product is the product of the
+norms. This is the secret of
+
+15
+00:01:11.262 --> 00:01:15.402
+these numbers, and it is very rare. A theorem
+of Hurwitz says that it
+
+16
+00:01:15.402 --> 00:01:18.952
+can happen only in dimensions one, two, four
+and eight.
+
+17
+00:01:20.702 --> 00:01:24.706
+Four elements have norm one. They are the
+vertices of a square.
+
+18
+00:01:27.100 --> 00:01:31.400
+Eisenstein preferred triangles. He took a cube
+root of one in place of the
+
+19
+00:01:31.400 --> 00:01:35.136
+square root of minus one, and obtained a
+triangular lattice.
+
+20
+00:01:36.886 --> 00:01:41.028
+The elements of norm one are now six, the
+vertices of a hexagon.
+
+21
+00:01:43.433 --> 00:01:46.988
+What do the two have in common? Let us write
+the rules.
+
+22
+00:01:48.738 --> 00:01:52.381
+The number one belongs to the set. Sums and
+products stay in the
+
+23
+00:01:52.381 --> 00:01:56.195
+set. The conjugate of every element stays in
+the set. And the trace
+
+24
+00:01:56.195 --> 00:01:59.405
+and the norm of every element are ordinary
+integers.
+
+25
+00:02:01.155 --> 00:02:04.389
+A lattice with these properties is called an
+order. An order
+
+26
+00:02:04.389 --> 00:02:07.569
+that cannot be enlarged, without breaking a
+rule, is called
+
+27
+00:02:07.569 --> 00:02:10.622
+maximal, and the maximal ones are the true
+integers.
+
+28
+00:02:13.033 --> 00:02:16.680
+Why should we care about the maximal ones?
+Because of division.
+
+29
+00:02:18.430 --> 00:02:22.615
+To divide with a remainder we compute the
+exact quotient, and we round it to
+
+30
+00:02:22.615 --> 00:02:26.445
+the nearest integer. The error must have a
+norm smaller than one.
+
+31
+00:02:28.195 --> 00:02:31.731
+In the plane the worst point is the centre of
+a square, and its
+
+32
+00:02:31.731 --> 00:02:35.293
+squared distance from the corners is one half.
+All is well.
+
+33
+00:02:37.043 --> 00:02:40.885
+Now take the quaternions with four integral
+coordinates, as Lipschitz
+
+34
+00:02:40.885 --> 00:02:44.839
+did. The centre of the cell has four
+coordinates equal to one half. Its
+
+35
+00:02:44.839 --> 00:02:47.984
+norm is four times one quarter, that is
+exactly one.
+
+36
+00:02:49.734 --> 00:02:52.830
+The division fails, and it fails by nothing.
+
+37
+00:02:55.233 --> 00:02:58.426
+Hurwitz saw what this means. If the centre is
+so far from
+
+38
+00:02:58.426 --> 00:03:01.813
+everything, there is room for a new point
+exactly there.
+
+39
+00:03:03.563 --> 00:03:07.052
+So he added the centres. The sum of two
+centres is an old
+
+40
+00:03:07.052 --> 00:03:10.846
+point, and the product of two centres is again
+in the set. All
+
+41
+00:03:10.846 --> 00:03:14.034
+the rules are satisfied, and the division
+works.
+
+42
+00:03:15.784 --> 00:03:19.273
+At the beginning the units were eight. The new
+ones are sixteen,
+
+43
+00:03:19.273 --> 00:03:22.630
+with all the coordinates equal to plus or
+minus one half.
+
+44
+00:03:24.380 --> 00:03:29.139
+Together they are twenty four, the vertices of
+the 24-cell. It is a regular
+
+45
+00:03:29.139 --> 00:03:33.957
+figure of dimension four, and it has no
+relative in any other dimension.
+
+46
+00:03:36.367 --> 00:03:39.650
+In dimension eight there are the octonions.
+Their product is
+
+47
+00:03:39.650 --> 00:03:42.581
+not even associative, and the parentheses
+matter.
+
+48
+00:03:44.331 --> 00:03:48.014
+We start again with integral coordinates. The
+units are sixteen, and
+
+49
+00:03:48.014 --> 00:03:51.351
+there is a lot of empty room. Which halves
+should we add?
+
+50
+00:03:53.101 --> 00:03:56.573
+The most natural choice is not closed under
+the product, and it is a
+
+51
+00:03:56.573 --> 00:04:00.250
+famous mistake, because it was published more
+than once. The correct set
+
+52
+00:04:00.250 --> 00:04:03.309
+was described clearly by Coxeter in nineteen
+forty six.
+
+53
+00:04:05.059 --> 00:04:09.355
+His integral octonions have two hundred and
+forty units. They are the
+
+54
+00:04:09.355 --> 00:04:13.278
+roots of E₈, the most symmetric lattice of
+dimension eight.
+
+55
+00:04:15.667 --> 00:04:18.700
+These numbers have also another meaning. Six
+is the
+
+56
+00:04:18.700 --> 00:04:22.042
+largest number of equal coins that can touch a
+coin.
+
+57
+00:04:23.792 --> 00:04:27.596
+In dimension four at most twenty four equal
+balls can touch a ball.
+
+58
+00:04:27.596 --> 00:04:31.026
+In dimension eight the maximum is two hundred
+and forty.
+
+59
+00:04:32.776 --> 00:04:35.815
+In dimensions two, four and eight, the best
+integers
+
+60
+00:04:35.815 --> 00:04:38.578
+and the best contacts are the same figures.
+
+61
+00:04:40.967 --> 00:04:44.526
+There is one more thing to notice. In all
+these examples the elements
+
+62
+00:04:44.526 --> 00:04:47.828
+of norm one are finitely many. If you reflect
+one of them in the
+
+63
+00:04:47.828 --> 00:04:51.019
+mirror orthogonal to another, you find again
+one of them.
+
+64
+00:04:52.769 --> 00:04:55.737
+A finite set with this property is called a
+system
+
+65
+00:04:55.737 --> 00:04:58.420
+of roots. It is the skeleton of the ring.
+
+66
+00:05:00.170 --> 00:05:05.014
+Three things are together here, the ring, its
+units, and its roots. In the classical
+
+67
+00:05:05.014 --> 00:05:09.300
+world we can afford to confuse them. In the
+golden world we shall not.
+
+68
+00:05:11.700 --> 00:05:16.354
+Look at the list once more. Square, hexagon,
+24-cell, E₈.
+
+69
+00:05:18.104 --> 00:05:21.998
+Something is missing, and it is the most
+famous family of all. There is no
+
+70
+00:05:21.998 --> 00:05:25.788
+pentagon. There is no icosahedron. In
+dimension four there is a polytope
+
+71
+00:05:25.788 --> 00:05:29.037
+with one hundred and twenty vertices, and it
+is not here.
+
+72
+00:05:30.787 --> 00:05:33.450
+The reason is the one of the first chapter.
+For the
+
+73
+00:05:33.450 --> 00:05:36.155
+ordinary integers the number five is
+forbidden.
+
+74
+00:05:38.567 --> 00:05:41.519
+Should we change the definition? No. The
+definition
+
+75
+00:05:41.519 --> 00:05:44.027
+is good, and it cost a century of work.
+
+76
+00:05:45.777 --> 00:05:49.464
+We shall keep every rule, and we shall change
+only one word. The
+
+77
+00:05:49.464 --> 00:05:52.824
+ordinary integers go out, the golden integers
+come in.
+
+78
+00:05:54.574 --> 00:05:57.514
+In the next chapter we shall see who enters
+with them.

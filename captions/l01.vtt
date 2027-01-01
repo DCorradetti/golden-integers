@@ -1,0 +1,386 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.035
+Take a floor, and try to cover it with regular
+pentagons. Put
+
+2
+00:00:04.035 --> 00:00:07.015
+three of them around a point. There is a gap
+of thirty six
+
+3
+00:00:07.015 --> 00:00:09.526
+degrees, and a fourth pentagon does not fit.
+
+4
+00:00:11.276 --> 00:00:14.804
+With squares there is no gap. With hexagons
+there is no
+
+5
+00:00:14.804 --> 00:00:18.132
+gap. With pentagons you will always leave
+holes.
+
+6
+00:00:19.882 --> 00:00:23.052
+Yet the pentagon is one of the most beautiful
+figures of
+
+7
+00:00:23.052 --> 00:00:26.732
+geometry. In space it gives the dodecahedron
+and the icosahedron,
+
+8
+00:00:26.732 --> 00:00:29.982
+and in dimension four it gives something even
+better.
+
+9
+00:00:31.732 --> 00:00:34.617
+It would be a pity to leave these figures
+without an
+
+10
+00:00:34.617 --> 00:00:37.252
+arithmetic. In this film we shall find one.
+
+11
+00:00:46.167 --> 00:00:50.346
+First, why is five forbidden? Take a lattice,
+that is a regular grid of
+
+12
+00:00:50.346 --> 00:00:54.187
+points, and suppose that a rotation sends the
+grid to itself.
+
+13
+00:00:55.937 --> 00:00:59.156
+Write the rotation as a matrix, using two
+steps of the grid
+
+14
+00:00:59.156 --> 00:01:02.266
+as a basis. Each step goes to a point of the
+grid, so the
+
+15
+00:01:02.266 --> 00:01:04.971
+four entries of the matrix are whole numbers.
+
+16
+00:01:06.721 --> 00:01:10.991
+The sum of the two numbers on the diagonal is
+called the trace. It does not depend
+
+17
+00:01:10.991 --> 00:01:14.834
+on the basis, and for a rotation it is twice
+the cosine of the angle.
+
+18
+00:01:16.584 --> 00:01:19.617
+So twice the cosine must be a whole number.
+For a turn of
+
+19
+00:01:19.617 --> 00:01:22.862
+ninety degrees it is zero. For sixty degrees
+it is one. For a
+
+20
+00:01:22.862 --> 00:01:25.400
+hundred and twenty degrees it is minus one.
+
+21
+00:01:27.150 --> 00:01:31.737
+For seventy two degrees, the angle of the
+pentagon, it is 0.618….
+
+22
+00:01:31.737 --> 00:01:35.585
+This is not a whole number, and the door is
+closed.
+
+23
+00:01:38.000 --> 00:01:40.977
+Unless we change our mind about what a whole
+number is.
+
+24
+00:01:42.727 --> 00:01:46.457
+Zero point six one eight is not an ugly
+number. Take a
+
+25
+00:01:46.457 --> 00:01:50.463
+pentagon with side one, and draw a diagonal.
+Its length is
+
+26
+00:01:50.463 --> 00:01:54.097
+1.618…, the golden number φ. Our number is φ −
+1.
+
+27
+00:01:55.847 --> 00:01:59.336
+So let us accept φ as an integer, and with it
+all the
+
+28
+00:01:59.336 --> 00:02:03.010
+numbers a + bφ, where a and b are ordinary
+integers.
+
+29
+00:02:04.760 --> 00:02:09.453
+We can add them. Can we multiply them? The
+product of φ with itself is φ + 1, so
+
+30
+00:02:09.453 --> 00:02:14.161
+nothing new appears. This closed world of
+numbers is called the golden ring.
+
+31
+00:02:16.567 --> 00:02:20.031
+In this ring something unusual happens. Among
+the ordinary
+
+32
+00:02:20.031 --> 00:02:23.148
+integers only one and minus one can be
+inverted.
+
+33
+00:02:24.898 --> 00:02:30.073
+Here φ can be inverted, because φ(φ − 1) is
+equal to one. Then also its
+
+34
+00:02:30.073 --> 00:02:34.696
+square can be inverted, and its cube, and so
+on without end.
+
+35
+00:02:36.446 --> 00:02:39.392
+The golden ring has infinitely many units.
+They become
+
+36
+00:02:39.392 --> 00:02:42.096
+as large as we like, and as small as we like.
+
+37
+00:02:44.500 --> 00:02:48.015
+And this has a price. If there are arbitrarily
+small numbers,
+
+38
+00:02:48.015 --> 00:02:51.415
+the golden integers are everywhere on the
+line. Between any
+
+39
+00:02:51.415 --> 00:02:54.258
+two points there are infinitely many of them.
+
+40
+00:02:56.008 --> 00:02:58.787
+It looks like dust, and not like a lattice.
+But we
+
+41
+00:02:58.787 --> 00:03:01.149
+are looking at it from the wrong side.
+
+42
+00:03:02.899 --> 00:03:07.461
+The equation of φ has a second solution, which
+is negative, −0.618…. If
+
+43
+00:03:07.461 --> 00:03:11.701
+we replace the first solution with the second,
+each golden integer
+
+44
+00:03:11.701 --> 00:03:15.678
+obtains a second value. We call it the star of
+the number.
+
+45
+00:03:17.428 --> 00:03:21.270
+Now draw the first value horizontally, and the
+second one vertically.
+
+46
+00:03:21.270 --> 00:03:24.749
+The dust opens, and we see a perfect lattice
+of the plane.
+
+47
+00:03:26.499 --> 00:03:30.082
+Two golden integers can be close in the first
+world, or in
+
+48
+00:03:30.082 --> 00:03:33.113
+the second one. They are never close in both.
+
+49
+00:03:34.863 --> 00:03:39.616
+The product of the two values is an ordinary
+integer, called the norm. For the
+
+50
+00:03:39.616 --> 00:03:44.010
+units it is one or minus one, and the units
+lie on these hyperbolas.
+
+51
+00:03:46.433 --> 00:03:49.337
+Is it a good arithmetic? The test is the
+division with
+
+52
+00:03:49.337 --> 00:03:51.738
+a remainder, the one we learn at school.
+
+53
+00:03:53.488 --> 00:03:57.472
+Let us divide seven by 3 + φ. The quotient is
+3 − φ, and the
+
+54
+00:03:57.472 --> 00:04:01.323
+remainder is φ − 1. Its norm is minus one,
+much smaller in
+
+55
+00:04:01.323 --> 00:04:04.362
+size than eleven, the norm of the divisor.
+
+56
+00:04:06.112 --> 00:04:09.821
+It always works. After each step the size of
+the norm falls to less
+
+57
+00:04:09.821 --> 00:04:13.171
+than one third, so the algorithm of Euclid is
+very fast.
+
+58
+00:04:14.921 --> 00:04:18.687
+And where Euclid works there are prime
+numbers, and every number is a
+
+59
+00:04:18.687 --> 00:04:21.994
+product of primes in only one way, apart from
+the units.
+
+60
+00:04:24.400 --> 00:04:29.421
+What happens to the old primes? Some of them
+break. Eleven is (3 +
+
+61
+00:04:29.421 --> 00:04:34.084
+φ)(4 − φ). Nineteen, twenty nine and thirty
+one break too.
+
+62
+00:04:35.834 --> 00:04:39.480
+Others resist. Two, three, seven, thirteen are
+still prime.
+
+63
+00:04:41.230 --> 00:04:44.753
+And one is special. Five is a square, the
+square of
+
+64
+00:04:44.753 --> 00:04:47.558
+2φ − 1, which is its own square root.
+
+65
+00:04:49.308 --> 00:04:52.928
+The rule is simple. Look at the last digit. A
+prime that ends
+
+66
+00:04:52.928 --> 00:04:56.487
+with one or nine splits in two. A prime that
+ends with three
+
+67
+00:04:56.487 --> 00:04:59.111
+or seven does not, and neither does two.
+
+68
+00:05:00.861 --> 00:05:03.036
+Two and five will come back in the whole book,
+
+69
+00:05:03.036 --> 00:05:05.130
+whenever something exceptional happens.
+
+70
+00:05:07.533 --> 00:05:10.836
+Let us go back to the plane, and keep only the
+points inside a
+
+71
+00:05:10.836 --> 00:05:13.697
+horizontal strip. Then let them fall on the
+line.
+
+72
+00:05:15.447 --> 00:05:19.250
+The dust has disappeared. The points are well
+separated, with long
+
+73
+00:05:19.250 --> 00:05:23.016
+steps and short steps, and the ratio of the
+two lengths is φ.
+
+74
+00:05:24.766 --> 00:05:28.806
+The order of the steps never repeats itself,
+but it is not random. If we
+
+75
+00:05:28.806 --> 00:05:32.816
+multiply every point by φ, we fall again on
+points of the same set.
+
+76
+00:05:34.566 --> 00:05:37.697
+This is the simplest quasicrystal. No
+translation
+
+77
+00:05:37.697 --> 00:05:40.823
+preserves it, and a dilation takes its place.
+
+78
+00:05:43.233 --> 00:05:47.726
+To count with golden integers is to count at
+the same time in two worlds.
+
+79
+00:05:49.476 --> 00:05:53.405
+In one of them the pentagon is forbidden. In
+the two together it is as
+
+80
+00:05:53.405 --> 00:05:57.472
+natural as the square, and everything in this
+book starts from here.

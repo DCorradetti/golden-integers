@@ -1,0 +1,358 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.869
+In eighteen fifty six William Hamilton
+invented a calculus for the paths along the
+
+2
+00:00:05.869 --> 00:00:10.785
+edges of a dodecahedron, and he called it
+icosian. He even sold it as a game.
+
+3
+00:00:12.535 --> 00:00:15.396
+The name has remained, and today it denotes
+something
+
+4
+00:00:15.396 --> 00:00:18.634
+larger. It is a ring of numbers in dimension
+four, and it is
+
+5
+00:00:18.634 --> 00:00:21.366
+the golden brother of the integers of Hurwitz.
+
+6
+00:00:31.800 --> 00:00:34.795
+Let us start from the icosahedron. In how many
+
+7
+00:00:34.795 --> 00:00:37.259
+ways can we rotate it into itself?
+
+8
+00:00:39.009 --> 00:00:43.386
+Around the six axes through the vertices we
+have twenty four rotations.
+
+9
+00:00:43.386 --> 00:00:47.702
+Around the ten axes through the faces, twenty.
+Around the fifteen axes
+
+10
+00:00:47.702 --> 00:00:51.712
+through the edges, fifteen. With the identity
+they are sixty.
+
+11
+00:00:53.462 --> 00:00:57.339
+Hamilton taught us to write a rotation as a
+quaternion, that is as four
+
+12
+00:00:57.339 --> 00:01:00.811
+coordinates. The first one is the cosine of
+half the angle.
+
+13
+00:01:02.561 --> 00:01:05.730
+A quaternion and its opposite give the same
+rotation, so we
+
+14
+00:01:05.730 --> 00:01:08.828
+obtain not sixty numbers, but one hundred and
+twenty.
+
+15
+00:01:12.767 --> 00:01:15.801
+We can write all of them. Eight have a
+coordinate equal to
+
+16
+00:01:15.801 --> 00:01:18.940
+plus or minus one, and the others zero.
+Sixteen have all the
+
+17
+00:01:18.940 --> 00:01:21.492
+coordinates equal to plus or minus one half.
+
+18
+00:01:23.242 --> 00:01:26.776
+These are the twenty four units of Hurwitz,
+our old friends.
+
+19
+00:01:28.526 --> 00:01:33.720
+The other ninety six have the coordinates
+zero, one, φ and the inverse of φ, divided
+
+20
+00:01:33.720 --> 00:01:38.546
+by two, with all the signs, in the even
+orders. Here is the golden number.
+
+21
+00:01:40.296 --> 00:01:44.148
+Multiply any two of them, and you find another
+one. They form a group.
+
+22
+00:01:48.100 --> 00:01:51.586
+All of them are at distance one from the
+origin of a space of
+
+23
+00:01:51.586 --> 00:01:54.922
+dimension four. They are the vertices of the
+600-cell.
+
+24
+00:01:56.672 --> 00:02:00.786
+We can explore it as a doctor does, slice
+after slice. The first
+
+25
+00:02:00.786 --> 00:02:04.965
+slice is one point. The second one is an
+icosahedron, with twelve
+
+26
+00:02:04.965 --> 00:02:08.236
+points. Then comes a dodecahedron, with
+twenty.
+
+27
+00:02:09.986 --> 00:02:14.168
+Then a larger icosahedron. And in the middle
+we find thirty points, the
+
+28
+00:02:14.168 --> 00:02:17.775
+middles of the edges of the icosahedron, the
+roots of H₃.
+
+29
+00:02:19.525 --> 00:02:23.116
+After the middle the same figures come back in
+the opposite order,
+
+30
+00:02:23.116 --> 00:02:26.794
+until the last point. The whole icosahedral
+geometry is inside.
+
+31
+00:02:30.733 --> 00:02:35.905
+Now we add these quaternions in all possible
+ways. The sums are the icosians.
+
+32
+00:02:37.655 --> 00:02:42.099
+The product of two icosians is an icosian, and
+the norm is always a golden integer.
+
+33
+00:02:42.099 --> 00:02:46.044
+The ring cannot be enlarged, and it admits
+division with a remainder.
+
+34
+00:02:47.794 --> 00:02:51.052
+There is a formula which counts them. There
+are one hundred
+
+35
+00:02:51.052 --> 00:02:54.200
+and twenty icosians of norm one, six hundred
+of norm two,
+
+36
+00:02:54.200 --> 00:02:56.824
+and seven hundred and twenty of norm 2 + φ.
+
+37
+00:02:58.574 --> 00:03:01.946
+Each time the number is one hundred and twenty
+times a sum of
+
+38
+00:03:01.946 --> 00:03:05.593
+divisors, computed in the golden ring. It is a
+formula of the same
+
+39
+00:03:05.593 --> 00:03:08.883
+kind as the one of Jacobi for the sums of four
+squares.
+
+40
+00:03:12.833 --> 00:03:16.349
+Here comes a trick. A golden integer is a +
+bφ, that is two
+
+41
+00:03:16.349 --> 00:03:20.102
+ordinary integers. An icosian has four golden
+coordinates, in a
+
+42
+00:03:20.102 --> 00:03:23.867
+suitable basis. So it is a list of eight
+ordinary integers.
+
+43
+00:03:25.617 --> 00:03:29.131
+The icosians become a lattice in dimension
+eight. And
+
+44
+00:03:29.131 --> 00:03:32.298
+in dimension eight there is a celebrity, E₈.
+
+45
+00:03:34.048 --> 00:03:37.048
+Is it the same lattice? Many texts say yes.
+The
+
+46
+00:03:37.048 --> 00:03:40.233
+honest answer is that it depends on the ruler.
+
+47
+00:03:44.200 --> 00:03:47.512
+A lattice is not only a set of points. We need
+to know the
+
+48
+00:03:47.512 --> 00:03:51.052
+lengths, and here the square of a length is a
+golden number, a
+
+49
+00:03:51.052 --> 00:03:54.101
++ bφ. We must extract from it an ordinary
+number.
+
+50
+00:03:55.851 --> 00:03:59.942
+The most natural way is the trace, the sum of
+the two values.
+
+51
+00:03:59.942 --> 00:04:03.546
+It gives 2a + b. Both worlds have the same
+weight.
+
+52
+00:04:05.296 --> 00:04:08.843
+With this ruler the lattice has determinant
+six hundred and twenty
+
+53
+00:04:08.843 --> 00:04:12.049
+five. The determinant of E₈ is one. They are
+different.
+
+54
+00:04:13.799 --> 00:04:17.315
+The second way is to take simply a + b. It is
+also a positive
+
+55
+00:04:17.315 --> 00:04:20.966
+ruler, but now the first world weighs more
+than the second.
+
+56
+00:04:22.716 --> 00:04:27.334
+With this one the determinant is one, and the
+lattice is E₈.
+
+57
+00:04:31.300 --> 00:04:34.071
+This picture shows the difference. Each point
+is a
+
+58
+00:04:34.071 --> 00:04:37.092
+possible norm, with its two values as
+coordinates.
+
+59
+00:04:38.842 --> 00:04:43.097
+The first ruler reads the points along these
+lines, and the second ruler along
+
+60
+00:04:43.097 --> 00:04:47.221
+those. The points are the same, but they are
+sorted in a different way.
+
+61
+00:04:48.971 --> 00:04:52.202
+For the first ruler the shortest vectors are
+one hundred and
+
+62
+00:04:52.202 --> 00:04:54.928
+twenty. For the second, two hundred and forty.
+
+63
+00:04:58.867 --> 00:05:01.832
+Where do the two hundred and forty come from?
+One hundred and
+
+64
+00:05:01.832 --> 00:05:04.562
+twenty are the units, the vertices of our
+polytope.
+
+65
+00:05:06.312 --> 00:05:10.119
+The other one hundred and twenty are the same
+units, divided by φ. With
+
+66
+00:05:10.119 --> 00:05:13.640
+the second ruler they have the same length as
+the first ones.
+
+67
+00:05:15.390 --> 00:05:19.020
+Look at them in the first world. One copy of
+the 600-cell is
+
+68
+00:05:19.020 --> 00:05:22.295
+inside another copy, smaller by the golden
+number.
+
+69
+00:05:24.045 --> 00:05:28.673
+Together they are the roots of E₈. A figure
+that no crystal of dimension four can
+
+70
+00:05:28.673 --> 00:05:32.865
+have, taken twice, makes the most perfect
+lattice of dimension eight.
+
+71
+00:05:36.800 --> 00:05:40.330
+The icosians are not one lattice. They are one
+golden object, and each
+
+72
+00:05:40.330 --> 00:05:43.707
+way of reading a golden number gives a
+different shadow of it.
+
+73
+00:05:45.457 --> 00:05:48.930
+In the next chapter we shall see how the two
+shadows are related.
