@@ -1,0 +1,403 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.066
+We throw an arrow at a target. After every
+throw, the
+
+2
+00:00:04.066 --> 00:00:06.824
+target becomes smaller. And we never stop.
+
+3
+00:00:08.574 --> 00:00:11.354
+Do we hit it only a few times, or infinitely
+many? It
+
+4
+00:00:11.354 --> 00:00:13.650
+depends on how fast the target shrinks.
+
+5
+00:00:15.400 --> 00:00:18.428
+In this film the throws are made by a
+quasicrystal. And the
+
+6
+00:00:18.428 --> 00:00:21.192
+target is a place where there is almost no
+light.
+
+7
+00:00:30.033 --> 00:00:33.962
+Light goes through an icosahedral
+quasicrystal. Around the central beam
+
+8
+00:00:33.962 --> 00:00:37.780
+there are many bright points. We take a small
+ball around the centre,
+
+9
+00:00:37.780 --> 00:00:41.294
+without the centre itself, and we add all the
+light inside.
+
+10
+00:00:43.044 --> 00:00:47.146
+Then we divide the radius by the golden ratio,
+again and again. At every scale we
+
+11
+00:00:47.146 --> 00:00:51.092
+compare the light with the square of the
+radius, and we write one number.
+
+12
+00:00:52.842 --> 00:00:57.540
+On average this number is about one point
+eight. It can go up to three. But
+
+13
+00:00:57.540 --> 00:01:01.737
+at some scales it is very small, and these are
+the dark scales.
+
+14
+00:01:04.100 --> 00:01:07.932
+Now we play a game. At every scale we make a
+request. The number must be
+
+15
+00:01:07.932 --> 00:01:11.589
+smaller than our tolerance. And the tolerance
+goes down to zero.
+
+16
+00:01:13.339 --> 00:01:17.788
+We must write all the requests before the
+game. Only after that, the size of the
+
+17
+00:01:17.788 --> 00:01:22.208
+window is chosen by chance, and this decides
+the whole sequence of numbers.
+
+18
+00:01:23.958 --> 00:01:26.783
+How fast can the tolerance go down, if we
+still
+
+19
+00:01:26.783 --> 00:01:29.076
+want to win infinitely many times?
+
+20
+00:01:31.433 --> 00:01:35.705
+The light at each scale depends on two phases
+only. So every scale is a
+
+21
+00:01:35.705 --> 00:01:39.926
+point on a square, and the opposite sides of
+the square are glued.
+
+22
+00:01:41.676 --> 00:01:45.210
+From one scale to the next, the point jumps.
+The new phase is the
+
+23
+00:01:45.210 --> 00:01:49.375
+difference of the two phases before. It is
+almost the rule of Fibonacci.
+
+24
+00:01:51.125 --> 00:01:54.957
+So there is no chance in the jumps. If we know
+two phases, we know all the
+
+25
+00:01:54.957 --> 00:01:58.883
+future. The only chance is at the beginning,
+when we choose the window.
+
+26
+00:02:00.633 --> 00:02:03.874
+And the light is zero only at one point of the
+square. We put it
+
+27
+00:02:03.874 --> 00:02:06.809
+in the middle. So to win, we must be very near
+to it.
+
+28
+00:02:09.167 --> 00:02:12.017
+Which is the shape of the target? We look at
+the light
+
+29
+00:02:12.017 --> 00:02:14.748
+near the dark point, in two special
+directions.
+
+30
+00:02:16.498 --> 00:02:20.606
+In the first direction it grows slowly at the
+beginning, like a parabola. In
+
+31
+00:02:20.606 --> 00:02:24.262
+the second it grows at once, like the walls of
+a narrow valley.
+
+32
+00:02:26.012 --> 00:02:29.030
+So the target is the region between two
+parabolas.
+
+33
+00:02:30.780 --> 00:02:34.560
+If we ask for four times less light, the
+target becomes two times
+
+34
+00:02:34.560 --> 00:02:38.764
+shorter, and four times thinner. So its area
+is eight times smaller.
+
+35
+00:02:40.514 --> 00:02:43.251
+Eight is four, with the exponent three halves.
+
+36
+00:02:43.251 --> 00:02:45.702
+This exponent decides the whole game.
+
+37
+00:02:47.452 --> 00:02:50.797
+Compare it with a round valley, which is like
+a parabola in all
+
+38
+00:02:50.797 --> 00:02:54.142
+the directions. There, four times less light
+means an area four
+
+39
+00:02:54.142 --> 00:02:57.046
+times smaller, and the target shrinks more
+slowly.
+
+40
+00:02:59.400 --> 00:03:03.996
+Now we put the areas of all the targets one
+after the other, and we add them.
+
+41
+00:03:05.746 --> 00:03:10.008
+If the sum is infinite, then for almost every
+window we win infinitely many
+
+42
+00:03:10.008 --> 00:03:14.179
+times. If the sum is finite, sooner or later
+there is a last victory.
+
+43
+00:03:15.929 --> 00:03:19.859
+When the throws are independent, this is a
+famous rule of probability, by
+
+44
+00:03:19.859 --> 00:03:23.446
+Borel and Cantelli. Here it is true also for
+our quasicrystal.
+
+45
+00:03:25.196 --> 00:03:29.411
+The border is a tolerance that goes down like
+the power two thirds of the number
+
+46
+00:03:29.411 --> 00:03:33.296
+of the scale. If we go faster with a larger
+power, the game finishes.
+
+47
+00:03:35.633 --> 00:03:40.214
+Exactly on the border we win for ever, but the
+victories are very rare. To expect
+
+48
+00:03:40.214 --> 00:03:44.310
+one more, we need about one thousand five
+hundred times more scales.
+
+49
+00:03:46.060 --> 00:03:50.146
+And there is a border after the border. We can
+ask a little more, with the
+
+50
+00:03:50.146 --> 00:03:54.342
+help of a logarithm, and still win for ever.
+But to expect one more victory,
+
+51
+00:03:54.342 --> 00:03:57.905
+the number of scales must have more than six
+hundred digits.
+
+52
+00:04:00.267 --> 00:04:04.277
+Let us see some numbers. With the power one
+third, in the first one
+
+53
+00:04:04.277 --> 00:04:08.288
+thousand scales, we expect about nine
+victories. With the power one
+
+54
+00:04:08.288 --> 00:04:11.830
+half, about three. With the power two thirds,
+only one.
+
+55
+00:04:13.580 --> 00:04:17.610
+And one thousand scales are really many. The
+last ball is smaller than
+
+56
+00:04:17.610 --> 00:04:21.583
+the first by a number with two hundred and
+nine digits. No experiment
+
+57
+00:04:21.583 --> 00:04:24.654
+can go there. This is a question for
+mathematics.
+
+58
+00:04:27.000 --> 00:04:30.487
+Here is one window, chosen by chance. We see
+its first four
+
+59
+00:04:30.487 --> 00:04:33.810
+hundred scales, and in gold the scales where
+we win.
+
+60
+00:04:35.560 --> 00:04:39.544
+The victories are not regular. Often they come
+in small groups.
+
+61
+00:04:41.294 --> 00:04:44.218
+Here, after the first victories, we wait for
+more than two
+
+62
+00:04:44.218 --> 00:04:46.837
+hundred and fifty scales before the next
+group.
+
+63
+00:04:49.200 --> 00:04:53.832
+The reason is that the rule does not move the
+dark point. So if we are very near
+
+64
+00:04:53.832 --> 00:04:57.961
+to it, also the next point is near. One
+victory helps the next one.
+
+65
+00:04:59.711 --> 00:05:02.925
+This is a difficulty for the proof, because
+the throws are not
+
+66
+00:05:02.925 --> 00:05:05.983
+independent. But the groups are short. After
+some steps the
+
+67
+00:05:05.983 --> 00:05:08.928
+memory is lost very quickly, and the count is
+right.
+
+68
+00:05:11.267 --> 00:05:15.704
+There is a second difficulty. A result for
+almost all the points of the square says
+
+69
+00:05:15.704 --> 00:05:19.803
+nothing about a single line. And our windows
+begin all on the same line.
+
+70
+00:05:21.553 --> 00:05:25.305
+But in one direction the rule shrinks the
+distances. So two points
+
+71
+00:05:25.305 --> 00:05:28.567
+on the same shrinking line have soon the same
+future.
+
+72
+00:05:30.317 --> 00:05:33.213
+In this way, what is true for almost all the
+points
+
+73
+00:05:33.213 --> 00:05:35.734
+becomes true for almost all the windows.
+
+74
+00:05:38.100 --> 00:05:41.948
+Almost all does not mean all. If the window
+has size one, the
+
+75
+00:05:41.948 --> 00:05:45.734
+light goes down for ever, and at the end we
+always win. With
+
+76
+00:05:45.734 --> 00:05:48.634
+size one third, at the end we always lose.
+
+77
+00:05:50.384 --> 00:05:53.424
+But these sizes are exceptions. If we choose
+the
+
+78
+00:05:53.424 --> 00:05:56.335
+size by chance, we never find one of them.
+
+79
+00:05:58.700 --> 00:06:01.954
+How long are the groups of victories? And how
+long do we wait between
+
+80
+00:06:01.954 --> 00:06:04.798
+one group and the next? These questions are
+still open.
+
+81
+00:06:07.133 --> 00:06:10.625
+So we can ask for a little more every time,
+and still win
+
+82
+00:06:10.625 --> 00:06:14.061
+infinitely often. But only if we are not in a
+hurry.
