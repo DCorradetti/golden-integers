@@ -1,0 +1,396 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.049
+Six friends want to dance in couples. In how
+many ways can they make the
+
+2
+00:00:05.049 --> 00:00:08.642
+three couples? If we try them one by one, we
+find fifteen.
+
+3
+00:00:10.392 --> 00:00:14.464
+Now the six friends are the six axes of an
+icosahedron, the lines that
+
+4
+00:00:14.464 --> 00:00:18.536
+join opposite corners. And here the fifteen
+ways are not all the same.
+
+5
+00:00:18.536 --> 00:00:21.753
+When we look at the faces, we see only ten of
+them.
+
+6
+00:00:23.503 --> 00:00:27.211
+Five are missing. We will find the same five
+again in a very different
+
+7
+00:00:27.211 --> 00:00:30.428
+place, when we build a lattice in dimension
+twenty four.
+
+8
+00:00:39.267 --> 00:00:43.550
+Look at one triangular face. Its three corners
+belong to three axes. And
+
+9
+00:00:43.550 --> 00:00:47.666
+across every side there is another triangle,
+with its own corner.
+
+10
+00:00:49.416 --> 00:00:53.954
+We pair this new corner with the corner of our
+face that is in front of it.
+
+11
+00:00:53.954 --> 00:00:58.378
+Three sides, three pairs. So a face gives a
+way to pair the six axes.
+
+12
+00:01:00.128 --> 00:01:03.867
+The opposite face gives the same pairs. An
+icosahedron
+
+13
+00:01:03.867 --> 00:01:07.302
+has twenty faces, and so we find ten pairings.
+
+14
+00:01:09.667 --> 00:01:13.796
+And what are the other five? Two axes always
+make a rectangle inside
+
+15
+00:01:13.796 --> 00:01:17.386
+the icosahedron, and its sides are in the
+golden ratio.
+
+16
+00:01:19.136 --> 00:01:22.418
+In a missing pairing, the three rectangles are
+perpendicular to
+
+17
+00:01:22.418 --> 00:01:25.688
+each other. And there are exactly five ways to
+place them.
+
+18
+00:01:27.438 --> 00:01:30.929
+So we have two families, ten and five. When we
+turn the
+
+19
+00:01:30.929 --> 00:01:34.225
+icosahedron, a pairing never changes its
+family.
+
+20
+00:01:36.567 --> 00:01:40.426
+Now we go to another subject, or so it seems.
+An icosahedral
+
+21
+00:01:40.426 --> 00:01:44.670
+quasicrystal is made from a lattice in
+dimension six. We keep only
+
+22
+00:01:44.670 --> 00:01:48.458
+the points whose second position falls inside
+a window.
+
+23
+00:01:50.208 --> 00:01:54.197
+In our case the window is the shadow of a box.
+A box in dimension six
+
+24
+00:01:54.197 --> 00:01:57.917
+has six lengths, one for every axis, and we
+can choose them.
+
+25
+00:01:59.667 --> 00:02:02.667
+When we look at the diffraction, there is a
+bright spot in
+
+26
+00:02:02.667 --> 00:02:05.461
+the centre, and some weak light around it. For
+special
+
+27
+00:02:05.461 --> 00:02:08.194
+lengths, this weak light falls down much
+faster.
+
+28
+00:02:10.533 --> 00:02:14.799
+The special lengths have a simple rule. Two
+times each length must be a golden
+
+29
+00:02:14.799 --> 00:02:18.878
+integer, and the six numbers must satisfy a
+few conditions modulo two.
+
+30
+00:02:20.628 --> 00:02:25.832
+Modulo two, there are only four golden
+integers. Zero, one, φ, and φ plus one. So
+
+31
+00:02:25.832 --> 00:02:30.516
+every good box becomes a word of six letters,
+in an alphabet of four.
+
+32
+00:02:32.266 --> 00:02:36.218
+The good words are sixty four, and they form a
+famous code, the hexacode.
+
+33
+00:02:36.218 --> 00:02:39.663
+If we know any three letters, we know also the
+other three.
+
+34
+00:02:42.000 --> 00:02:45.754
+And here the couples come back. We take two
+words, one above the
+
+35
+00:02:45.754 --> 00:02:49.273
+other. A pairing divides the six columns in
+three pairs, and
+
+36
+00:02:49.273 --> 00:02:52.221
+every pair is a little square of four letters.
+
+37
+00:02:53.971 --> 00:02:57.775
+A little square has a determinant. We multiply
+along the two diagonals,
+
+38
+00:02:57.775 --> 00:03:01.400
+and we take the difference. Then we add the
+three determinants.
+
+39
+00:03:03.150 --> 00:03:07.364
+For some pairings the sum is zero, with every
+choice of the two
+
+40
+00:03:07.364 --> 00:03:11.160
+words. There are 4096 choices, and it is
+always zero.
+
+41
+00:03:12.910 --> 00:03:17.792
+For the other pairings, it is zero only 1216
+times.
+
+42
+00:03:20.133 --> 00:03:24.032
+Which are the good ones? Exactly the ten
+pairings of the faces.
+
+43
+00:03:24.032 --> 00:03:27.438
+The arithmetic of the box leaves out the same
+five.
+
+44
+00:03:29.800 --> 00:03:33.823
+With the good words we can build a lattice.
+Every little square is the
+
+45
+00:03:33.823 --> 00:03:37.789
+shadow, modulo two, of an icosian. This is a
+quaternion made from the
+
+46
+00:03:37.789 --> 00:03:41.890
+symmetries of the icosahedron, and it contains
+eight whole numbers.
+
+47
+00:03:43.640 --> 00:03:47.178
+Three squares, three icosians, twenty four
+whole numbers. We take
+
+48
+00:03:47.178 --> 00:03:50.771
+all the triples that have two good words as
+their shadow. They are
+
+49
+00:03:50.771 --> 00:03:53.688
+the points of a lattice in dimension twenty
+four.
+
+50
+00:03:56.033 --> 00:04:00.615
+For a special family of lattices, all the
+squared lengths are even numbers. When does
+
+51
+00:04:00.615 --> 00:04:04.854
+it happen here? We only have to look at the
+sum of the three determinants.
+
+52
+00:04:06.604 --> 00:04:09.024
+So it happens for the ten pairings of the
+faces,
+
+53
+00:04:09.024 --> 00:04:11.341
+and it doesn't happen for the other five.
+
+54
+00:04:13.700 --> 00:04:18.114
+And for all the ten pairings, the lattice is
+the same. There is
+
+55
+00:04:18.114 --> 00:04:22.528
+no vector with squared length two. The
+shortest ones have four,
+
+56
+00:04:22.528 --> 00:04:26.001
+and they are 196 560. It is the Leech lattice.
+
+57
+00:04:27.751 --> 00:04:31.411
+Why is there no shorter vector? It should have
+at least one icosian
+
+58
+00:04:31.411 --> 00:04:35.071
+equal to zero. But a good word, if it is not
+all zero, has at least
+
+59
+00:04:35.071 --> 00:04:38.381
+four letters that are not zero. There is no
+room for it.
+
+60
+00:04:40.733 --> 00:04:44.332
+We can read the words also in another way.
+Only one word at a time,
+
+61
+00:04:44.332 --> 00:04:47.537
+and for every letter a small lattice of
+dimension four.
+
+62
+00:04:49.287 --> 00:04:53.571
+Six times four is again twenty four. But this
+lattice is different. Here
+
+63
+00:04:53.571 --> 00:04:57.926
+there are one hundred and forty four vectors
+with squared length two.
+
+64
+00:05:00.267 --> 00:05:04.025
+Let us compare the two lattices, one length
+after the other. At
+
+65
+00:05:04.025 --> 00:05:08.094
+squared length two we have one hundred and
+forty four, and zero.
+
+66
+00:05:09.844 --> 00:05:15.425
+At squared length four, the first has 193 104.
+The Leech lattice has more. The
+
+67
+00:05:15.425 --> 00:05:20.970
+difference is one hundred and forty four,
+multiplied by minus twenty four.
+
+68
+00:05:22.720 --> 00:05:26.319
+One, minus twenty four, two hundred fifty two.
+These are the numbers
+
+69
+00:05:26.319 --> 00:05:29.547
+of Ramanujan. At every length, the difference
+between the two
+
+70
+00:05:29.547 --> 00:05:32.761
+lattices is one hundred and forty four times
+his number.
+
+71
+00:05:35.100 --> 00:05:38.743
+At this point, we cannot see the face any
+more. We had ten choices,
+
+72
+00:05:38.743 --> 00:05:42.201
+but the vectors of every length are always the
+same number.
+
+73
+00:05:44.567 --> 00:05:47.938
+The Leech lattice and the hexacode have been
+known for many years.
+
+74
+00:05:47.938 --> 00:05:50.845
+Here the question was about the choice of the
+pairs.
+
+75
+00:05:52.595 --> 00:05:55.943
+If we look at only two words, the result still
+depends on
+
+76
+00:05:55.943 --> 00:05:59.408
+the pairing. So, from the ten results, how
+much can we read
+
+77
+00:05:59.408 --> 00:06:02.184
+of the two words? This is an open question.
+
+78
+00:06:04.533 --> 00:06:08.000
+Six axes, and fifteen ways to pair them. Ten
+can be seen on
+
+79
+00:06:08.000 --> 00:06:11.466
+the faces. And a calculation in dimension
+twenty four, that
+
+80
+00:06:11.466 --> 00:06:14.536
+knows nothing about faces, chooses the same
+ten.
