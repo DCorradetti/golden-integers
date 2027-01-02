@@ -1,0 +1,410 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.675
+Ten villages are connected by fifteen roads.
+In the night, a walker
+
+2
+00:00:04.675 --> 00:00:07.999
+leaves a village, follows some roads, and
+comes back to the
+
+3
+00:00:07.999 --> 00:00:11.629
+beginning. He never goes two times through the
+same village.
+
+4
+00:00:13.379 --> 00:00:18.003
+In every village there is one lamp, and the
+lamp is on if the walker has passed. In
+
+5
+00:00:18.003 --> 00:00:22.153
+the morning we see only the lamps. Can we say
+which roads he has used?
+
+6
+00:00:23.903 --> 00:00:27.171
+Sometimes yes, and sometimes no. But the walks
+of this film
+
+7
+00:00:27.171 --> 00:00:30.549
+are connected with the golden number. And
+after three nights,
+
+8
+00:00:30.549 --> 00:00:33.347
+five lamps are enough, if we choose them well.
+
+9
+00:00:42.200 --> 00:00:45.750
+First of all, where does this map come from?
+It comes from an
+
+10
+00:00:45.750 --> 00:00:49.300
+icosahedron. Its opposite corners are joined
+by six axes, and
+
+11
+00:00:49.300 --> 00:00:52.110
+every face gives a way to pair the six axes.
+
+12
+00:00:53.860 --> 00:00:57.825
+We find ten pairings. These are the ten
+villages. Two villages have a
+
+13
+00:00:57.825 --> 00:01:01.694
+road between them, when their pairings have
+one pair in common.
+
+14
+00:01:03.444 --> 00:01:08.702
+So every road is a pair of axes, and there are
+fifteen. This map is famous. It is
+
+15
+00:01:08.702 --> 00:01:13.367
+the graph of Petersen. In every village we
+find exactly three roads.
+
+16
+00:01:15.733 --> 00:01:20.079
+The walks come from a box. In the theory of
+icosahedral quasicrystals, a
+
+17
+00:01:20.079 --> 00:01:24.123
+box has six lengths, one for every axis. For
+special boxes, the six
+
+18
+00:01:24.123 --> 00:01:28.054
+lengths become a word of six letters, in an
+alphabet of four.
+
+19
+00:01:29.804 --> 00:01:33.708
+We take two words, one above the other. For
+every pair of axes we have
+
+20
+00:01:33.708 --> 00:01:37.668
+a little square of four letters. We calculate
+its determinant, and from
+
+21
+00:01:37.668 --> 00:01:40.818
+the determinant we read only one digit, zero
+or one.
+
+22
+00:01:42.568 --> 00:01:45.832
+If the digit is one, we use the road. And now
+there is a
+
+23
+00:01:45.832 --> 00:01:49.445
+surprise. In every village, the number of
+roads that we use is
+
+24
+00:01:49.445 --> 00:01:52.725
+zero or two. So the roads always make a closed
+walk.
+
+25
+00:01:55.067 --> 00:01:58.006
+In this way we find all the closed walks of
+the map, and
+
+26
+00:01:58.006 --> 00:02:01.051
+there are sixty three. Twelve of them visit
+five villages,
+
+27
+00:02:01.051 --> 00:02:03.715
+and the others visit six, eight, nine, or ten.
+
+28
+00:02:05.465 --> 00:02:10.088
+Only in six cases there are two walkers, who
+go around two separate pentagons.
+
+29
+00:02:11.838 --> 00:02:17.151
+And here is a famous property of this map. One
+walker can visit nine villages and come
+
+30
+00:02:17.151 --> 00:02:21.911
+back. But to visit all the ten, in one single
+closed walk, is impossible.
+
+31
+00:02:24.267 --> 00:02:28.910
+And the lamps? In every village, the two words
+give a lattice count. We count
+
+32
+00:02:28.910 --> 00:02:33.140
+the vectors of every length, and we write the
+numbers in a series.
+
+33
+00:02:34.890 --> 00:02:39.341
+This series can have only two forms. At the
+second place, we find zero if the
+
+34
+00:02:39.341 --> 00:02:43.619
+walk does not touch the village, and sixty
+four if it goes through. So the
+
+35
+00:02:43.619 --> 00:02:47.626
+series is a lamp. It doesn't say which roads
+the walker has used.
+
+36
+00:02:49.967 --> 00:02:52.653
+One night is not enough. If all the ten lamps
+are
+
+37
+00:02:52.653 --> 00:02:55.205
+on, there are six different possibilities.
+
+38
+00:02:56.955 --> 00:02:59.960
+And if only one village is dark, there are
+always two
+
+39
+00:02:59.960 --> 00:03:03.157
+different walks around it, with the same nine
+lamps.
+
+40
+00:03:04.907 --> 00:03:08.013
+It is like a town that we see from an
+aeroplane, in the night.
+
+41
+00:03:08.013 --> 00:03:10.667
+We see the lights, but we don't see the
+streets.
+
+42
+00:03:13.033 --> 00:03:16.845
+So we wait for the second night. We multiply
+all the lengths by the golden
+
+43
+00:03:16.845 --> 00:03:20.657
+number, and the same two boxes give another
+walk. Then we do it again, and
+
+44
+00:03:20.657 --> 00:03:23.946
+we have a third walk. After this, the first
+one comes back.
+
+45
+00:03:25.696 --> 00:03:29.535
+The three walks are not independent. The roads
+of the third night are the
+
+46
+00:03:29.535 --> 00:03:33.046
+roads that were used exactly one time in the
+first two nights.
+
+47
+00:03:34.796 --> 00:03:38.029
+So the sixty three walks are divided in twenty
+one groups of
+
+48
+00:03:38.029 --> 00:03:40.866
+three. And there are only three kinds of
+groups.
+
+49
+00:03:43.200 --> 00:03:46.095
+Now we can ask how many lamps we need. We
+choose some
+
+50
+00:03:46.095 --> 00:03:48.858
+villages, and we look always at the same ones.
+
+51
+00:03:50.608 --> 00:03:55.028
+With two nights, nine villages are always
+enough, and eight are never enough.
+
+52
+00:03:56.778 --> 00:04:00.283
+With three nights, we can do it with only
+five. But we must choose
+
+53
+00:04:00.283 --> 00:04:03.681
+them well. There are two hundred and fifty two
+ways to take five
+
+54
+00:04:03.681 --> 00:04:06.480
+villages, and only seventy two of them are
+good.
+
+55
+00:04:08.833 --> 00:04:13.688
+Which are the good ones? Twelve of them are
+pentagons, five villages on a ring.
+
+56
+00:04:15.438 --> 00:04:19.405
+The other sixty are small trees. One village
+has three roads,
+
+57
+00:04:19.405 --> 00:04:22.841
+one has two, and the other three are at the
+ends.
+
+58
+00:04:24.591 --> 00:04:29.125
+If we make another choice, something is lost.
+Here are two different histories, of
+
+59
+00:04:29.125 --> 00:04:33.634
+three nights each. And in these five villages,
+the lamps are always the same.
+
+60
+00:04:36.000 --> 00:04:40.091
+When we know the walks, we know the fifteen
+determinants. But we can't know the
+
+61
+00:04:40.091 --> 00:04:44.017
+two words. For every walk, there are sixty
+pairs of words that give it.
+
+62
+00:04:46.367 --> 00:04:50.403
+And if we pay for every look? One village, on
+one night, is one look.
+
+63
+00:04:50.403 --> 00:04:54.339
+Five lamps for three nights are fifteen looks.
+Can we pay less?
+
+64
+00:04:56.089 --> 00:05:00.091
+Yes. If we must choose all the looks before we
+start, eleven are enough, and
+
+65
+00:05:00.091 --> 00:05:04.199
+ten are never enough. There are exactly seven
+hundred and twenty good choices.
+
+66
+00:05:04.199 --> 00:05:07.714
+One night has three looks, and the other two
+nights have four.
+
+67
+00:05:09.464 --> 00:05:11.931
+And we need all the three nights. If we use
+
+68
+00:05:11.931 --> 00:05:14.361
+only two of them, the price is twelve.
+
+69
+00:05:16.700 --> 00:05:20.062
+But we can be more clever. We look once, and
+the answer tells us
+
+70
+00:05:20.062 --> 00:05:23.371
+where to look next. It is like a game of
+questions. After every
+
+71
+00:05:23.371 --> 00:05:26.038
+answer, some of the sixty three walks go away.
+
+72
+00:05:27.788 --> 00:05:32.895
+In this way, nine looks are always enough. And
+now two nights are enough too.
+
+73
+00:05:34.645 --> 00:05:38.209
+With eight, we can't be sure. If the first
+four lamps are all
+
+74
+00:05:38.209 --> 00:05:41.773
+on, at least eighteen walks are still
+possible. But four more
+
+75
+00:05:41.773 --> 00:05:44.711
+answers, on or off, can separate only sixteen.
+
+76
+00:05:47.067 --> 00:05:50.524
+The map of Petersen and its closed walks have
+been known for a long
+
+77
+00:05:50.524 --> 00:05:54.025
+time. Here the question is how much we can
+read from the lamps.
+
+78
+00:05:55.775 --> 00:06:00.013
+And one thing is still without a picture. The
+seven hundred and twenty good
+
+79
+00:06:00.013 --> 00:06:04.082
+choices are of two kinds. In the first kind,
+the villages that we choose
+
+80
+00:06:04.082 --> 00:06:07.609
+are joined by five roads. In the second kind,
+by only one.
+
+81
+00:06:09.359 --> 00:06:12.762
+Why exactly two kinds? We would like to see
+the reason
+
+82
+00:06:12.762 --> 00:06:15.722
+inside the icosahedron. This is still open.
+
+83
+00:06:18.067 --> 00:06:21.446
+Ten villages, three nights, and five lamps.
+And the
+
+84
+00:06:21.446 --> 00:06:24.611
+whole map was already inside an icosahedron.

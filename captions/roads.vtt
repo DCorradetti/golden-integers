@@ -1,0 +1,396 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.421
+Between these two points of a quasicrystal,
+the shortest road has fifty five steps.
+
+2
+00:00:05.421 --> 00:00:09.811
+And there is not only one. There are more than
+three million shortest roads.
+
+3
+00:00:11.561 --> 00:00:15.773
+A quantum particle can take all of them at the
+same time. But now we switch on a
+
+4
+00:00:15.773 --> 00:00:19.815
+magnetic field, with a special strength. And
+the particle never arrives.
+
+5
+00:00:21.565 --> 00:00:25.102
+Not after one second, and not after one year.
+Three million
+
+6
+00:00:25.102 --> 00:00:28.350
+roads, and nothing at the end. How is it
+possible?
+
+7
+00:00:37.200 --> 00:00:41.077
+In this quasicrystal there are regular
+decagons, one inside the other.
+
+8
+00:00:41.077 --> 00:00:44.705
+Each one is larger than the one before, by the
+golden number.
+
+9
+00:00:46.455 --> 00:00:50.371
+We take a corner of one decagon and a corner
+of the next one, so that
+
+10
+00:00:50.371 --> 00:00:54.139
+the line between them is horizontal. These are
+our two points.
+
+11
+00:00:55.889 --> 00:00:59.102
+The shortest road between them is always a
+number of
+
+12
+00:00:59.102 --> 00:01:02.809
+Fibonacci. For small decagons it has five
+steps, then eight,
+
+13
+00:01:02.809 --> 00:01:06.024
+then thirteen. In our example it has fifty
+five.
+
+14
+00:01:08.367 --> 00:01:11.925
+If we look at a shortest road, we see that it
+stays near this line. It
+
+15
+00:01:11.925 --> 00:01:15.280
+leaves the line, and it comes back with two
+steps. Then it does it
+
+16
+00:01:15.280 --> 00:01:18.275
+again, and in our example it happens twenty
+one times.
+
+17
+00:01:20.025 --> 00:01:24.488
+Every time, the road can go up or down. This
+is a choice between two. Only in a few
+
+18
+00:01:24.488 --> 00:01:28.556
+special places there is a third choice, with
+one more step on the side.
+
+19
+00:01:30.306 --> 00:01:35.238
+With the largest window, there are twenty
+ordinary places, and one special place.
+
+20
+00:01:35.238 --> 00:01:39.994
+Two to the power twenty, multiplied by three.
+This is the number of roads.
+
+21
+00:01:42.333 --> 00:01:46.056
+For the magnetic field, it is not important
+which road we take. Only
+
+22
+00:01:46.056 --> 00:01:49.645
+the area between the road and the straight
+line is important.
+
+23
+00:01:51.395 --> 00:01:55.331
+If we go up, we add one triangle. If we go
+down, we take it away.
+
+24
+00:01:55.331 --> 00:01:58.669
+And the special choice adds also a small
+rectangle.
+
+25
+00:02:00.419 --> 00:02:03.877
+So three million roads have only forty two
+different areas.
+
+26
+00:02:06.233 --> 00:02:09.415
+Now every road becomes an arrow. All the
+arrows have the same
+
+27
+00:02:09.415 --> 00:02:12.597
+length, and the angle is the area multiplied
+by the field. To
+
+28
+00:02:12.597 --> 00:02:15.559
+know if the particle arrives, we add all the
+arrows.
+
+29
+00:02:17.309 --> 00:02:20.984
+It looks very long. But the choices are
+independent, and so the
+
+30
+00:02:20.984 --> 00:02:24.718
+sum is a product. We don't add three million
+arrows. We multiply
+
+31
+00:02:24.718 --> 00:02:27.943
+only twenty one small numbers, one for every
+place.
+
+32
+00:02:29.693 --> 00:02:33.774
+An ordinary place has two arrows. When the
+field makes them opposite,
+
+33
+00:02:33.774 --> 00:02:37.337
+this factor is zero. And then the whole
+product is zero.
+
+34
+00:02:39.087 --> 00:02:42.716
+A special place has three arrows, but two of
+them are always
+
+35
+00:02:42.716 --> 00:02:46.413
+equal. Two against one. They can never cancel
+each other.
+
+36
+00:02:48.767 --> 00:02:52.834
+But we have counted only the shortest roads.
+If we wait, the particle can also
+
+37
+00:02:52.834 --> 00:02:56.421
+take longer roads, with many turns. Why
+doesn't it arrive later?
+
+38
+00:02:58.171 --> 00:03:01.966
+The answer is not on the road. It is at the
+two ends. Around the first
+
+39
+00:03:01.966 --> 00:03:05.760
+point there are ten rhombi, and with this same
+field all the exits are
+
+40
+00:03:05.760 --> 00:03:08.829
+closed. The particle can't go farther than one
+step.
+
+41
+00:03:10.579 --> 00:03:13.724
+And around the last point it is the same. So
+the shortest
+
+42
+00:03:13.724 --> 00:03:16.456
+roads have told us the truth, for every time.
+
+43
+00:03:18.206 --> 00:03:22.374
+If you have seen the film on the cages without
+walls, this is the same star.
+
+44
+00:03:22.374 --> 00:03:26.025
+Here the cage is closed at the beginning, and
+also at the end.
+
+45
+00:03:28.367 --> 00:03:32.298
+This quasicrystal is made with a window. If we
+make it a little
+
+46
+00:03:32.298 --> 00:03:35.855
+smaller, some points disappear, and some
+choices too.
+
+47
+00:03:37.605 --> 00:03:41.380
+But this happens only at a few exact sizes,
+and the list is always
+
+48
+00:03:41.380 --> 00:03:44.926
+one of three, for every pair of decagons.
+After the last size,
+
+49
+00:03:44.926 --> 00:03:47.921
+there is no road with fifty five steps any
+more.
+
+50
+00:03:49.671 --> 00:03:52.891
+So the number of roads goes down in steps.
+First it is
+
+51
+00:03:52.891 --> 00:03:56.302
+divided by two, then again by two, and then by
+three.
+
+52
+00:03:58.667 --> 00:04:01.715
+Can we find these two numbers, if we only
+measure
+
+53
+00:04:01.715 --> 00:04:04.577
+the signal? Yes, with two magnetic fields.
+
+54
+00:04:06.327 --> 00:04:10.388
+With the first field, every ordinary factor is
+one, and we see only the
+
+55
+00:04:10.388 --> 00:04:13.899
+special places. With the second field it is
+the opposite.
+
+56
+00:04:15.649 --> 00:04:18.320
+It is like a radio. We choose the station, and
+
+57
+00:04:18.320 --> 00:04:20.602
+we hear only one of the two voices.
+
+58
+00:04:22.967 --> 00:04:27.170
+Now we change the field, but only a little.
+What comes back? If we take only
+
+59
+00:04:27.170 --> 00:04:31.041
+the shortest roads, almost nothing. Their sum
+is a product with twenty
+
+60
+00:04:31.041 --> 00:04:34.775
+factors that are zero together, and the signal
+stays very flat.
+
+61
+00:04:36.525 --> 00:04:39.916
+Then we add the roads that are longer by one
+step. In a city with
+
+62
+00:04:39.916 --> 00:04:43.359
+square blocks, they don't exist. If we make
+one more step, we need
+
+63
+00:04:43.359 --> 00:04:46.855
+also another one to come back. But here there
+are pentagons. We can
+
+64
+00:04:46.855 --> 00:04:49.192
+go around with two sides, or with three.
+
+65
+00:04:50.942 --> 00:04:54.594
+These roads are more than one and a half
+billion. And in their
+
+66
+00:04:54.594 --> 00:04:58.010
+sum only two factors are zero together. One
+comes from the
+
+67
+00:04:58.010 --> 00:05:01.205
+beginning of the road, and one comes from the
+end.
+
+68
+00:05:02.955 --> 00:05:06.597
+So the signal comes back much earlier, and it
+has the form of a
+
+69
+00:05:06.597 --> 00:05:10.084
+parabola. One step more, and from twenty we
+fall to two.
+
+70
+00:05:11.834 --> 00:05:15.157
+It's like a room where everybody is silent.
+The longer roads are the
+
+71
+00:05:15.157 --> 00:05:18.530
+first that we hear, because their silence is
+not so deep. And when we
+
+72
+00:05:18.530 --> 00:05:21.370
+move the field a little more, we hear the
+others too.
+
+73
+00:05:23.733 --> 00:05:27.329
+It was already known that a magnetic field can
+cancel the roads, and
+
+74
+00:05:27.329 --> 00:05:30.661
+close the centre of a star. Here we have a
+complete list of the
+
+75
+00:05:30.661 --> 00:05:33.819
+areas, and we know exactly how the particle
+comes back.
+
+76
+00:05:35.569 --> 00:05:39.210
+At almost every time, it is a parabola. Only
+at some special
+
+77
+00:05:39.210 --> 00:05:42.676
+times, one after the other, the curve can be
+flatter.
+
+78
+00:05:44.426 --> 00:05:48.491
+Where are these special times? And what do we
+learn from the roads with
+
+79
+00:05:48.491 --> 00:05:52.006
+two, three, or ten more steps? This is the
+next question.
+
+80
+00:05:54.367 --> 00:05:59.140
+Three million roads, forty two areas, and two
+closed stars, one at each end.

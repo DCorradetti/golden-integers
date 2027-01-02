@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.260
+In the theory of strings there is a famous
+pair of twins. In 1985, four physicists
+
+2
+00:00:05.260 --> 00:00:09.460
+built the heterotic string, and they found
+that its charges must live on a very
+
+3
+00:00:09.460 --> 00:00:13.378
+special lattice, with sixteen dimensions.
+There are only two of them.
+
+4
+00:00:14.168 --> 00:00:18.324
+We count the states of the two twins, energy
+by energy, and
+
+5
+00:00:18.324 --> 00:00:22.550
+the numbers are always the same. Four hundred
+and ninety six
+
+6
+00:00:22.550 --> 00:00:25.688
+at the first level. 69 752 at the second.
+
+7
+00:00:26.478 --> 00:00:29.827
+In this film we try to tell them apart, with a
+symmetry that has order
+
+8
+00:00:29.827 --> 00:00:32.805
+five. And then we learn how to hide the
+difference again.
+
+9
+00:00:41.667 --> 00:00:46.862
+The first lattice is made with two copies of
+E8. The second is called D16+.
+
+10
+00:00:46.862 --> 00:00:51.614
+Each of them has four hundred and eighty short
+arrows, the roots.
+
+11
+00:00:52.403 --> 00:00:56.873
+In sixteen dimensions, there are no other
+lattices of this type. Ernst Witt
+
+12
+00:00:56.873 --> 00:01:00.997
+knew both of them already in 1941, many years
+before the strings.
+
+13
+00:01:01.786 --> 00:01:06.427
+A state has a charge, that is a point of the
+lattice. And it also has some
+
+14
+00:01:06.427 --> 00:01:10.942
+vibrations, like the string of a violin. Its
+energy comes from both.
+
+15
+00:01:11.732 --> 00:01:16.028
+At the first level there are four hundred and
+eighty states from the roots, and
+
+16
+00:01:16.028 --> 00:01:20.194
+sixteen from the vibrations. And so we find
+four hundred and ninety six.
+
+17
+00:01:22.533 --> 00:01:26.914
+Now we take a symmetry of the lattice. After
+five steps, everything is back at its
+
+18
+00:01:26.914 --> 00:01:31.117
+place. The symmetry moves the charges, but it
+doesn't change the energies.
+
+19
+00:01:31.907 --> 00:01:35.181
+For every level we write one number, the
+trace. If a charge
+
+20
+00:01:35.181 --> 00:01:38.400
+moves, it counts zero. If it stays at its
+place, it counts
+
+21
+00:01:38.400 --> 00:01:41.314
+one. And then we add the part of the
+vibrations.
+
+22
+00:01:42.103 --> 00:01:45.887
+So the trace is a simple question. How much is
+at rest?
+
+23
+00:01:48.233 --> 00:01:52.958
+In the second lattice, the symmetry is a dance
+with sixteen dancers, who turn in
+
+24
+00:01:52.958 --> 00:01:57.624
+circles of five. There can be one circle, or
+two, or three. At the first level,
+
+25
+00:01:57.624 --> 00:02:01.536
+the trace is two hundred and thirty one, or
+sixty six, or one.
+
+26
+00:02:02.325 --> 00:02:05.589
+For example, with one circle, eleven dancers
+are at rest. They
+
+27
+00:02:05.589 --> 00:02:08.643
+make two hundred and twenty roots, and the
+vibrations give
+
+28
+00:02:08.643 --> 00:02:11.262
+eleven. Together, two hundred and thirty one.
+
+29
+00:02:12.051 --> 00:02:15.872
+In the first lattice, the symmetry works on
+each copy of E8. There
+
+30
+00:02:15.872 --> 00:02:19.692
+are five possible traces. Two hundred and
+seventy one, two hundred
+
+31
+00:02:19.692 --> 00:02:23.010
+and forty six, forty six, twenty one, and
+minus four.
+
+32
+00:02:23.799 --> 00:02:27.413
+The two lists have no number in common. So one
+number, at the first
+
+33
+00:02:27.413 --> 00:02:30.791
+level, is enough to say which twin we have in
+front of us.
+
+34
+00:02:31.580 --> 00:02:36.112
+And minus four is the golden case. No charge
+is at rest, only the zero. We take
+
+35
+00:02:36.112 --> 00:02:40.528
+the symmetry, we add its inverse, and we add
+one. And we get an operator that
+
+36
+00:02:40.528 --> 00:02:44.277
+works like the golden number. Its square is
+itself, plus one.
+
+37
+00:02:46.633 --> 00:02:51.331
+Let's look at one of these numbers, twenty
+one. In the first copy of E8, twenty
+
+38
+00:02:51.331 --> 00:02:55.982
+roots are at rest. In the second copy, there
+are none. And the vibrations?
+
+39
+00:02:56.772 --> 00:03:01.005
+They have sixteen directions. Every block of
+the symmetry needs five of
+
+40
+00:03:01.005 --> 00:03:05.119
+them, and its part of the trace is zero. Here
+there are three blocks.
+
+41
+00:03:05.119 --> 00:03:09.185
+Sixteen minus fifteen is one. And twenty plus
+one is twenty one.
+
+42
+00:03:11.533 --> 00:03:16.421
+But there is a catch. A charge can stay at its
+place, and its state can still turn.
+
+43
+00:03:16.421 --> 00:03:20.851
+In quantum mechanics every state has a phase,
+like the hand of a clock.
+
+44
+00:03:21.641 --> 00:03:25.724
+And we can choose it. We take a clock with
+five hours, and we give an hour
+
+45
+00:03:25.724 --> 00:03:29.642
+to every charge. The symmetry still has order
+five. But now a charge at
+
+46
+00:03:29.642 --> 00:03:33.147
+rest doesn't count one. It counts as an arrow
+on the clock.
+
+47
+00:03:33.937 --> 00:03:37.122
+And arrows with different directions can
+cancel each other.
+
+48
+00:03:39.467 --> 00:03:43.576
+Let's try. In the second lattice, we take the
+symmetry with only one circle. Two
+
+49
+00:03:43.576 --> 00:03:47.268
+hundred and twenty roots are at rest, and we
+give them their hours.
+
+50
+00:03:48.058 --> 00:03:51.478
+Fifty two roots are at hour zero. The others
+are divided in
+
+51
+00:03:51.478 --> 00:03:54.899
+equal parts, forty two for each of the other
+four hours. We
+
+52
+00:03:54.899 --> 00:03:57.526
+add all the arrows, and we find only ten.
+
+53
+00:03:58.316 --> 00:04:01.863
+The vibrations give eleven more. So the trace
+is twenty one.
+
+54
+00:04:01.863 --> 00:04:05.009
+But twenty one was in the list of the other
+twin.
+
+55
+00:04:07.367 --> 00:04:12.576
+At the next level, the effect is even
+stronger. There are 7350 charges at rest.
+
+56
+00:04:12.576 --> 00:04:17.243
+And with the clock, their sum is minus one
+hundred and thirty five.
+
+57
+00:04:18.033 --> 00:04:21.037
+There are fewer charges at hour zero than at
+each of the
+
+58
+00:04:21.037 --> 00:04:23.917
+other hours. So the arrows win on the other
+side.
+
+59
+00:04:26.267 --> 00:04:29.355
+So at the first level we can't see the
+difference any more.
+
+60
+00:04:29.355 --> 00:04:32.118
+And at the second? And at the level one
+million?
+
+61
+00:04:32.908 --> 00:04:37.068
+The two traces are the same at every level.
+Twenty one, fifty two, one hundred
+
+62
+00:04:37.068 --> 00:04:40.838
+and thirty three, two hundred and forty five,
+and so on, for ever.
+
+63
+00:04:41.628 --> 00:04:45.859
+How can we prove something for infinitely many
+levels? These numbers are the
+
+64
+00:04:45.859 --> 00:04:50.369
+coefficients of modular forms, functions with
+so much symmetry that a few numbers
+
+65
+00:04:50.369 --> 00:04:54.405
+decide all the others. Here, we have to
+compare only the first four.
+
+66
+00:04:55.195 --> 00:04:58.212
+A modular form is a little like a crystal. If
+we know
+
+67
+00:04:58.212 --> 00:05:00.854
+one small cell, we know the whole crystal.
+
+68
+00:05:01.643 --> 00:05:06.333
+And it's a strange coincidence. In one twin,
+twelve dimensions are at rest. In the
+
+69
+00:05:06.333 --> 00:05:10.930
+other, only four. The phases hide the other
+eight, and they do it perfectly.
+
+70
+00:05:13.267 --> 00:05:17.597
+We can also see where the two effects meet. If
+we pass from the first twin to the
+
+71
+00:05:17.597 --> 00:05:21.750
+second, the charges at rest give a series
+multiplied by a certain factor.
+
+72
+00:05:22.540 --> 00:05:26.184
+And the vibrations give a series divided by
+the same factor. So they
+
+73
+00:05:26.184 --> 00:05:29.970
+cancel each other, and not only here or there,
+but at every level.
+
+74
+00:05:32.333 --> 00:05:36.300
+We can ask even more. At every level, how many
+states turn by one hour, by
+
+75
+00:05:36.300 --> 00:05:40.106
+two hours, by three? At the first level, one
+hundred and sixteen states
+
+76
+00:05:40.106 --> 00:05:43.572
+don't turn, and ninety five turn by each of
+the other hours.
+
+77
+00:05:44.362 --> 00:05:47.651
+Ninety five, four times, plus one hundred and
+sixteen.
+
+78
+00:05:47.651 --> 00:05:51.190
+Together, they make again four hundred and
+ninety six.
+
+79
+00:05:51.979 --> 00:05:54.753
+And this is true for both twins. So even the
+complete
+
+80
+00:05:54.753 --> 00:05:57.515
+table of the hours doesn't tell us who they
+are.
+
+81
+00:05:59.867 --> 00:06:04.005
+How many phases can do this? We leave the
+first twin with its simplest clocks, and
+
+82
+00:06:04.005 --> 00:06:07.991
+we try all the clocks of order five on the
+other one. Only two ways remain. The
+
+83
+00:06:07.991 --> 00:06:11.471
+first one is the one that we have seen, with
+one circle of five.
+
+84
+00:06:12.260 --> 00:06:14.904
+In the second one there are two circles of
+five,
+
+85
+00:06:14.904 --> 00:06:17.082
+and only six directions don't move.
+
+86
+00:06:17.871 --> 00:06:22.370
+At the first level, one way gives ten from the
+charges and eleven from the
+
+87
+00:06:22.370 --> 00:06:27.362
+vibrations. The other one gives fifteen and
+six. The sum is always twenty one.
+
+88
+00:06:28.152 --> 00:06:31.882
+And if the sum is right at the first level, it
+is right at every level. The
+
+89
+00:06:31.882 --> 00:06:35.315
+two ways share the work differently, but the
+result is the same.
+
+90
+00:06:37.667 --> 00:06:40.930
+But let's be careful. We have looked only at
+the charges and
+
+91
+00:06:40.930 --> 00:06:44.139
+at their vibrations. A complete string has
+other parts too,
+
+92
+00:06:44.139 --> 00:06:46.837
+and a real symmetry must respect all of them.
+
+93
+00:06:47.627 --> 00:06:50.460
+And if we put new clocks on both twins
+together? For
+
+94
+00:06:50.460 --> 00:06:53.271
+this, we don't have a list. That is still
+open.
+
+95
+00:06:55.633 --> 00:06:58.328
+What stays at rest can tell us who we are. But
+
+96
+00:06:58.328 --> 00:07:00.570
+only if nobody touches the clocks.

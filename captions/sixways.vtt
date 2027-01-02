@@ -1,0 +1,392 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.037
+Fifty is a sum of two squares. It is one plus
+forty nine.
+
+2
+00:00:05.037 --> 00:00:08.480
+But it is also twenty five plus twenty five.
+
+3
+00:00:10.230 --> 00:00:12.749
+If I give you only the sum, you don't know
+what
+
+4
+00:00:12.749 --> 00:00:14.929
+the squares were. Something is lost.
+
+5
+00:00:16.679 --> 00:00:20.608
+In this film we meet the same problem in a
+space with fifty four dimensions.
+
+6
+00:00:20.608 --> 00:00:24.537
+Sometimes there is one way, sometimes there
+are five, and sometimes six. And
+
+7
+00:00:24.537 --> 00:00:27.786
+then a second count arrives, and the confusion
+disappears.
+
+8
+00:00:36.633 --> 00:00:40.410
+Our space is the Albert algebra, made with
+octonions and with golden
+
+9
+00:00:40.410 --> 00:00:44.520
+numbers. It has a floor, with thirty
+directions. And above the floor there
+
+10
+00:00:44.520 --> 00:00:48.214
+are twenty four more directions, a row with
+three quaternions.
+
+11
+00:00:49.964 --> 00:00:53.779
+On the floor we put a special point, the
+Barnes point. From there we look
+
+12
+00:00:53.779 --> 00:00:57.489
+at the singular points, where the cubic
+formula of the algebra is flat.
+
+13
+00:00:57.489 --> 00:01:00.665
+Each one has a height, and the height is a
+whole number.
+
+14
+00:01:02.415 --> 00:01:06.747
+At height two, all these points are on the
+floor. At height three, still nobody
+
+15
+00:01:06.747 --> 00:01:10.944
+leaves it. When does the first point make a
+step up? The answer is four.
+
+16
+00:01:13.300 --> 00:01:17.708
+At height four, for the first time, some
+points are not on the floor. Each
+
+17
+00:01:17.708 --> 00:01:21.830
+of them has a step up, the row, and it has a
+shadow on the floor.
+
+18
+00:01:23.580 --> 00:01:28.223
+And these shadows are very special. Every
+shadow is the sum of two small
+
+19
+00:01:28.223 --> 00:01:32.406
+pieces, and every piece has height two. Two
+plus two is four.
+
+20
+00:01:34.156 --> 00:01:37.978
+There are 1638 pieces. We take two of them, in
+different
+
+21
+00:01:37.978 --> 00:01:41.163
+directions, and the sum is always a shadow.
+
+22
+00:01:43.500 --> 00:01:46.872
+And now, the question from the beginning. We
+see only
+
+23
+00:01:46.872 --> 00:01:49.604
+the shadow. Can we find the two pieces?
+
+24
+00:01:51.354 --> 00:01:54.195
+Almost always, yes. More than one million and
+three
+
+25
+00:01:54.195 --> 00:01:56.839
+hundred thousand shadows have only one way.
+
+26
+00:01:58.589 --> 00:02:04.148
+But 3780 shadows have five ways. And 1008 have
+six ways. There is
+
+27
+00:02:04.148 --> 00:02:09.187
+nothing else. No shadow has two ways, or
+three, or four.
+
+28
+00:02:11.533 --> 00:02:16.391
+With ordinary numbers, too, this is not an
+accident. Sixty five is one plus sixty
+
+29
+00:02:16.391 --> 00:02:21.429
+four, and it is also sixteen plus forty nine.
+There are two ways, because sixty five
+
+30
+00:02:21.429 --> 00:02:25.577
+is five times thirteen, and both of them are
+sums of two squares.
+
+31
+00:02:27.327 --> 00:02:31.018
+So the number of ways tells us how the number
+is made
+
+32
+00:02:31.018 --> 00:02:34.332
+inside. And for our shadows, it is the same.
+
+33
+00:02:36.667 --> 00:02:40.482
+Why five, and why six? Behind every shadow
+there is a small grid, and
+
+34
+00:02:40.482 --> 00:02:44.187
+a golden number, its determinant. If the
+determinant is a unit, the
+
+35
+00:02:44.187 --> 00:02:47.312
+grid is already complete, and there is only
+one way.
+
+36
+00:02:49.062 --> 00:02:52.831
+If the determinant is two, we can make the
+grid finer. And every
+
+37
+00:02:52.831 --> 00:02:56.483
+choice is a point on a line. But it is a very
+short line, with
+
+38
+00:02:56.483 --> 00:02:59.618
+only four points, and one more at infinity.
+Five.
+
+39
+00:03:01.368 --> 00:03:05.329
+And there are determinants with norm five.
+Then the line
+
+40
+00:03:05.329 --> 00:03:08.550
+has five points, and one at infinity. Six.
+
+41
+00:03:10.300 --> 00:03:14.870
+These short lines are real geometry. They
+follow the same rules as the line that
+
+42
+00:03:14.870 --> 00:03:19.062
+we draw on paper. But we can count all their
+points with our fingers.
+
+43
+00:03:21.400 --> 00:03:24.907
+Now we count on the other side. We keep the
+shadow at its place,
+
+44
+00:03:24.907 --> 00:03:28.172
+and we ask how many points of our space stand
+above it.
+
+45
+00:03:29.922 --> 00:03:34.321
+If there is one way, there are one hundred and
+twenty points. If there are five
+
+46
+00:03:34.321 --> 00:03:38.581
+ways, there are six hundred. And for six ways,
+seven hundred and twenty.
+
+47
+00:03:40.331 --> 00:03:44.562
+The ratio is always the same. One hundred and
+twenty for every way. And one
+
+48
+00:03:44.562 --> 00:03:49.075
+hundred and twenty is the number of the
+icosians with length one. They come from
+
+49
+00:03:49.075 --> 00:03:53.104
+the sixty rotations of the icosahedron, each
+one counted two times.
+
+50
+00:03:54.854 --> 00:03:58.062
+The reason is that we find the same line
+again. To choose a
+
+51
+00:03:58.062 --> 00:04:01.215
+point above the shadow, we choose a point of
+the line, and
+
+52
+00:04:01.215 --> 00:04:03.857
+then one of the hundred and twenty icosians.
+
+53
+00:04:06.200 --> 00:04:09.728
+And this is a gift. We want to count all the
+points that leave the
+
+54
+00:04:09.728 --> 00:04:13.150
+floor at height four. It looks difficult,
+because we should know
+
+55
+00:04:13.150 --> 00:04:16.394
+which shadows have one way, and which have
+five, or six.
+
+56
+00:04:18.144 --> 00:04:22.008
+But we don't need it. Every pair of pieces
+brings one hundred and twenty
+
+57
+00:04:22.008 --> 00:04:25.747
+points, always. So we count the pairs, and we
+forget the shadows.
+
+58
+00:04:27.497 --> 00:04:32.634
+We take all the pairs of pieces. We remove
+three hundred and fifteen
+
+59
+00:04:32.634 --> 00:04:37.696
+pairs, where the two pieces have the same
+direction. We multiply by
+
+60
+00:04:37.696 --> 00:04:42.101
+one hundred and twenty, and we find 160 846
+560 points.
+
+61
+00:04:43.851 --> 00:04:47.388
+To visit all of them, one by one, we need a
+lot of patience.
+
+62
+00:04:47.388 --> 00:04:50.703
+But with this law, the calculation is only one
+line.
+
+63
+00:04:53.067 --> 00:04:57.219
+And if a shadow has many ways, is one of them
+better than the others?
+
+64
+00:04:57.219 --> 00:05:00.899
+Yes. There is always at least one way with a
+right angle.
+
+65
+00:05:02.649 --> 00:05:06.980
+If there are six ways, all of them have a
+right angle. If there are five, there
+
+66
+00:05:06.980 --> 00:05:11.420
+are two cases. In some shadows all the five
+are perpendicular. In the others only
+
+67
+00:05:11.420 --> 00:05:15.179
+one is perpendicular, and its two pieces have
+different lengths.
+
+68
+00:05:16.929 --> 00:05:21.696
+And the shadows with six ways are 1008,
+exactly as many as the pieces with
+
+69
+00:05:21.696 --> 00:05:26.463
+norm five. It's not by chance. Every one of
+these shadows is what remains,
+
+70
+00:05:26.463 --> 00:05:30.514
+when we take away one of these pieces from a
+special point.
+
+71
+00:05:32.264 --> 00:05:35.983
+With this last remark, we can count every type
+of shadow, one by one.
+
+72
+00:05:38.333 --> 00:05:42.817
+One question remains. The two counts go
+together, like two groups of dancers.
+
+73
+00:05:42.817 --> 00:05:47.300
+But who dances with whom? If we choose a point
+above the shadow, does it also
+
+74
+00:05:47.300 --> 00:05:51.102
+choose one of the five ways? The numbers alone
+don't tell us.
+
+75
+00:05:52.852 --> 00:05:56.251
+This question is the subject of another
+article, with the
+
+76
+00:05:56.251 --> 00:05:59.184
+title, Frames and Fibres of the Barnes Point.
+
+77
+00:06:00.934 --> 00:06:04.600
+And if we go higher, the determinants have
+more factors, and the short line
+
+78
+00:06:04.600 --> 00:06:08.321
+becomes a more complicated figure. There, the
+work is still to be done.
+
+79
+00:06:10.667 --> 00:06:13.954
+A sum can forget its pieces. But here, for
+every way that it
+
+80
+00:06:13.954 --> 00:06:17.657
+forgets, there are one hundred and twenty
+points that remember.

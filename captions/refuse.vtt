@@ -1,0 +1,422 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.016
+Here are two drums. They are not the same, but
+if you listen to
+
+2
+00:00:04.016 --> 00:00:07.329
+them, you can't hear any difference. Every
+note of the first one is
+
+3
+00:00:07.329 --> 00:00:10.250
+also a note of the second one, with the same
+strength.
+
+4
+00:00:12.000 --> 00:00:15.939
+Two objects of this kind were found by John
+Milnor in 1964. They
+
+5
+00:00:15.939 --> 00:00:19.450
+live in sixteen dimensions, and they are
+called tori.
+
+6
+00:00:21.200 --> 00:00:25.034
+We can't hear the difference. But there is a
+simple question that only
+
+7
+00:00:25.034 --> 00:00:28.679
+one of them can answer. Can you multiply by
+the golden number?
+
+8
+00:00:37.533 --> 00:00:41.749
+What is a flat torus? We take a square, and we
+join the opposite sides.
+
+9
+00:00:41.749 --> 00:00:45.847
+If a point goes out from the right, it comes
+in from the left. Behind
+
+10
+00:00:45.847 --> 00:00:49.363
+the square there is a lattice, a regular net
+of points.
+
+11
+00:00:51.113 --> 00:00:54.298
+We can multiply all the points of a torus by
+two, or by three,
+
+12
+00:00:54.298 --> 00:00:57.585
+and the net goes into the net. With the golden
+number it is more
+
+13
+00:00:57.585 --> 00:01:00.096
+difficult, because it is not a whole number.
+
+14
+00:01:01.846 --> 00:01:05.932
+But it is enough to find a movement that
+follows the same rule.
+
+15
+00:01:05.932 --> 00:01:09.955
+If we do it two times, the result is the
+movement itself, plus
+
+16
+00:01:09.955 --> 00:01:13.059
+the starting point. This is the golden rule.
+
+17
+00:01:15.400 --> 00:01:19.491
+The two nets of Milnor are in sixteen
+dimensions. The first one is
+
+18
+00:01:19.491 --> 00:01:23.522
+made with two copies of the lattice E8, one
+beside the other.
+
+19
+00:01:25.272 --> 00:01:28.688
+The second one is a single piece. Its points
+have sixteen whole
+
+20
+00:01:28.688 --> 00:01:32.679
+coordinates, or sixteen half coordinates, and
+the sum is always even.
+
+21
+00:01:34.429 --> 00:01:38.109
+We can count the points of the two nets,
+distance by distance. Four hundred
+
+22
+00:01:38.109 --> 00:01:41.740
+and eighty at the first distance, and then the
+same number again, at every
+
+23
+00:01:41.740 --> 00:01:44.934
+distance. For this reason the two drums have
+the same sound.
+
+24
+00:01:47.300 --> 00:01:52.413
+For the first net, the golden multiplication
+is easy. We have two pieces, x and y.
+
+25
+00:01:52.413 --> 00:01:57.028
+In the place of x we write x plus y, and in
+the place of y we write x.
+
+26
+00:01:58.778 --> 00:02:01.899
+It is the rule of Fibonacci. And if we repeat
+it, we
+
+27
+00:02:01.899 --> 00:02:04.850
+see the numbers one, two, three, five, eight.
+
+28
+00:02:07.200 --> 00:02:12.079
+For the second net it is impossible. Let's see
+why. A multiplication is a table
+
+29
+00:02:12.079 --> 00:02:16.590
+with sixteen columns, and every column says
+where one direction goes.
+
+30
+00:02:18.340 --> 00:02:21.874
+The golden number is small, and so the columns
+must be short. The
+
+31
+00:02:21.874 --> 00:02:25.461
+numbers outside the diagonal can be only zero,
+or one half, and in
+
+32
+00:02:25.461 --> 00:02:29.028
+every column there are at most six numbers
+that are not zero.
+
+33
+00:02:30.778 --> 00:02:34.616
+So if we take two columns, there are always
+four places where both are
+
+34
+00:02:34.616 --> 00:02:38.675
+zero. But in this net, a point with a zero
+can't have any half. The halves
+
+35
+00:02:38.675 --> 00:02:42.161
+disappear, then everything outside the
+diagonal disappears.
+
+36
+00:02:43.911 --> 00:02:46.222
+And at the end we need a whole number that
+
+37
+00:02:46.222 --> 00:02:48.729
+follows the golden rule. There isn't one.
+
+38
+00:02:50.479 --> 00:02:55.392
+So the answer is no. It doesn't depend on how
+clever we are. No table can do it.
+
+39
+00:02:57.733 --> 00:03:01.181
+So is the second torus bad for every
+multiplication? No. We can use
+
+40
+00:03:01.181 --> 00:03:04.475
+the square root of two, the square root of
+three, and the square
+
+41
+00:03:04.475 --> 00:03:07.195
+root of every whole number that is not a
+square.
+
+42
+00:03:08.945 --> 00:03:13.130
+For these, we need only four squares. Every
+whole number is the sum of four
+
+43
+00:03:13.130 --> 00:03:17.454
+squares, and with the quaternions they become
+a good table for both tori.
+
+44
+00:03:19.204 --> 00:03:23.710
+For another family, like the square root of
+seventeen, the four squares are
+
+45
+00:03:23.710 --> 00:03:28.046
+replaced by eight odd squares, and the
+quaternions by the octonions.
+
+46
+00:03:30.400 --> 00:03:35.174
+The most beautiful case is thirteen. If we
+look only at odd and even, thirteen
+
+47
+00:03:35.174 --> 00:03:39.524
+is exactly like five. So we could think that
+it is also impossible.
+
+48
+00:03:41.274 --> 00:03:45.137
+But here is a table that works. We take the
+numbers from zero to twelve. We
+
+49
+00:03:45.137 --> 00:03:48.845
+write a plus if the difference of two numbers
+is a square, when we count
+
+50
+00:03:48.845 --> 00:03:52.031
+with a clock of thirteen hours, and a minus if
+it is not.
+
+51
+00:03:53.781 --> 00:03:57.623
+Now every column is long, with fourteen
+numbers that are not zero, and
+
+52
+00:03:57.623 --> 00:04:01.165
+the halves can stay. The number five was too
+small for this.
+
+53
+00:04:02.915 --> 00:04:05.903
+This table is called a conference matrix. It
+was used also for
+
+54
+00:04:05.903 --> 00:04:08.996
+telephone networks, when many people had to
+speak together.
+
+55
+00:04:11.333 --> 00:04:14.209
+On the first torus there is one more surprise.
+A golden
+
+56
+00:04:14.209 --> 00:04:17.346
+multiplication can leave the two pieces
+separated, or it can
+
+57
+00:04:17.346 --> 00:04:20.001
+mix them. But it can't mix them only a little.
+
+58
+00:04:21.751 --> 00:04:27.131
+If one single root goes to the other side,
+then all the roots must go. And then the
+
+59
+00:04:27.131 --> 00:04:31.853
+multiplication is the rule of Fibonacci, seen
+from another direction.
+
+60
+00:04:33.603 --> 00:04:37.984
+How many of these mixed multiplications exist?
+Two for every symmetry of
+
+61
+00:04:37.984 --> 00:04:42.007
+E8, and the symmetries of E8 are almost seven
+hundred million.
+
+62
+00:04:44.367 --> 00:04:49.335
+What happens after thirteen? For twenty one
+and for twenty nine, the second torus
+
+63
+00:04:49.335 --> 00:04:54.185
+says yes again. But the way is different, and
+it begins on the first torus.
+
+64
+00:04:55.935 --> 00:04:59.440
+We take a net, and a special arrow. Of all the
+points, we keep only one
+
+65
+00:04:59.440 --> 00:05:02.945
+in five, the points that agree with the arrow.
+Then we put in one fifth
+
+66
+00:05:02.945 --> 00:05:06.301
+of the arrow, and everything that follows from
+it. The new net is as
+
+67
+00:05:06.301 --> 00:05:08.723
+dense as the old one, but it is another net.
+
+68
+00:05:10.473 --> 00:05:13.804
+We do the same in sixteen dimensions. If the
+arrow is well
+
+69
+00:05:13.804 --> 00:05:17.326
+chosen, the multiplication is still there in
+the new net.
+
+70
+00:05:19.076 --> 00:05:23.367
+And which net is it? The new root touches some
+roots on one side, and some roots on
+
+71
+00:05:23.367 --> 00:05:27.607
+the other side. Together they make one piece,
+with at least ten directions. In the
+
+72
+00:05:27.607 --> 00:05:31.631
+first torus every piece has only eight. So
+this must be the second torus.
+
+73
+00:05:33.967 --> 00:05:37.062
+The same arrow works for many other numbers,
+and so the list
+
+74
+00:05:37.062 --> 00:05:40.157
+never ends. Twenty one, twenty nine, three
+hundred and forty
+
+75
+00:05:40.157 --> 00:05:42.729
+nine, four hundred and twenty one, and so on.
+
+76
+00:05:44.479 --> 00:05:47.812
+And for the golden number, we can count how
+many ways there are. On
+
+77
+00:05:47.812 --> 00:05:50.748
+one piece of the first torus, there are
+exactly forty eight
+
+78
+00:05:50.748 --> 00:05:54.081
+thousand, three hundred and eighty four golden
+multiplications. And
+
+79
+00:05:54.081 --> 00:05:56.669
+all of them are the same, if we turn the
+piece.
+
+80
+00:05:59.033 --> 00:06:02.109
+But thirty seven, or fifty three? For most of
+these
+
+81
+00:06:02.109 --> 00:06:04.591
+numbers we don't know the answer yet.
+
+82
+00:06:06.341 --> 00:06:10.677
+We can look for an obstacle with a clock, as
+we did with odd and even. But every
+
+83
+00:06:10.677 --> 00:06:14.850
+clock says that the multiplication is
+possible, also for the number five. The
+
+84
+00:06:14.850 --> 00:06:18.948
+reason is not in the clocks. It is the small
+size of the golden number.
+
+85
+00:06:21.300 --> 00:06:24.763
+Two drums with the same sound. Ask them to
+multiply by the
+
+86
+00:06:24.763 --> 00:06:28.236
+golden number. One can do it, and the other
+one can't.

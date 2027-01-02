@@ -1,0 +1,412 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.349
+Here are twenty four points, in four rows and
+six columns. We take
+
+2
+00:00:05.349 --> 00:00:09.307
+one row, and we remove one point. Five points
+are left.
+
+3
+00:00:11.057 --> 00:00:14.768
+There is a code, the Golay code, that
+completes any five points to a
+
+4
+00:00:14.768 --> 00:00:18.479
+group of eight, in only one way. And where are
+the three new points?
+
+5
+00:00:18.479 --> 00:00:21.839
+They are in the column of the point that we
+have removed.
+
+6
+00:00:23.589 --> 00:00:26.734
+So the missing point leaves a cross. In this
+film we will
+
+7
+00:00:26.734 --> 00:00:29.466
+see that the crosses remember an icosahedron.
+
+8
+00:00:38.300 --> 00:00:41.904
+What is this code? It is a list of four
+thousand and ninety six
+
+9
+00:00:41.904 --> 00:00:45.108
+patterns on twenty four points. If we take two
+different
+
+10
+00:00:45.108 --> 00:00:48.447
+patterns, they are different in at least eight
+places.
+
+11
+00:00:50.197 --> 00:00:54.462
+So if a few points arrive wrong, we can
+correct them. The Voyager probes
+
+12
+00:00:54.462 --> 00:00:58.265
+used this code to send us the colours of
+Jupiter and Saturn.
+
+13
+00:01:00.015 --> 00:01:04.126
+The smallest patterns have eight points, and
+they are seven hundred and fifty nine.
+
+14
+00:01:04.126 --> 00:01:08.041
+If we choose any five points, exactly one of
+these patterns contains them.
+
+15
+00:01:10.400 --> 00:01:14.162
+And now the icosahedron. It has twelve
+corners, and so it
+
+16
+00:01:14.162 --> 00:01:17.514
+has six axes. We give one axis to every
+column.
+
+17
+00:01:19.264 --> 00:01:23.424
+When the icosahedron turns, the six axes
+change their places, and the
+
+18
+00:01:23.424 --> 00:01:27.473
+columns of the table move with them. There are
+sixty rotations.
+
+19
+00:01:29.223 --> 00:01:33.153
+If we turn around one axis, by a fifth of a
+turn, the column of this axis
+
+20
+00:01:33.153 --> 00:01:36.814
+is at rest, and the other five columns run in
+a circle. If we take a
+
+21
+00:01:36.814 --> 00:01:40.079
+third of a turn, there are two circles of
+three columns.
+
+22
+00:01:41.829 --> 00:01:45.189
+And the code stays the same. We take a pattern
+of the code,
+
+23
+00:01:45.189 --> 00:01:48.548
+we turn the icosahedron, and we find again a
+pattern of the
+
+24
+00:01:48.548 --> 00:01:51.247
+code. It works for all the sixty rotations.
+
+25
+00:01:53.600 --> 00:01:57.389
+And the four rows? They are the four numbers
+of a very small world,
+
+26
+00:01:57.389 --> 00:02:01.292
+where one plus one is zero. There is zero,
+there is one, there is the
+
+27
+00:02:01.292 --> 00:02:04.653
+golden number, and there is its square. And
+that's all.
+
+28
+00:02:06.403 --> 00:02:09.257
+So the golden number is in the columns, with
+the
+
+29
+00:02:09.257 --> 00:02:11.886
+icosahedron, and it is also in the rows.
+
+30
+00:02:14.233 --> 00:02:19.814
+With this table we can build the Leech
+lattice, a crystal in twenty four
+
+31
+00:02:19.814 --> 00:02:24.559
+dimensions. In it, every ball touches 196 560
+other balls.
+
+32
+00:02:26.309 --> 00:02:30.264
+The rotations of the icosahedron move this
+crystal, but some of its points
+
+33
+00:02:30.264 --> 00:02:34.111
+stay at rest. They are the tables where every
+row has six equal numbers.
+
+34
+00:02:34.111 --> 00:02:37.460
+They make a small crystal with four
+dimensions, called D4.
+
+35
+00:02:39.800 --> 00:02:43.704
+Now we turn the question around. We forget the
+columns, and we forget the
+
+36
+00:02:43.704 --> 00:02:47.448
+icosahedron. We look only at the small
+crystal. Which movements of the
+
+37
+00:02:47.448 --> 00:02:51.014
+large crystal leave every point of the small
+one at its place?
+
+38
+00:02:52.764 --> 00:02:56.000
+The answer is beautiful. Only the sixty
+rotations
+
+39
+00:02:56.000 --> 00:02:58.693
+of the icosahedron, and nothing else.
+
+40
+00:03:01.033 --> 00:03:04.660
+To see why, we use the crosses. Every cross is
+a short arrow in
+
+41
+00:03:04.660 --> 00:03:08.228
+the large crystal, and it makes a shadow on
+the small one. The
+
+42
+00:03:08.228 --> 00:03:11.126
+six crosses of a row have all the same shadow.
+
+43
+00:03:12.876 --> 00:03:17.189
+So our movement can only exchange the six
+crosses of every row. But
+
+44
+00:03:17.189 --> 00:03:21.109
+it could do it in four different ways, one for
+every row.
+
+45
+00:03:22.859 --> 00:03:27.341
+Then we look at the table with other
+coordinates, and every cross becomes one
+
+46
+00:03:27.341 --> 00:03:31.882
+single point. And we know that five points of
+a row decide the other three. So
+
+47
+00:03:31.882 --> 00:03:35.566
+if one row moves, the other rows must move in
+the same way.
+
+48
+00:03:37.316 --> 00:03:41.472
+There is only one permutation for all the
+rows. There are seven hundred and
+
+49
+00:03:41.472 --> 00:03:45.546
+twenty ways to exchange six columns, and the
+code accepts only sixty.
+
+50
+00:03:47.900 --> 00:03:52.281
+We can also go in the other direction. We take
+a symmetry of the small
+
+51
+00:03:52.281 --> 00:03:56.787
+crystal. Can we continue it in the large one?
+The small crystal has 1152
+
+52
+00:03:56.787 --> 00:04:00.479
+symmetries, and the answer is yes for exactly
+one half.
+
+53
+00:04:02.229 --> 00:04:05.826
+Between the points of D4 there are three kinds
+of holes, and a
+
+54
+00:04:05.826 --> 00:04:09.423
+symmetry can exchange them. If the exchange is
+even, the large
+
+55
+00:04:09.423 --> 00:04:12.167
+crystal says yes. If it is odd, it says no.
+
+56
+00:04:13.917 --> 00:04:18.825
+If a symmetry can be continued, there are
+sixty ways to do it, one for
+
+57
+00:04:18.825 --> 00:04:23.212
+every rotation. And so there are 34 560
+movements in total.
+
+58
+00:04:24.962 --> 00:04:28.494
+The simplest no is also the smallest movement.
+We change the
+
+59
+00:04:28.494 --> 00:04:31.629
+sign of one row, and the large crystal is
+broken.
+
+60
+00:04:33.967 --> 00:04:38.707
+And the other groups of eight points? The
+sixty rotations divide them into thirty
+
+61
+00:04:38.707 --> 00:04:43.388
+two families. The crosses are the smallest
+families. There are four of them, one
+
+62
+00:04:43.388 --> 00:04:47.383
+for every row, and each one has six crosses,
+one for every axis.
+
+63
+00:04:49.133 --> 00:04:53.206
+The other families have fifteen, or thirty, or
+sixty members.
+
+64
+00:04:55.567 --> 00:04:59.523
+Now a small game. Somebody gives us the twenty
+four crosses, in disorder,
+
+65
+00:04:59.523 --> 00:05:03.349
+and doesn't tell us the rows. Can we find the
+small crystal again?
+
+66
+00:05:05.099 --> 00:05:08.210
+Yes, and we need only the angles. We take one
+cross, and we
+
+67
+00:05:08.210 --> 00:05:11.426
+measure it against the others. With five of
+them, the product
+
+68
+00:05:11.426 --> 00:05:13.943
+is two. With the other eighteen, it is one.
+
+69
+00:05:15.693 --> 00:05:18.992
+The five are the ones of the same row. So the
+four rows come
+
+70
+00:05:18.992 --> 00:05:22.375
+back, and with them the small crystal in four
+dimensions.
+
+71
+00:05:24.733 --> 00:05:28.742
+And then, are they really the crosses of our
+table? For this, there is a
+
+72
+00:05:28.742 --> 00:05:32.806
+second test. We combine every cross with the
+sum of its row, and with the
+
+73
+00:05:32.806 --> 00:05:36.508
+sum of all. In this way we find a long vector
+for every cross.
+
+74
+00:05:38.258 --> 00:05:42.082
+These twenty four vectors are perpendicular to
+each other. They are the
+
+75
+00:05:42.082 --> 00:05:46.067
+twenty four directions of the table. If the
+large crystal puts all of them
+
+76
+00:05:46.067 --> 00:05:49.386
+in the same class, then yes, we have exactly
+our crosses.
+
+77
+00:05:51.136 --> 00:05:55.609
+And how many tables like this are there? In
+one Golay code, there are one hundred and
+
+78
+00:05:55.609 --> 00:06:00.081
+seventy thousand and sixteen ways to divide
+the twenty four points in four good rows.
+
+79
+00:06:00.081 --> 00:06:03.909
+And each of them has one thousand four hundred
+and forty symmetries.
+
+80
+00:06:06.267 --> 00:06:10.493
+And if the second test says no? Maybe there
+are other families of twenty four
+
+81
+00:06:10.493 --> 00:06:14.499
+vectors, with the same angles, in a different
+place of the large crystal.
+
+82
+00:06:14.499 --> 00:06:18.097
+Nobody has given this list here, and it is the
+next question.
+
+83
+00:06:20.433 --> 00:06:23.466
+Remove one point, and a cross appears. Turn an
+
+84
+00:06:23.466 --> 00:06:26.748
+icosahedron, and all the crosses turn with it.

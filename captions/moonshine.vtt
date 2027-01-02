@@ -1,0 +1,407 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:06.515
+196 884. In 1978, John McKay found this number
+in the theory of modular functions.
+
+2
+00:00:06.515 --> 00:00:11.694
+And he knew another number, smaller by one,
+that belongs to the Monster.
+
+3
+00:00:13.444 --> 00:00:18.172
+The Monster is a gigantic group of symmetries.
+Nobody could say why these two
+
+4
+00:00:18.172 --> 00:00:22.965
+worlds should meet. The idea seemed so crazy
+that it was called Moonshine.
+
+5
+00:00:24.715 --> 00:00:27.595
+In this film we count up to this number with
+our
+
+6
+00:00:27.595 --> 00:00:30.605
+hands. And then we let an icosahedron turn it.
+
+7
+00:00:39.467 --> 00:00:43.275
+We take a table with twenty four boxes. In
+every box we can put some
+
+8
+00:00:43.275 --> 00:00:47.028
+piles of stones. And together with the table
+we take a point of the
+
+9
+00:00:47.028 --> 00:00:50.639
+Leech lattice, the famous crystal in twenty
+four dimensions.
+
+10
+00:00:52.389 --> 00:00:57.099
+Two stones in the same box can be one pile of
+two, or two piles of one. For us
+
+11
+00:00:57.099 --> 00:01:01.214
+they are different. Mathematicians call these
+piles a partition.
+
+12
+00:01:02.964 --> 00:01:06.106
+The point and the stones together make a card.
+Every card has
+
+13
+00:01:06.106 --> 00:01:09.248
+a degree. We count the stones, we add one half
+of the squared
+
+14
+00:01:09.248 --> 00:01:11.661
+length of the point, and we take away one.
+
+15
+00:01:13.411 --> 00:01:17.136
+If the degree is zero, we throw the card away.
+There are exactly
+
+16
+00:01:17.136 --> 00:01:20.762
+twenty four cards of this kind, with one stone
+in one box.
+
+17
+00:01:23.100 --> 00:01:27.127
+How many cards have degree one? If the point
+is at the centre, we need two
+
+18
+00:01:27.127 --> 00:01:30.750
+stones. We can put them in three hundred and
+twenty four ways.
+
+19
+00:01:32.500 --> 00:01:38.169
+If there are no stones, we need the shortest
+points of the crystal. They are
+
+20
+00:01:38.169 --> 00:01:43.268
+196 560. We add the two numbers, and here is
+the number of McKay.
+
+21
+00:01:45.018 --> 00:01:48.787
+At degree two, the cards are more than twenty
+one millions. And it goes
+
+22
+00:01:48.787 --> 00:01:52.609
+on like this. At every degree, they are as
+many as the dimensions of the
+
+23
+00:01:52.609 --> 00:01:55.566
+Moonshine module, the space where the Monster
+acts.
+
+24
+00:01:57.900 --> 00:02:02.499
+A physicist can read the cards in another way.
+They are like the states of a string.
+
+25
+00:02:02.499 --> 00:02:06.690
+The point says how the string moves, and the
+stones say how it vibrates.
+
+26
+00:02:08.440 --> 00:02:11.493
+The Moonshine module is built from this
+string, with one more
+
+27
+00:02:11.493 --> 00:02:14.695
+step. The step changes the states of degree
+zero, but at all the
+
+28
+00:02:14.695 --> 00:02:17.296
+other degrees the number of states is the
+same.
+
+29
+00:02:19.633 --> 00:02:23.718
+And now the icosahedron. We put the boxes in
+six columns, one for
+
+30
+00:02:23.718 --> 00:02:27.613
+every axis of the icosahedron. When the
+icosahedron turns, the
+
+31
+00:02:27.613 --> 00:02:30.880
+columns move, and one card becomes another
+card.
+
+32
+00:02:32.630 --> 00:02:36.978
+If we take half a turn, two columns are at
+rest, and the other four exchange their
+
+33
+00:02:36.978 --> 00:02:41.152
+places in pairs. If we take a fifth of a turn,
+only one column is at rest.
+
+34
+00:02:42.902 --> 00:02:45.774
+There are sixty rotations. For each of them we
+ask a
+
+35
+00:02:45.774 --> 00:02:48.510
+simple question. How many cards don't change?
+
+36
+00:02:50.867 --> 00:02:54.656
+We take a third of a turn. The six columns
+make two circles of three.
+
+37
+00:02:54.656 --> 00:02:58.500
+If a card doesn't change, the three columns of
+a circle must be equal.
+
+38
+00:02:58.500 --> 00:03:01.606
+So we can choose only two columns, with eight
+boxes.
+
+39
+00:03:03.356 --> 00:03:07.153
+And what is left of the Leech lattice? It is a
+crystal in eight
+
+40
+00:03:07.153 --> 00:03:11.441
+dimensions, E8, and it is only larger, by the
+square root of three.
+
+41
+00:03:13.191 --> 00:03:16.674
+We count these cards, and we find a famous
+series, the cubic root of the
+
+42
+00:03:16.674 --> 00:03:20.109
+modular function. It starts with one, and then
+there is two hundred and
+
+43
+00:03:20.109 --> 00:03:23.261
+forty eight, the dimension of the largest
+exceptional group.
+
+44
+00:03:25.600 --> 00:03:29.021
+In the Monster we can find sixty elements that
+multiply like our
+
+45
+00:03:29.021 --> 00:03:32.281
+rotations. And for each element, Moonshine
+gives a series. We
+
+46
+00:03:32.281 --> 00:03:35.809
+compare the series, for the half turn, for the
+third of a turn and
+
+47
+00:03:35.809 --> 00:03:38.785
+for the fifth of a turn. They are the same as
+ours.
+
+48
+00:03:40.535 --> 00:03:43.761
+So for these sixty rotations, the cards and
+the Moonshine
+
+49
+00:03:43.761 --> 00:03:46.955
+module are the same representation, at every
+degree.
+
+50
+00:03:48.705 --> 00:03:52.905
+But this is true for sixty symmetries, and not
+for the whole Monster. And the
+
+51
+00:03:52.905 --> 00:03:56.973
+module has also a kind of multiplication, and
+our cards don't know it.
+
+52
+00:03:59.333 --> 00:04:03.967
+With the cards we can ask a finer question. We
+choose a card, and we look for the
+
+53
+00:04:03.967 --> 00:04:08.107
+rotations that don't change it. There are only
+six possible answers.
+
+54
+00:04:09.857 --> 00:04:14.036
+Some cards don't change with any of the sixty
+rotations. For some other cards
+
+55
+00:04:14.036 --> 00:04:18.107
+there are ten rotations, or six, or four, or
+two. But for most of the cards
+
+56
+00:04:18.107 --> 00:04:21.614
+there is only one, and it is the rotation that
+does nothing.
+
+57
+00:04:23.364 --> 00:04:28.531
+These last cards come in full families of
+sixty. At degree one there are 2352
+
+58
+00:04:28.531 --> 00:04:33.814
+families. At degree two, they are already more
+than three hundred thousand.
+
+59
+00:04:36.167 --> 00:04:40.373
+Can a larger group of the Monster move the
+same cards? At degree one,
+
+60
+00:04:40.373 --> 00:04:44.275
+yes. Our sixty rotations are inside a group
+with one hundred and
+
+61
+00:04:44.275 --> 00:04:47.817
+twenty elements, and the cards can follow all
+of them.
+
+62
+00:04:49.567 --> 00:04:53.029
+At degree two, no. We can count the cards that
+don't move,
+
+63
+00:04:53.029 --> 00:04:56.610
+as before. But for one of the new elements,
+the Monster asks
+
+64
+00:04:56.610 --> 00:04:59.307
+for a number less than zero. Minus eight.
+
+65
+00:05:01.056 --> 00:05:06.004
+And in a game of cards, this is impossible. We
+can have no fixed cards, or many.
+
+66
+00:05:06.004 --> 00:05:10.584
+But we can't have minus eight. One small sign,
+and the door is closed.
+
+67
+00:05:12.933 --> 00:05:16.304
+There is also another possibility. In the
+Monster there is an
+
+68
+00:05:16.304 --> 00:05:20.007
+element of order nineteen that doesn't disturb
+our sixty rotations.
+
+69
+00:05:20.007 --> 00:05:23.241
+We can do first one, and then the other, in
+any order.
+
+70
+00:05:24.991 --> 00:05:28.998
+At degree one, if we look only at the numbers,
+there are forty eight thousand
+
+71
+00:05:28.998 --> 00:05:33.005
+and seventy six possible kinds of games for
+the icosahedron. How many of them
+
+72
+00:05:33.005 --> 00:05:36.273
+can also turn by nineteen? Only one hundred
+and fifty one.
+
+73
+00:05:38.023 --> 00:05:41.779
+Our game with the six columns is not one of
+them. So it is a game
+
+74
+00:05:41.779 --> 00:05:44.976
+for the icosahedron, and not for this larger
+group.
+
+75
+00:05:46.726 --> 00:05:50.019
+It's not a defect. When the sixty rotations
+play alone, they are
+
+76
+00:05:50.019 --> 00:05:52.843
+more free, and there are many more games for
+them.
+
+77
+00:05:55.200 --> 00:05:59.187
+And at the higher degrees? There, the numbers
+alone don't say yes or
+
+78
+00:05:59.187 --> 00:06:03.175
+no so quickly. Which groups can play at every
+degree, with the cards
+
+79
+00:06:03.175 --> 00:06:06.298
+or with other objects, is still an open
+question.
+
+80
+00:06:08.633 --> 00:06:12.813
+A gigantic number, a table with six columns,
+and an icosahedron that
+
+81
+00:06:12.813 --> 00:06:17.054
+turns. The Monster is very far from our eyes.
+But we can see sixty of
+
+82
+00:06:17.054 --> 00:06:20.561
+its symmetries here, in a game with cards and
+stones.
