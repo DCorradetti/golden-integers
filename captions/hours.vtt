@@ -1,0 +1,382 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.870
+A clock has twelve hours. If we go forward one
+hour at a time, we visit
+
+2
+00:00:04.870 --> 00:00:08.476
+all of them, and after twelve steps we are at
+the beginning.
+
+3
+00:00:10.226 --> 00:00:13.639
+Now imagine another clock. It also has twelve
+hours, but they
+
+4
+00:00:13.639 --> 00:00:17.052
+are on two rings of six. To visit all of them
+we need another
+
+5
+00:00:17.052 --> 00:00:19.988
+movement, that jumps from one ring to the
+other.
+
+6
+00:00:21.738 --> 00:00:25.099
+In this film, these two clocks are hidden in
+two sets of
+
+7
+00:00:25.099 --> 00:00:28.700
+triangles. From outside the two sets look very
+similar. Each
+
+8
+00:00:28.700 --> 00:00:31.771
+of them has seven hundred and twenty
+triangles.
+
+9
+00:00:41.167 --> 00:00:44.558
+We take a triangle with a base of length one,
+and two equal
+
+10
+00:00:44.558 --> 00:00:48.122
+sides. If the base does not move, and the two
+sides keep their
+
+11
+00:00:48.122 --> 00:00:51.304
+length, the third corner can only move on a
+sphere.
+
+12
+00:00:53.054 --> 00:00:57.134
+But we do not accept every position. The
+corner must be an icosian, one
+
+13
+00:00:57.134 --> 00:01:00.754
+of the quaternions that we can build with the
+symmetries of the
+
+14
+00:01:00.754 --> 00:01:04.451
+icosahedron. Then only a finite number of
+positions is left.
+
+15
+00:01:06.201 --> 00:01:10.471
+If the squared side is thirteen, we find seven
+hundred and twenty positions.
+
+16
+00:01:10.471 --> 00:01:14.316
+And if it is twenty two, we find again seven
+hundred and twenty.
+
+17
+00:01:17.233 --> 00:01:20.903
+We can turn the sphere. The icosahedron has
+sixty rotations, and
+
+18
+00:01:20.903 --> 00:01:24.248
+every rotation sends good positions to good
+positions.
+
+19
+00:01:25.998 --> 00:01:29.243
+So the points are divided in families of
+sixty. Seven hundred
+
+20
+00:01:29.243 --> 00:01:32.169
+and twenty, divided by sixty, is twelve. We
+have twelve
+
+21
+00:01:32.169 --> 00:01:35.185
+families in the first set, and twelve in the
+second.
+
+22
+00:01:36.935 --> 00:01:41.036
+These are the twelve hours. But we do not see
+any difference yet.
+
+23
+00:01:43.933 --> 00:01:48.885
+How do we go from one hour to the next? We
+take another icosian, and we call it q.
+
+24
+00:01:48.885 --> 00:01:53.362
+Two corners x and y are connected, if x times
+q is equal to q times y.
+
+25
+00:01:55.112 --> 00:01:59.026
+The point q must be on a sphere that we
+choose. If its
+
+26
+00:01:59.026 --> 00:02:02.683
+squared length is 3 + φ, there are 1440
+points.
+
+27
+00:02:04.433 --> 00:02:07.417
+And then every family is connected with
+exactly two
+
+28
+00:02:07.417 --> 00:02:10.710
+others. One on each side, like the hours of a
+clock.
+
+29
+00:02:13.600 --> 00:02:17.187
+Now we follow the connections. In the first
+set, we visit all the
+
+30
+00:02:17.187 --> 00:02:20.362
+twelve families, and we come back. There is
+one ring.
+
+31
+00:02:22.112 --> 00:02:26.655
+In the second set, after only six steps we are
+already at the beginning. The other
+
+32
+00:02:26.655 --> 00:02:30.838
+six families are on another ring. So the two
+sets are really different.
+
+33
+00:02:32.588 --> 00:02:35.804
+To jump from one ring to the other, we use a
+second sphere,
+
+34
+00:02:35.804 --> 00:02:38.835
+with squared length two. It has six hundred
+points.
+
+35
+00:02:41.733 --> 00:02:46.080
+But there is a problem. To multiply two
+quaternions, we must know left
+
+36
+00:02:46.080 --> 00:02:50.056
+and right. What can we do, if we can only
+measure distances?
+
+37
+00:02:51.806 --> 00:02:56.072
+It is enough. We take five points. Zero, one,
+x, y and q. The equation with
+
+38
+00:02:56.072 --> 00:03:00.076
+the products becomes two conditions on the
+distances between them.
+
+39
+00:03:01.826 --> 00:03:05.876
+For a single q the answer can be wrong,
+because a figure and its mirror image
+
+40
+00:03:05.876 --> 00:03:09.873
+have the same distances. But then another
+point of the same sphere gives the
+
+41
+00:03:09.873 --> 00:03:13.490
+product. So if we look at the whole sphere,
+the answer is right.
+
+42
+00:03:16.400 --> 00:03:20.309
+We lose also another thing. We see that two
+hours are connected, but we
+
+43
+00:03:20.309 --> 00:03:23.753
+do not know which one comes before. The ring
+has no arrow.
+
+44
+00:03:25.503 --> 00:03:29.890
+So we make double steps, always in the same
+direction, and we count the pieces.
+
+45
+00:03:29.890 --> 00:03:34.027
+The single ring breaks in two pieces. The
+other figure breaks in four.
+
+46
+00:03:35.777 --> 00:03:39.553
+With triple steps, both of them break in
+three. If we do this for every number
+
+47
+00:03:39.553 --> 00:03:42.998
+of steps, we can recognise the group, and we
+never need the arrow.
+
+48
+00:03:45.900 --> 00:03:49.049
+Why do we say a group? Because the hours can
+be added. And
+
+49
+00:03:49.049 --> 00:03:51.743
+this group comes from a very different place.
+
+50
+00:03:53.493 --> 00:03:56.964
+Every whole number is a product of primes in
+only one way. With the
+
+51
+00:03:56.964 --> 00:04:00.694
+golden integers this is still true, if we do
+not count the units. But if
+
+52
+00:04:00.694 --> 00:04:03.794
+we add the square root of −51, it is not true
+any more.
+
+53
+00:04:05.544 --> 00:04:08.914
+The ideal class group measures this failure.
+With minus fifty
+
+54
+00:04:08.914 --> 00:04:12.284
+one, it is one ring of twelve. With minus
+eighty seven, it is
+
+55
+00:04:12.284 --> 00:04:15.076
+made of two and six. These are our two clocks.
+
+56
+00:04:17.967 --> 00:04:22.472
+Now we go into a quasicrystal. Its points are
+icosians too. Every icosian has
+
+57
+00:04:22.472 --> 00:04:27.035
+a second position, where the square root of
+five changes its sign. We keep the
+
+58
+00:04:27.035 --> 00:04:30.678
+point, if this second position is not far from
+the centre.
+
+59
+00:04:32.428 --> 00:04:36.494
+The second position of our triangles is too
+large. So we multiply all
+
+60
+00:04:36.494 --> 00:04:40.619
+the points by a power of φ. One of the two
+figures becomes larger, and
+
+61
+00:04:40.619 --> 00:04:44.228
+the other becomes smaller, until it is inside
+the window.
+
+62
+00:04:45.978 --> 00:04:50.376
+So one finite region of the quasicrystal
+contains everything that we need. And
+
+63
+00:04:50.376 --> 00:04:54.291
+its radius grows only in proportion to the
+number under the root.
+
+64
+00:04:57.200 --> 00:05:00.770
+We can also make small errors. The squared
+distances are golden
+
+65
+00:05:00.770 --> 00:05:04.624
+integers, and in this region they cannot be
+very near to each other.
+
+66
+00:05:04.624 --> 00:05:08.217
+So for every measure, we choose the nearest
+possible value.
+
+67
+00:05:09.967 --> 00:05:12.408
+And when the group becomes larger, the error
+that
+
+68
+00:05:12.408 --> 00:05:14.551
+we can accept does not become smaller.
+
+69
+00:05:17.467 --> 00:05:20.491
+We do not even need to mark the centre. For
+every point, we
+
+70
+00:05:20.491 --> 00:05:23.566
+add the squared distances from all the others.
+The centre is
+
+71
+00:05:23.566 --> 00:05:25.866
+the point where the sum is the smallest.
+
+72
+00:05:28.767 --> 00:05:33.314
+Points on spheres and ideal classes have been
+studied together for a long time.
+
+73
+00:05:33.314 --> 00:05:37.594
+Here we ask how much of this is left, when we
+know only the distances.
+
+74
+00:05:39.344 --> 00:05:43.066
+And if some points are lost, and we do not
+know where the centre is? Then we
+
+75
+00:05:43.066 --> 00:05:46.500
+would like to find the group again. But this
+is an open question.
+
+76
+00:05:49.400 --> 00:05:53.921
+Two sets of triangles, with the same number of
+points and the same number of families.
+
+77
+00:05:53.921 --> 00:05:58.009
+But if we walk from one family to the next, we
+find two different clocks.
