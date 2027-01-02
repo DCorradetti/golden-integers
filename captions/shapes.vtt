@@ -1,0 +1,441 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.506
+One object and two lamps. Every lamp makes a
+shadow on its wall. The
+
+2
+00:00:04.506 --> 00:00:07.831
+shadows are different, but they come from the
+same object.
+
+3
+00:00:09.581 --> 00:00:12.528
+Now we close the door, and we can see only the
+first
+
+4
+00:00:12.528 --> 00:00:15.329
+wall. What can we say about the other shadow?
+
+5
+00:00:17.079 --> 00:00:20.152
+It seems natural to answer that we know
+something. The
+
+6
+00:00:20.152 --> 00:00:22.735
+object is the same, after all. Let's see.
+
+7
+00:00:31.600 --> 00:00:35.600
+Our object is a point in a space with fifty
+four dimensions, the
+
+8
+00:00:35.600 --> 00:00:39.287
+golden Albert algebra. Its coordinates are
+golden integers,
+
+9
+00:00:39.287 --> 00:00:42.599
+numbers made with one and with the golden
+number.
+
+10
+00:00:44.349 --> 00:00:48.252
+And a golden integer has two lives. In the
+first life the square root
+
+11
+00:00:48.252 --> 00:00:52.099
+of five is positive, in the second life it is
+negative. So one point
+
+12
+00:00:52.099 --> 00:00:55.347
+six one eight becomes minus zero point six one
+eight.
+
+13
+00:00:57.097 --> 00:01:00.731
+Everything happens twice. The same point has
+one shadow in the first
+
+14
+00:01:00.731 --> 00:01:04.561
+world, and one shadow in the second world.
+These are our two walls.
+
+15
+00:01:06.311 --> 00:01:09.712
+It isn't a trick. The golden number and its
+partner solve the same
+
+16
+00:01:09.712 --> 00:01:13.312
+equation, and algebra alone can't tell us
+which one is the first.
+
+17
+00:01:15.667 --> 00:01:18.864
+What does a shadow look like? For our special
+points it has
+
+18
+00:01:18.864 --> 00:01:21.953
+two lengths, like an ellipse. We aren't
+interested in the
+
+19
+00:01:21.953 --> 00:01:24.913
+size, so we ask that the two lengths have sum
+one.
+
+20
+00:01:26.663 --> 00:01:31.006
+If they are equal, the shape is round. If one
+is almost zero, the shape
+
+21
+00:01:31.006 --> 00:01:35.049
+is almost a segment. Between the two there are
+all the others.
+
+22
+00:01:36.799 --> 00:01:41.072
+This is what we want to compare, only the
+shape. A very large shadow
+
+23
+00:01:41.072 --> 00:01:44.716
+and a very small shadow can have exactly the
+same one.
+
+24
+00:01:47.067 --> 00:01:50.380
+Let's start with the smallest case. Here there
+are only three
+
+25
+00:01:50.380 --> 00:01:53.584
+shadows, the three planes of the coordinates.
+Above each of
+
+26
+00:01:53.584 --> 00:01:56.278
+them there are one hundred and twenty points.
+
+27
+00:01:58.028 --> 00:02:01.684
+And in both worlds the two lengths are equal,
+one half and one half.
+
+28
+00:02:01.684 --> 00:02:05.339
+If you see the first wall, you know everything
+about the second one.
+
+29
+00:02:05.339 --> 00:02:08.170
+It's as if the two lamps were in the same
+place.
+
+30
+00:02:09.920 --> 00:02:14.105
+We can also measure it. Take the sum of the
+squares of the two lengths. Here it is
+
+31
+00:02:14.105 --> 00:02:17.980
+one half, and there it is one half. The
+product is one quarter, always.
+
+32
+00:02:20.333 --> 00:02:24.511
+Then we take larger points. The shadows are
+more and more, with many different
+
+33
+00:02:24.511 --> 00:02:28.581
+shapes. Every point gives one pair, and we
+draw it as a dot. The first shape
+
+34
+00:02:28.581 --> 00:02:32.045
+tells how far to the right, the second shape
+tells how high.
+
+35
+00:02:33.795 --> 00:02:37.265
+When the points become very large, the picture
+becomes the picture
+
+36
+00:02:37.265 --> 00:02:40.472
+of two dice. The two walls forget each other.
+If you know the
+
+37
+00:02:40.472 --> 00:02:43.403
+first shape, you know nothing about the second
+one.
+
+38
+00:02:45.153 --> 00:02:48.948
+Our product shows it too. In the limit it has
+mean eighty one over one hundred
+
+39
+00:02:48.948 --> 00:02:52.403
+and sixty nine. This is nine thirteenths,
+multiplied by itself. For two
+
+40
+00:02:52.403 --> 00:02:56.156
+independent things, the mean of the product is
+the product of the means.
+
+41
+00:02:57.906 --> 00:03:02.459
+And this isn't obvious. The two shadows are
+made with the same whole numbers. They
+
+42
+00:03:02.459 --> 00:03:06.817
+could keep a secret agreement, also for very
+large points. But they don't.
+
+43
+00:03:09.167 --> 00:03:12.142
+But what is the law of one shape? There is a
+very simple
+
+44
+00:03:12.142 --> 00:03:15.064
+recipe. We take twenty four numbers by chance,
+a random
+
+45
+00:03:15.064 --> 00:03:17.917
+direction in a space with twenty four
+dimensions.
+
+46
+00:03:19.667 --> 00:03:22.794
+We write them as two rows with three
+quaternions. Then we
+
+47
+00:03:22.794 --> 00:03:26.005
+multiply this table by itself, and the shape
+is ready.
+
+48
+00:03:27.755 --> 00:03:31.338
+In the recipe there is no golden number, and
+no whole number.
+
+49
+00:03:31.338 --> 00:03:34.584
+Very large points look like points taken by
+chance.
+
+50
+00:03:36.334 --> 00:03:40.448
+It's like on a beach. If we have nine grains
+of sand, we see how they are
+
+51
+00:03:40.448 --> 00:03:44.024
+placed. If we have a million of them, we see
+only the sand.
+
+52
+00:03:46.367 --> 00:03:48.702
+Let's look at the difference between the two
+
+53
+00:03:48.702 --> 00:03:51.235
+lengths. We take many shapes, and we count.
+
+54
+00:03:52.985 --> 00:03:56.649
+A difference near zero is rare, so the perfect
+circle is rare. And
+
+55
+00:03:56.649 --> 00:04:00.092
+a difference near one is rare too, so the
+segment is rare. The
+
+56
+00:04:00.092 --> 00:04:03.174
+square of the difference has mean five
+thirteenths.
+
+57
+00:04:04.924 --> 00:04:08.242
+Why is the circle so rare? Because five
+different numbers must
+
+58
+00:04:08.242 --> 00:04:11.881
+become zero at the same moment. Chance can do
+it for one of them, or
+
+59
+00:04:11.881 --> 00:04:14.967
+for two. But for all the five together, almost
+never.
+
+60
+00:04:17.333 --> 00:04:21.307
+Or we look at one number on the diagonal of
+the shape. There are three of
+
+61
+00:04:21.307 --> 00:04:25.258
+them, with sum one, so the mean is one third.
+But we know much more.
+
+62
+00:04:27.008 --> 00:04:30.455
+Take eleven numbers by chance between zero and
+one, and put them
+
+63
+00:04:30.455 --> 00:04:33.398
+in order. The fourth one has exactly the same
+law.
+
+64
+00:04:35.148 --> 00:04:39.608
+It's a strange meeting. On one side there are
+quaternions, and a space with fifty
+
+65
+00:04:39.608 --> 00:04:43.933
+four dimensions. On the other side there are
+only eleven numbers in a row.
+
+66
+00:04:46.267 --> 00:04:49.471
+There is also a whole number that measures
+every point, its
+
+67
+00:04:49.471 --> 00:04:52.621
+height. And the two worlds divide it. One part
+goes to the
+
+68
+00:04:52.621 --> 00:04:55.532
+first world, and the rest goes to the second
+one.
+
+69
+00:04:57.282 --> 00:05:00.986
+How large is the first part? Take twenty three
+numbers by chance, and
+
+70
+00:05:00.986 --> 00:05:04.690
+choose the one in the middle. In the limit,
+this is the law. The mean
+
+71
+00:05:04.690 --> 00:05:07.517
+is one half, and a very unfair division is
+rare.
+
+72
+00:05:09.267 --> 00:05:12.775
+So we have three things, the fraction and the
+two shapes. For large
+
+73
+00:05:12.775 --> 00:05:15.852
+heights, none of them knows anything about the
+others.
+
+74
+00:05:17.602 --> 00:05:21.357
+And twenty three is one less than twenty four.
+It's always the same space
+
+75
+00:05:21.357 --> 00:05:24.744
+with twenty four dimensions, and we see it
+from another side.
+
+76
+00:05:27.100 --> 00:05:30.174
+How many points have a given height? The
+number grows like
+
+77
+00:05:30.174 --> 00:05:33.035
+the height to the power twenty three. If the
+height is
+
+78
+00:05:33.035 --> 00:05:35.776
+double, we multiply by more than eight
+million.
+
+79
+00:05:37.526 --> 00:05:41.553
+There is a correction, and it depends on the
+divisors. It goes up and
+
+80
+00:05:41.553 --> 00:05:45.480
+down with arithmetic, but it's always between
+two fixed bounds.
+
+81
+00:05:47.230 --> 00:05:50.910
+Only here the golden integers come back. The
+large picture belongs
+
+82
+00:05:50.910 --> 00:05:54.059
+to chance, and the arithmetic is in the small
+waves.
+
+83
+00:05:56.400 --> 00:06:00.449
+One question is open. Above the same shadow
+there can be many points, and we have
+
+84
+00:06:00.449 --> 00:06:04.548
+counted all of them. So a shadow with many
+points is counted many times. It's like
+
+85
+00:06:04.548 --> 00:06:08.247
+in a city, where we can count the people, or
+we can count the houses.
+
+86
+00:06:09.997 --> 00:06:14.213
+If we count every shadow only once, is the law
+the same? We don't know yet.
+
+87
+00:06:16.567 --> 00:06:20.915
+One object and two lamps. When the object is
+small, one shadow tells us
+
+88
+00:06:20.915 --> 00:06:24.839
+everything. When it's large, every wall tells
+its own story.
+
+89
+00:06:26.589 --> 00:06:30.457
+The two stories follow the same law, but they
+never speak to each other.

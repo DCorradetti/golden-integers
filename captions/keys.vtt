@@ -1,0 +1,429 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.481
+On this table there are five keys. On the
+other side of the
+
+2
+00:00:04.481 --> 00:00:08.062
+room there are five doors. The same number. So
+it's natural
+
+3
+00:00:08.062 --> 00:00:10.800
+to think that every key has its own door.
+
+4
+00:00:12.550 --> 00:00:16.256
+But nobody wrote a name on them. We can only
+move the room, and look.
+
+5
+00:00:16.256 --> 00:00:19.621
+If a key and a door always move together, they
+are a pair.
+
+6
+00:00:21.371 --> 00:00:26.043
+And if one day all the doors stay where they
+are, and the keys change places? Then
+
+7
+00:00:26.043 --> 00:00:30.394
+no key belongs to a door. The number was
+right, but there was no secret.
+
+8
+00:00:39.233 --> 00:00:43.326
+Our room is a space with fifty four
+dimensions, the golden Albert
+
+9
+00:00:43.326 --> 00:00:47.671
+algebra. There, a shadow can be the sum of two
+pieces. Sometimes only
+
+10
+00:00:47.671 --> 00:00:51.196
+in one way, sometimes in five, and sometimes
+in six.
+
+11
+00:00:52.946 --> 00:00:57.007
+These are our keys, the ways to divide a
+shadow. And above the
+
+12
+00:00:57.007 --> 00:01:01.265
+same shadow there are points of the large
+space, in groups of one
+
+13
+00:01:01.265 --> 00:01:04.594
+hundred and twenty. These groups are our
+doors.
+
+14
+00:01:06.344 --> 00:01:10.534
+The keys and the doors are always the same
+number. One and one,
+
+15
+00:01:10.534 --> 00:01:14.176
+five and five, six and six. Is there a good
+reason?
+
+16
+00:01:16.533 --> 00:01:20.162
+To move the room we use the symmetries of a
+famous object, the lattice of
+
+17
+00:01:20.162 --> 00:01:23.741
+Leech, written with quaternions. They are a
+little more than six hundred
+
+18
+00:01:23.741 --> 00:01:26.824
+thousand, and they belong to the group of Hall
+and Janko.
+
+19
+00:01:28.574 --> 00:01:32.647
+We choose one shadow, and we keep only the
+symmetries that leave it at rest.
+
+20
+00:01:32.647 --> 00:01:36.434
+They can still exchange the keys, and they can
+exchange the doors.
+
+21
+00:01:38.184 --> 00:01:41.713
+It's like when we turn a cube around one
+corner. The corner doesn't
+
+22
+00:01:41.713 --> 00:01:44.913
+move, but the three sides that meet there
+change places.
+
+23
+00:01:47.267 --> 00:01:51.143
+A shadow has two lengths, like an ellipse.
+Let's start with the easy
+
+24
+00:01:51.143 --> 00:01:54.870
+case, when the two lengths are equal. The
+shadow is a circle.
+
+25
+00:01:56.620 --> 00:02:00.815
+In a circle, every pair of perpendicular
+directions is good. And there is a
+
+26
+00:02:00.815 --> 00:02:05.066
+third direction, perpendicular to the circle.
+So to divide the shadow in two
+
+27
+00:02:05.066 --> 00:02:08.673
+pieces means to complete a frame, like the
+corner of a room.
+
+28
+00:02:10.423 --> 00:02:14.254
+In our lattice there are three hundred and
+fifteen short directions of
+
+29
+00:02:14.254 --> 00:02:17.647
+the first kind, and five hundred and twenty
+five frames. Every
+
+30
+00:02:17.647 --> 00:02:21.072
+direction belongs to five of them. Here are
+our five keys.
+
+31
+00:02:23.433 --> 00:02:26.920
+And now the trick. We look at the third
+direction with very poor
+
+32
+00:02:26.920 --> 00:02:30.025
+eyes, with only four numbers, zero, one, and
+two more. It
+
+33
+00:02:30.025 --> 00:02:33.053
+becomes a line, and this line has only five
+points.
+
+34
+00:02:34.803 --> 00:02:37.950
+Every point of this line opens one door. And
+every point is
+
+35
+00:02:37.950 --> 00:02:40.777
+also the place where three directions meet,
+the three
+
+36
+00:02:40.777 --> 00:02:43.800
+directions of one frame. So every point has
+one key.
+
+37
+00:02:45.550 --> 00:02:49.587
+The same small point gives us the key and the
+door. When we move the room, they
+
+38
+00:02:49.587 --> 00:02:53.209
+move together. Here the answer is yes, every
+key has its own door.
+
+39
+00:02:54.959 --> 00:02:58.460
+It's a very useful idea. When two lists are
+difficult to compare, we
+
+40
+00:02:58.460 --> 00:03:01.799
+look for a third thing, smaller, that explains
+both of them.
+
+41
+00:03:04.133 --> 00:03:07.132
+Now we take one of the two pieces, and we make
+it shorter,
+
+42
+00:03:07.132 --> 00:03:10.130
+with the golden number. The circle becomes an
+ellipse. The
+
+43
+00:03:10.130 --> 00:03:12.965
+keys are still five, and the doors are still
+five.
+
+44
+00:03:14.715 --> 00:03:18.725
+But one key is special. An ellipse has only
+two perpendicular axes, so
+
+45
+00:03:18.725 --> 00:03:22.734
+only one of the five ways has a right angle.
+This key never moves, and
+
+46
+00:03:22.734 --> 00:03:26.421
+there is one door that never moves. The other
+four are free.
+
+47
+00:03:28.767 --> 00:03:32.864
+Let's look at the four free keys and at the
+four free doors. A symmetry
+
+48
+00:03:32.864 --> 00:03:36.961
+exchanges them two by two, like a switch with
+four positions. And there
+
+49
+00:03:36.961 --> 00:03:40.501
+are two switches, one for the keys and one for
+the doors.
+
+50
+00:03:42.251 --> 00:03:45.787
+If there was a secret, when we move one
+switch, the other one would
+
+51
+00:03:45.787 --> 00:03:48.795
+move too. We do the calculation, and the two
+switches are
+
+52
+00:03:48.795 --> 00:03:51.948
+independent. All the sixteen combinations are
+possible.
+
+53
+00:03:53.698 --> 00:03:57.195
+So there is a symmetry that leaves all the
+doors at rest, and
+
+54
+00:03:57.195 --> 00:04:00.312
+moves the four keys. No key can have its own
+door.
+
+55
+00:04:02.062 --> 00:04:06.073
+It's like two clocks that come from the same
+factory. They have the same number
+
+56
+00:04:06.073 --> 00:04:09.673
+of hours, but nobody can read one of them by
+looking at the other.
+
+57
+00:04:12.033 --> 00:04:16.531
+Here is the complete list. Three hundred and
+fifteen circles of the first
+
+58
+00:04:16.531 --> 00:04:21.090
+kind, and the same number of the second kind,
+with five keys. One thousand
+
+59
+00:04:21.090 --> 00:04:24.852
+and eight circles with six keys. In all these
+cases, yes.
+
+60
+00:04:26.602 --> 00:04:29.620
+Then there are three thousand, one hundred and
+fifty
+
+61
+00:04:29.620 --> 00:04:32.946
+ellipses with five keys. And the answer is
+always no.
+
+62
+00:04:34.696 --> 00:04:38.746
+There are also many shadows with only one key
+and only one door. There the
+
+63
+00:04:38.746 --> 00:04:42.992
+question isn't interesting, because one thing
+can only go with one thing.
+
+64
+00:04:45.333 --> 00:04:48.973
+When we look with poor eyes, we find something
+else. There are eight
+
+65
+00:04:48.973 --> 00:04:52.756
+hundred and forty points where six directions
+meet, and not three.
+
+66
+00:04:54.506 --> 00:04:59.097
+We measure the angles between them. They are
+all equal. These are the six axes of an
+
+67
+00:04:59.097 --> 00:05:03.446
+icosahedron, hidden in the lattice of Leech,
+eight hundred and forty times.
+
+68
+00:05:05.196 --> 00:05:09.979
+Three directions at a right angle, or six
+directions like an icosahedron. Together,
+
+69
+00:05:09.979 --> 00:05:14.475
+the two families of points are one thousand,
+three hundred and sixty five. And
+
+70
+00:05:14.475 --> 00:05:18.529
+these are all the points of that small space.
+Nothing is left out.
+
+71
+00:05:20.867 --> 00:05:25.024
+Six axes make fifteen pairs. And every pair
+gives a frame, with the
+
+72
+00:05:25.024 --> 00:05:29.059
+sum, the difference, and the direction
+perpendicular to both.
+
+73
+00:05:30.809 --> 00:05:35.017
+But the frames are not fifteen. They are only
+five, and each of them comes
+
+74
+00:05:35.017 --> 00:05:39.338
+from three pairs, with no axis left alone. So
+the icosahedron brings its own
+
+75
+00:05:39.338 --> 00:05:42.886
+list of five, five ways to put six people at
+three tables.
+
+76
+00:05:44.636 --> 00:05:47.696
+The symmetries that keep one of these
+icosahedra are seven
+
+77
+00:05:47.696 --> 00:05:50.967
+hundred and twenty. Sixty of them come from
+the rotations, and
+
+78
+00:05:50.967 --> 00:05:54.013
+the other factor, twelve, comes from the
+quaternions.
+
+79
+00:05:56.367 --> 00:05:59.224
+Now imagine that somebody takes away the
+angles and the
+
+80
+00:05:59.224 --> 00:06:02.341
+lengths. We have only a list. Eight hundred
+and forty names,
+
+81
+00:06:02.341 --> 00:06:05.189
+and for each name its five ways to make the
+pairs.
+
+82
+00:06:06.939 --> 00:06:11.284
+Can we build the quaternions again from this
+list? We don't know yet.
+
+83
+00:06:13.034 --> 00:06:17.361
+If the answer is yes, then all the geometry
+was already inside a list of names. If
+
+84
+00:06:17.361 --> 00:06:21.200
+the answer is no, the angles know something
+that the list can't say.
+
+85
+00:06:23.533 --> 00:06:27.242
+Five keys and five doors. To count them is
+easy. To know if
+
+86
+00:06:27.242 --> 00:06:30.321
+they belong to each other, we must move them.

@@ -1,0 +1,468 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.031
+On this side of the balance there are points.
+On the other side there are pairs
+
+2
+00:00:05.031 --> 00:00:08.733
+of arrows. Somebody says that the two numbers
+are always the same.
+
+3
+00:00:09.982 --> 00:00:14.042
+We try, and often it is true. But then, for
+some shadows, the
+
+4
+00:00:14.042 --> 00:00:17.753
+balance falls on one side. There are too few
+points.
+
+5
+00:00:19.002 --> 00:00:22.397
+Maybe the points are not all equal. Maybe some
+of them are heavier than
+
+6
+00:00:22.397 --> 00:00:25.373
+the others. Can we find the right weight for
+every point?
+
+7
+00:00:34.233 --> 00:00:39.183
+Before the shadows, a small game with numbers.
+We take six. Its divisors are
+
+8
+00:00:39.183 --> 00:00:44.133
+one, two, three and six. Now we calculate
+their cubes, and we add them. One,
+
+9
+00:00:44.133 --> 00:00:48.355
+eight, twenty seven, two hundred and sixteen.
+The sum is 252.
+
+10
+00:00:49.604 --> 00:00:54.512
+There is a famous crystal in eight dimensions,
+with the name
+
+11
+00:00:54.512 --> 00:00:59.501
+E8. From its centre we see the points in
+shells. In the first
+
+12
+00:00:59.501 --> 00:01:03.186
+shell there are 240. Then 2160. Then 6720.
+
+13
+00:01:04.435 --> 00:01:08.527
+We divide by 240, and we find one, nine,
+twenty eight. These are
+
+14
+00:01:08.527 --> 00:01:12.684
+exactly the sums of the cubes, for one, for
+two and for three. So
+
+15
+00:01:12.684 --> 00:01:16.003
+this crystal knows the divisors of every
+number.
+
+16
+00:01:18.367 --> 00:01:22.073
+Now our space. It has fifty four directions,
+and it is made with the
+
+17
+00:01:22.073 --> 00:01:25.888
+octonions and with the golden number. Thirty
+directions are the floor,
+
+18
+00:01:25.888 --> 00:01:29.812
+and every point of the floor is a table of
+quaternions. The other twenty
+
+19
+00:01:29.812 --> 00:01:33.005
+four go up, and they are a row with three
+quaternions.
+
+20
+00:01:34.254 --> 00:01:37.597
+We look only at the special points, where the
+cubic formula of this
+
+21
+00:01:37.597 --> 00:01:40.541
+space is flat. Each of them has a shadow on
+the floor.
+
+22
+00:01:41.790 --> 00:01:46.276
+And the question is very simple. How many of
+these points have the same shadow?
+
+23
+00:01:48.633 --> 00:01:52.720
+If the shadow is thin, with only one direction
+inside, the answer is
+
+24
+00:01:52.720 --> 00:01:56.396
+one. The point is on the floor, and it is its
+own shadow.
+
+25
+00:01:57.645 --> 00:02:02.089
+If the shadow has two directions, there are
+many points, and their number is always
+
+26
+00:02:02.089 --> 00:02:06.372
+a multiple of one hundred and twenty. Which
+multiple? We take the determinant of
+
+27
+00:02:06.372 --> 00:02:10.103
+the shadow, and we add its divisors, this time
+without the cubes.
+
+28
+00:02:11.352 --> 00:02:14.778
+For example, the determinant is two. In the
+golden numbers the
+
+29
+00:02:14.778 --> 00:02:18.038
+number two counts as four, because it leaves
+four different
+
+30
+00:02:18.038 --> 00:02:21.631
+remainders. One plus four is five. So above
+this shadow there are
+
+31
+00:02:21.631 --> 00:02:24.865
+five times one hundred and twenty points, six
+hundred.
+
+32
+00:02:27.200 --> 00:02:30.656
+There is a second way to count, and it never
+leaves the floor. We
+
+33
+00:02:30.656 --> 00:02:34.325
+take a row of three icosians, the quaternions
+of the icosahedron, and
+
+34
+00:02:34.325 --> 00:02:37.393
+we multiply it by itself. The result is a thin
+table.
+
+35
+00:02:38.642 --> 00:02:43.071
+Now we take two rows, and we add their tables.
+How many pairs of rows give
+
+36
+00:02:43.071 --> 00:02:47.331
+exactly our shadow? It's like writing a number
+as a sum of squares.
+
+37
+00:02:48.580 --> 00:02:52.714
+For a thin shadow we meet the cubes again. The
+number of pairs is
+
+38
+00:02:52.714 --> 00:02:56.525
+240, multiplied by the sum of the cubes of the
+divisors.
+
+39
+00:02:58.867 --> 00:03:03.147
+Let's compare. For the shadow with determinant
+two, there are six
+
+40
+00:03:03.147 --> 00:03:07.426
+hundred points. And the pairs are six hundred,
+multiplied by 240.
+
+41
+00:03:07.426 --> 00:03:11.364
+Very good. It seems that every point is worth
+240 pairs.
+
+42
+00:03:12.613 --> 00:03:16.835
+But now we take the shadow with two and two on
+the diagonal. The points
+
+43
+00:03:16.835 --> 00:03:20.998
+are one hundred and twenty times twenty one.
+And the pairs, divided by
+
+44
+00:03:20.998 --> 00:03:24.221
+240, are one hundred and twenty times eighty
+five.
+
+45
+00:03:25.470 --> 00:03:28.993
+Twenty one is not eighty five. What is
+missing?
+
+46
+00:03:31.333 --> 00:03:34.619
+Let's look at the points again, one group at a
+time. In twenty
+
+47
+00:03:34.619 --> 00:03:38.169
+groups there is nothing special. But in the
+last group, every point
+
+48
+00:03:38.169 --> 00:03:41.561
+is two times another point of our space. All
+its coordinates, on
+
+49
+00:03:41.561 --> 00:03:44.248
+the floor and above it, can be divided by two.
+
+50
+00:03:45.497 --> 00:03:49.814
+So these points are heavy. We said that two
+counts as four. Four to the cube
+
+51
+00:03:49.814 --> 00:03:53.812
+is sixty four, and with the divisor one, the
+weight is sixty five.
+
+52
+00:03:55.061 --> 00:03:59.336
+Twenty plus sixty five is eighty five. And the
+balance is right again.
+
+53
+00:04:01.700 --> 00:04:06.243
+This is the law. For every point we take the
+largest common divisor of all its
+
+54
+00:04:06.243 --> 00:04:10.785
+coordinates, and we add the cubes of its
+divisors. This sum is the weight. And
+
+55
+00:04:10.785 --> 00:04:14.297
+with this weight, the two counts agree for
+every shadow.
+
+56
+00:04:15.546 --> 00:04:19.322
+Is there another weight that works? No. Above
+a thin shadow there is
+
+57
+00:04:19.322 --> 00:04:22.931
+only one point, and this point must carry
+everything. So the thin
+
+58
+00:04:22.931 --> 00:04:26.569
+shadows decide the weight, and all the others
+must accept it.
+
+59
+00:04:28.933 --> 00:04:32.646
+Where do the cubes come from? Every pair of
+rows is a way to complete
+
+60
+00:04:32.646 --> 00:04:36.412
+a net of points, and to make it perfect. And
+if we look with one prime
+
+61
+00:04:36.412 --> 00:04:39.352
+number at a time, the net divides into two
+planes.
+
+62
+00:04:40.601 --> 00:04:43.610
+We can complete each plane alone. Or we can
+glue the two
+
+63
+00:04:43.610 --> 00:04:46.728
+planes together, a little, or more, or much
+more. And when
+
+64
+00:04:46.728 --> 00:04:49.611
+the glue is deeper, there are more ways to do
+it.
+
+65
+00:04:50.860 --> 00:04:55.813
+Then we add all these ways, one depth after
+the other. The sum looks complicated,
+
+66
+00:04:55.813 --> 00:05:00.222
+but many pieces fit together, and at the end
+what remains is a cube.
+
+67
+00:05:02.567 --> 00:05:06.338
+Until now we had only one shadow. Let's take
+all of them together. We
+
+68
+00:05:06.338 --> 00:05:10.001
+put all the rows in order, by their length,
+and for every length we
+
+69
+00:05:10.001 --> 00:05:13.148
+write how many they are. This list is a theta
+series.
+
+70
+00:05:14.397 --> 00:05:18.957
+To choose two rows is to multiply the series
+by itself. And the law says that this
+
+71
+00:05:18.957 --> 00:05:23.101
+square counts the points of the large space,
+each one with its weight.
+
+72
+00:05:24.350 --> 00:05:27.060
+So a question with fifty four directions
+becomes the
+
+73
+00:05:27.060 --> 00:05:29.290
+square of a question with twenty four.
+
+74
+00:05:31.633 --> 00:05:34.722
+Now we put a pin on the floor, at the Barnes
+point. Every
+
+75
+00:05:34.722 --> 00:05:38.136
+special point receives a golden number, its
+trace. Which traces
+
+76
+00:05:38.136 --> 00:05:40.933
+are possible, if the point is not on the
+floor?
+
+77
+00:05:42.182 --> 00:05:45.752
+A golden number has two real values. We
+multiply them, and this is
+
+78
+00:05:45.752 --> 00:05:49.430
+its norm. If the norm is less than sixteen,
+there is no point. If it
+
+79
+00:05:49.430 --> 00:05:52.331
+is sixteen or more, there is always at least
+one.
+
+80
+00:05:53.580 --> 00:05:57.488
+Why sixteen? Behind the shadow there are two
+rows, and the norm of
+
+81
+00:05:57.488 --> 00:06:01.336
+each row is at least four. We take the square
+roots, two and two.
+
+82
+00:06:01.336 --> 00:06:04.901
+Together they make four. And four times four
+is sixteen.
+
+83
+00:06:07.267 --> 00:06:11.091
+And from the series we can find the exact
+number of points, also without the
+
+84
+00:06:11.091 --> 00:06:15.066
+weights. At height four, outside the floor,
+there are more than one hundred and
+
+85
+00:06:15.066 --> 00:06:18.789
+sixty million points. At height five, more
+than twenty seven billion.
+
+86
+00:06:20.038 --> 00:06:23.759
+At height six, more than one thousand eight
+hundred billion. To look at
+
+87
+00:06:23.759 --> 00:06:27.585
+all of them, one for every second, we would
+need more than fifty thousand
+
+88
+00:06:27.585 --> 00:06:30.718
+years. But we only have to multiply a series
+by itself.
+
+89
+00:06:33.067 --> 00:06:37.697
+Something is still missing. We can choose two
+rows without a common divisor, and
+
+90
+00:06:37.697 --> 00:06:42.231
+their sum can have one. How often does this
+happen? This question is open.
+
+91
+00:06:43.480 --> 00:06:47.301
+And the series remembers how many points there
+are, but it forgets their
+
+92
+00:06:47.301 --> 00:06:51.000
+directions. To find the angles again, we need
+another instrument.
+
+93
+00:06:53.367 --> 00:06:57.075
+A shadow doesn't say how many points are above
+it. But if we give to
+
+94
+00:06:57.075 --> 00:07:00.597
+every point its right weight, in the shadow
+nothing is lost.
