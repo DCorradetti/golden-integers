@@ -1,0 +1,396 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.500
+Here is a space with fifty four directions. We
+can't draw it, so let's think
+
+2
+00:00:05.500 --> 00:00:09.746
+of a large city, made of points. And in this
+city, we put one pin.
+
+3
+00:00:11.496 --> 00:00:16.084
+The city has two districts. One has thirty
+directions, the other has twenty
+
+4
+00:00:16.084 --> 00:00:20.310
+four. But tonight the map is gone, and nobody
+can see the border.
+
+5
+00:00:22.060 --> 00:00:25.041
+We have only the pin, and a rule that gives a
+whole number to
+
+6
+00:00:25.041 --> 00:00:27.686
+every point. Can we find the two districts
+again?
+
+7
+00:00:36.533 --> 00:00:40.705
+Why do we ask such a question? Because often
+we meet a mathematical object
+
+8
+00:00:40.705 --> 00:00:44.878
+without its coordinates. And we want to know
+which parts are really in the
+
+9
+00:00:44.878 --> 00:00:48.285
+object, and which parts are only in our way to
+write it.
+
+10
+00:00:50.035 --> 00:00:55.066
+For example, a sphere has no special circle.
+But if we mark one point, the north
+
+11
+00:00:55.066 --> 00:00:59.969
+pole, suddenly there is an equator. One mark
+can create a whole geography.
+
+12
+00:01:02.333 --> 00:01:07.057
+Let's see what is behind this city. We take
+the octonions, the numbers with eight
+
+13
+00:01:07.057 --> 00:01:11.780
+coordinates, and with them we fill a table
+with three rows and three columns. The
+
+14
+00:01:11.780 --> 00:01:16.228
+table must be equal to its own mirror image.
+This is the Albert algebra.
+
+15
+00:01:17.978 --> 00:01:22.574
+An octonion is a pair of quaternions, so we
+can cut every table in two parts. The
+
+16
+00:01:22.574 --> 00:01:27.339
+first halves, together with the diagonal, make
+the first district. The second halves
+
+17
+00:01:27.339 --> 00:01:31.390
+make one row of three quaternions, and this is
+the second district.
+
+18
+00:01:33.140 --> 00:01:37.500
+And the coordinates are icosians, the numbers
+of the icosahedron, with the
+
+19
+00:01:37.500 --> 00:01:42.052
+golden ratio inside. So our points make a
+grid, in fifty four dimensions.
+
+20
+00:01:44.400 --> 00:01:48.213
+And the rule? For every table there is a
+determinant, a cubic formula. It
+
+21
+00:01:48.213 --> 00:01:51.859
+gives a golden number, and from it we keep
+only one whole number.
+
+22
+00:01:53.609 --> 00:01:58.448
+Now the pin. We choose a special table, the
+Barnes point. With it, we can
+
+23
+00:01:58.448 --> 00:02:02.956
+measure the rows of three quaternions. And the
+shortest rows are the
+
+24
+00:02:02.956 --> 00:02:06.918
+shortest arrows of the Leech lattice. There
+are 196 560.
+
+25
+00:02:08.668 --> 00:02:11.801
+So the pin knows something about the second
+district.
+
+26
+00:02:11.801 --> 00:02:14.769
+But it doesn't tell us where this district is.
+
+27
+00:02:17.133 --> 00:02:20.839
+Some points are special, because there the
+cubic formula is flat. We
+
+28
+00:02:20.839 --> 00:02:24.436
+make a very small step from them, in any
+direction, and the number
+
+29
+00:02:24.436 --> 00:02:27.738
+almost doesn't change. These points are called
+singular.
+
+30
+00:02:29.488 --> 00:02:32.732
+From the pin, every point has a height, and
+the height is a
+
+31
+00:02:32.732 --> 00:02:35.975
+whole number. We look only at the positive
+singular points,
+
+32
+00:02:35.975 --> 00:02:38.534
+and we go up. Which ones do we meet first?
+
+33
+00:02:40.284 --> 00:02:43.009
+At height one, there is nothing. At height two
+
+34
+00:02:43.009 --> 00:02:45.332
+they arrive, many of them together.
+
+35
+00:02:47.667 --> 00:02:51.558
+And here is the first surprise. All these
+points are in the first
+
+36
+00:02:51.558 --> 00:02:55.400
+district. Not one of them has a step in the
+other direction.
+
+37
+00:02:57.150 --> 00:03:01.207
+Why? A step in the second district is a row.
+And at this height the
+
+38
+00:03:01.207 --> 00:03:05.083
+row must be very short. But the Leech lattice
+has an empty space
+
+39
+00:03:05.083 --> 00:03:08.360
+around its centre, and there are no rows so
+short.
+
+40
+00:03:10.110 --> 00:03:12.895
+So the second district stays hidden. But it
+hides in
+
+41
+00:03:12.895 --> 00:03:15.181
+such a way that it shows us the first.
+
+42
+00:03:17.533 --> 00:03:21.326
+Now we know some points of the first district.
+Do we know all of it? We add
+
+43
+00:03:21.326 --> 00:03:24.863
+these points, we take them away, and we look
+where we can arrive.
+
+44
+00:03:26.613 --> 00:03:29.852
+It's like a bishop on a chessboard. The bishop
+goes far, but
+
+45
+00:03:29.852 --> 00:03:32.928
+it sees only the squares of one colour. And
+here it's the
+
+46
+00:03:32.928 --> 00:03:35.769
+same. We reach exactly one half of the
+district.
+
+47
+00:03:37.519 --> 00:03:40.758
+The colour is the height. If the height is
+even,
+
+48
+00:03:40.758 --> 00:03:43.573
+we can arrive. If it is odd, we can't.
+
+49
+00:03:45.323 --> 00:03:49.675
+We can also check it with a computer. We take
+all the points at height two, and we
+
+50
+00:03:49.675 --> 00:03:54.011
+calculate the grid that they make. Exactly one
+half of the points is missing.
+
+51
+00:03:55.761 --> 00:04:00.127
+And to have one half, we need two families of
+points. If we use only the rows
+
+52
+00:04:00.127 --> 00:04:04.290
+with length two, with golden coefficients, we
+reach only one quarter.
+
+53
+00:04:06.633 --> 00:04:09.842
+But it's easy to find the other colour. We
+look at the squares
+
+54
+00:04:09.842 --> 00:04:12.896
+that we have, and we add the points that are
+exactly in the
+
+55
+00:04:12.896 --> 00:04:15.423
+middle. Mathematicians call this saturation.
+
+56
+00:04:17.173 --> 00:04:21.382
+And so the first district is back, complete,
+with its thirty directions.
+
+57
+00:04:23.733 --> 00:04:27.338
+And the second one? Now we use the shape of
+the formula near the
+
+58
+00:04:27.338 --> 00:04:30.998
+pin. We walk in two directions, and we look
+how the number bends.
+
+59
+00:04:30.998 --> 00:04:34.176
+This tells us when two directions are
+perpendicular.
+
+60
+00:04:35.926 --> 00:04:40.493
+All the directions that are perpendicular to
+the first district make exactly the
+
+61
+00:04:40.493 --> 00:04:44.567
+second district. Twenty four directions, and
+not one point is lost.
+
+62
+00:04:46.317 --> 00:04:49.142
+So the border was always there. It was written
+in one
+
+63
+00:04:49.142 --> 00:04:51.790
+pin, and in one whole number for every point.
+
+64
+00:04:54.133 --> 00:04:57.828
+There is one more thing to find. We had golden
+numbers, and we
+
+65
+00:04:57.828 --> 00:05:01.296
+kept only whole numbers. Can we still multiply
+by phi?
+
+66
+00:05:03.046 --> 00:05:07.196
+Yes. The formula accepts only two possible
+multiplications, one with phi,
+
+67
+00:05:07.196 --> 00:05:11.084
+and one with its conjugate. And the pin
+decides between the two.
+
+68
+00:05:13.433 --> 00:05:16.912
+Now the last question. How many symmetries has
+this city,
+
+69
+00:05:16.912 --> 00:05:19.787
+if the pin and the rule must stay the same?
+
+70
+00:05:21.537 --> 00:05:25.065
+Every symmetry respects the two districts,
+because we can find them
+
+71
+00:05:25.065 --> 00:05:28.803
+without a map. And it is made with two pieces.
+The first comes from the
+
+72
+00:05:28.803 --> 00:05:32.489
+icosahedron, and it has one hundred and twenty
+elements. The second is
+
+73
+00:05:32.489 --> 00:05:35.425
+the group of Hall and Janko, in its double
+version.
+
+74
+00:05:37.175 --> 00:05:40.750
+The group of Hall and Janko is one of the
+twenty six sporadic groups, the
+
+75
+00:05:40.750 --> 00:05:44.178
+strange ones, that don't belong to any family.
+Here it moves the short
+
+76
+00:05:44.178 --> 00:05:47.563
+arrows of the Leech lattice, together with
+their golden numbers.
+
+77
+00:05:49.313 --> 00:05:56.534
+In total, there are 72 576 000 symmetries. And
+all of them keep the border.
+
+78
+00:05:58.900 --> 00:06:01.698
+And the first points that really make a step
+in the second
+
+79
+00:06:01.698 --> 00:06:04.602
+district? They live higher, and they are
+another story.
+
+80
+00:06:06.967 --> 00:06:09.884
+One pin, and one number for every point.
+Sometimes,
+
+81
+00:06:09.884 --> 00:06:12.251
+this is enough to draw the map again.

@@ -1,0 +1,325 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.090
+Here is a ring with five points. Above every
+point we put
+
+2
+00:00:04.090 --> 00:00:07.504
+some new points, and then we do it again, and
+again. At every
+
+3
+00:00:07.504 --> 00:00:10.273
+floor, the points join together in new rings.
+
+4
+00:00:12.023 --> 00:00:15.579
+Sometimes the new rings have the same length
+as before. Sometimes
+
+5
+00:00:15.579 --> 00:00:19.026
+they are two times longer. And in one of our
+examples, the ring
+
+6
+00:00:19.026 --> 00:00:22.285
+waits for five floors, and only then it begins
+to grow.
+
+7
+00:00:24.035 --> 00:00:27.129
+How long can a ring wait? To answer, we need
+the
+
+8
+00:00:27.129 --> 00:00:29.699
+golden number, and a game of chance.
+
+9
+00:00:42.633 --> 00:00:46.427
+The points come from a sphere. We take the
+icosians, a system of numbers
+
+10
+00:00:46.427 --> 00:00:50.116
+with four dimensions, made with the symmetries
+of the icosahedron. And
+
+11
+00:00:50.116 --> 00:00:53.962
+inside it, we look at a sphere in the ordinary
+space, where the square of
+
+12
+00:00:53.962 --> 00:00:57.110
+the radius is a whole number. For example,
+forty seven.
+
+13
+00:00:58.860 --> 00:01:02.946
+On this sphere there are only a few points
+with icosian coordinates. If we
+
+14
+00:01:02.946 --> 00:01:06.977
+turn the icosahedron in its sixty ways, every
+point goes to sixty places.
+
+15
+00:01:06.977 --> 00:01:10.319
+So we put them together, and we count families
+of sixty.
+
+16
+00:01:12.069 --> 00:01:15.868
+On the first floor of this sphere we find
+exactly five families.
+
+17
+00:01:22.333 --> 00:01:26.091
+Now we need a rule to go from one family to
+another. We take a small
+
+18
+00:01:26.091 --> 00:01:29.822
+prime number, and we use an icosian with this
+size as a bridge.
+
+19
+00:01:31.572 --> 00:01:34.572
+From every family, we find one step forward
+and one step
+
+20
+00:01:34.572 --> 00:01:37.733
+back. So the families make rings. For forty
+seven, with the
+
+21
+00:01:37.733 --> 00:01:40.393
+prime number three, we have one ring of five.
+
+22
+00:01:46.833 --> 00:01:50.651
+And the other floors? The second one is on the
+same sphere, with the points
+
+23
+00:01:50.651 --> 00:01:54.468
+that we have not used. Then we take a larger
+sphere, two times larger every
+
+24
+00:01:54.468 --> 00:01:57.467
+time, and we keep only the points that are
+really new.
+
+25
+00:01:59.217 --> 00:02:03.211
+From the first floor to the second, every
+family has three children. After
+
+26
+00:02:03.211 --> 00:02:07.078
+that, every family has always four. So the
+tree grows very quickly.
+
+27
+00:02:13.533 --> 00:02:18.281
+But what happens to a ring? We start from one
+child, and we make one complete
+
+28
+00:02:18.281 --> 00:02:23.094
+turn. We come back above the same family, but
+maybe not to the same child.
+
+29
+00:02:24.844 --> 00:02:29.202
+If we come back to the same child, we have
+four rings of the same length. If not,
+
+30
+00:02:29.202 --> 00:02:33.344
+we need a second turn, and we have two rings,
+with double length. Only at the
+
+31
+00:02:33.344 --> 00:02:37.252
+first step there is one more possibility, a
+ring three times longer.
+
+32
+00:02:43.700 --> 00:02:48.060
+Here are three examples. For forty seven, the
+lengths are five, five,
+
+33
+00:02:48.060 --> 00:02:52.101
+ten, ten, twenty, forty. And then it doubles
+at every floor.
+
+34
+00:02:53.851 --> 00:02:56.698
+For eighty seven, it begins with six, it waits
+for two
+
+35
+00:02:56.698 --> 00:02:59.057
+more floors, and then it always doubles.
+
+36
+00:03:00.807 --> 00:03:05.371
+And for fifty one, the ring has twelve
+families. Floor after floor it is
+
+37
+00:03:05.371 --> 00:03:09.487
+always twelve. Only at the sixth step it
+becomes twenty four.
+
+38
+00:03:15.933 --> 00:03:19.173
+There is a rule. The second time that the
+length doubles is
+
+39
+00:03:19.173 --> 00:03:22.827
+special. From that moment, it doubles at every
+floor, forever.
+
+40
+00:03:24.577 --> 00:03:28.171
+So there are two waiting times, one before the
+first doubling, and one
+
+41
+00:03:28.171 --> 00:03:31.765
+before the second. And they can't be both
+long. If the ring has waited
+
+42
+00:03:31.765 --> 00:03:34.941
+before the first one, the second comes
+immediately after.
+
+43
+00:03:41.400 --> 00:03:44.596
+The reason is a single number. We can write it
+with binary
+
+44
+00:03:44.596 --> 00:03:47.546
+digits, and at every floor we see one digit
+more.
+
+45
+00:03:49.296 --> 00:03:52.654
+While this number looks like one, a complete
+turn brings us back
+
+46
+00:03:52.654 --> 00:03:56.064
+to the same child. When we see the first digit
+that is different,
+
+47
+00:03:56.064 --> 00:03:58.832
+the ring opens, and it becomes two times
+longer.
+
+48
+00:04:05.267 --> 00:04:09.668
+Now we change the prime number, and we keep
+the same starting ring. Every
+
+49
+00:04:09.668 --> 00:04:13.535
+prime gives another tower, and we ask how long
+we must wait.
+
+50
+00:04:15.285 --> 00:04:18.914
+For example, if the first ring has five
+families, the answer is like
+
+51
+00:04:18.914 --> 00:04:22.435
+a lottery. In one half of the cases there is
+no wait at all. Three
+
+52
+00:04:22.435 --> 00:04:26.064
+times in eight, we wait for one floor. After
+that, every longer wait
+
+53
+00:04:26.064 --> 00:04:28.661
+is four times more rare than the one before.
+
+54
+00:04:30.411 --> 00:04:33.803
+And both kinds of wait have exactly the same
+probability.
+
+55
+00:04:40.267 --> 00:04:43.761
+With a longer wait, we have more rings at the
+end. We can count them
+
+56
+00:04:43.761 --> 00:04:46.890
+in the right proportion, and the average is
+five thirds.
+
+57
+00:04:48.640 --> 00:04:51.679
+But the average of the squares is infinite.
+This means that
+
+58
+00:04:51.679 --> 00:04:54.719
+the normal towers are small, and from time to
+time there is
+
+59
+00:04:54.719 --> 00:04:57.081
+a very large one, and we can't ignore it.
+
+60
+00:05:03.533 --> 00:05:07.218
+That the class numbers of a tower grow in this
+way is classical. Here
+
+61
+00:05:07.218 --> 00:05:10.673
+we follow the single rings, and we count how
+long they wait.
+
+62
+00:05:12.423 --> 00:05:16.147
+There are also starting rings where the two
+doubling times are fixed, and no
+
+63
+00:05:16.147 --> 00:05:19.969
+lottery is possible. Which ones are they, in
+general? The article gives a test
+
+64
+00:05:19.969 --> 00:05:23.747
+with a few binary digits, but there are still
+many things to understand.
+
+65
+00:05:30.200 --> 00:05:33.583
+A ring, a tower, and a number with infinitely
+many
+
+66
+00:05:33.583 --> 00:05:37.148
+digits. The ring waits, until the number
+decides.

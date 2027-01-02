@@ -1,0 +1,327 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.923
+An icosahedron has thirty edges. We put a
+point in the middle of every
+
+2
+00:00:04.923 --> 00:00:08.507
+edge. And now we look for points that are at
+right angles.
+
+3
+00:00:10.257 --> 00:00:13.588
+Six of them make an octahedron. Then there is
+another one,
+
+4
+00:00:13.588 --> 00:00:16.919
+and another one. At the end, the thirty points
+are divided
+
+5
+00:00:16.919 --> 00:00:19.696
+into five octahedra, and nobody is left out.
+
+6
+00:00:21.446 --> 00:00:24.890
+In this film, the five octahedra grow. They
+become five infinite
+
+7
+00:00:24.890 --> 00:00:27.885
+nets, and they help us to count points on a
+sphere.
+
+8
+00:00:40.833 --> 00:00:44.318
+An octahedron gives three directions, like the
+three axes of a
+
+9
+00:00:44.318 --> 00:00:47.916
+room. We walk along them, and we use the
+golden whole numbers as
+
+10
+00:00:47.916 --> 00:00:50.977
+steps. In this way every octahedron becomes a
+net.
+
+11
+00:00:52.727 --> 00:00:55.718
+The five nets together give all the pure
+icosians, the
+
+12
+00:00:55.718 --> 00:00:58.737
+icosians that live in our three dimensional
+space.
+
+13
+00:01:00.487 --> 00:01:04.030
+And where do the nets meet? Here is the good
+surprise. If a
+
+14
+00:01:04.030 --> 00:01:07.643
+point is in two of the nets, then it is in all
+the five.
+
+15
+00:01:09.393 --> 00:01:12.046
+It is like five streets that start from the
+same
+
+16
+00:01:12.046 --> 00:01:14.728
+square. Out of the square, they never cross.
+
+17
+00:01:21.167 --> 00:01:25.309
+Now we choose a number, and we look at all the
+points with this length. At length
+
+18
+00:01:25.309 --> 00:01:29.139
+one, every net has six points, and the five
+nets together have thirty.
+
+19
+00:01:30.889 --> 00:01:34.291
+At length three, every net has thirty two. But
+twenty points
+
+20
+00:01:34.291 --> 00:01:37.692
+are in common. So five times thirty two is too
+much, because
+
+21
+00:01:37.692 --> 00:01:40.493
+we have counted the common points five times.
+
+22
+00:01:42.243 --> 00:01:45.597
+We take away four times twenty, and we find
+eighty.
+
+23
+00:01:52.033 --> 00:01:56.291
+From this small calculation comes a law. We
+count the sums of three squares
+
+24
+00:01:56.291 --> 00:02:00.208
+for a number, and then for a number four times
+larger. We add the two
+
+25
+00:02:00.208 --> 00:02:04.091
+results. And it is always two times the number
+of pure icosians.
+
+26
+00:02:05.841 --> 00:02:09.916
+For one, it is six plus fifty four, and the
+half is thirty. For three, it is
+
+27
+00:02:09.916 --> 00:02:13.867
+thirty two plus one hundred and twenty eight,
+and the half is eighty.
+
+28
+00:02:15.617 --> 00:02:19.150
+The law is always true. To be sure of our
+calculations, we have
+
+29
+00:02:19.150 --> 00:02:22.653
+tried it with a computer on more than one
+hundred numbers.
+
+30
+00:02:29.100 --> 00:02:32.700
+We can put all these counts in an infinite
+series. The five nets and
+
+31
+00:02:32.700 --> 00:02:36.300
+their common part give three series, and they
+belong to the world of
+
+32
+00:02:36.300 --> 00:02:39.461
+the modular forms, with a strange weight,
+three halves.
+
+33
+00:02:41.211 --> 00:02:44.137
+The common part is known there. It is thirty
+times an
+
+34
+00:02:44.137 --> 00:02:47.699
+Eisenstein series, one of the simplest forms
+of this weight.
+
+35
+00:02:49.449 --> 00:02:53.398
+So a picture with five octahedra becomes an
+equation between modular
+
+36
+00:02:53.398 --> 00:02:57.017
+forms. And from the picture, the equation is
+easy to read.
+
+37
+00:03:03.467 --> 00:03:06.710
+Now we turn the question around. I give you
+only the counts,
+
+38
+00:03:06.710 --> 00:03:09.608
+and I don't tell you the number. Can you find
+it?
+
+39
+00:03:11.358 --> 00:03:14.861
+To help you, I give you also the counts for
+all its multiples
+
+40
+00:03:14.861 --> 00:03:17.982
+by a square. Infinitely many counts. Is it
+enough?
+
+41
+00:03:24.433 --> 00:03:29.080
+We can look at one prime at a time. When we
+multiply by the square of a prime, the
+
+42
+00:03:29.080 --> 00:03:33.296
+count grows, and the exact growth tells us
+something about the number.
+
+43
+00:03:35.046 --> 00:03:38.755
+There are three kinds of primes. For two of
+these kinds, the growth
+
+44
+00:03:38.755 --> 00:03:42.408
+tells us everything. But for the third kind,
+the split primes, the
+
+45
+00:03:42.408 --> 00:03:45.702
+growth is always the same, and the information
+is lost.
+
+46
+00:03:47.452 --> 00:03:50.531
+It is like a clock that shows always the same
+hour. We
+
+47
+00:03:50.531 --> 00:03:53.574
+look at it again and again, but we learn
+nothing.
+
+48
+00:04:00.033 --> 00:04:03.886
+So there are twins. Take two hundred and forty
+two, and take two hundred and
+
+49
+00:04:03.886 --> 00:04:07.837
+eighteen plus eighty times the golden number.
+They are different numbers.
+
+50
+00:04:09.587 --> 00:04:13.970
+But both have seven thousand two hundred and
+sixty points. And if we multiply both
+
+51
+00:04:13.970 --> 00:04:18.016
+by the same square, the counts are equal
+again. They are equal forever.
+
+52
+00:04:24.467 --> 00:04:27.894
+And there are not only twins. There are three
+numbers with
+
+53
+00:04:27.894 --> 00:04:31.100
+the same counts, and four, and as many as we
+want.
+
+54
+00:04:32.850 --> 00:04:36.171
+The article says exactly how many, for every
+number.
+
+55
+00:04:37.921 --> 00:04:41.222
+We take a number that has two different split
+primes above the same
+
+56
+00:04:41.222 --> 00:04:44.720
+whole number, for example eleven. Then we can
+move a square factor from
+
+57
+00:04:44.720 --> 00:04:47.581
+the first to the second, and the counts don't
+change.
+
+58
+00:04:54.033 --> 00:04:57.759
+Are the twins impossible to separate? No. The
+number of points is the same,
+
+59
+00:04:57.759 --> 00:05:01.434
+but the points are in different places. If we
+look at their positions, and
+
+60
+00:05:01.434 --> 00:05:04.516
+not only at how many they are, we can see the
+difference.
+
+61
+00:05:10.967 --> 00:05:15.398
+The sums of three squares with golden numbers
+were studied by Maass, in
+
+62
+00:05:15.398 --> 00:05:19.892
+1941. The five nets show the same counts from
+inside an icosahedron.
+
+63
+00:05:21.642 --> 00:05:24.935
+And how many directions must we look at, to
+separate two
+
+64
+00:05:24.935 --> 00:05:27.772
+twins? This is a question for the next film.
+
+65
+00:05:34.233 --> 00:05:37.948
+Five octahedra in one icosahedron. They can
+count all the
+
+66
+00:05:37.948 --> 00:05:41.782
+points. But they can't always say who has been
+counted.

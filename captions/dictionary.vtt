@@ -1,0 +1,450 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.448
+Here are two quasicrystals. In each one we
+take the small patterns,
+
+2
+00:00:04.448 --> 00:00:07.837
+and we count how often they appear. We add
+these frequencies, we
+
+3
+00:00:07.837 --> 00:00:10.735
+take them away, and we get a long list of
+numbers.
+
+4
+00:00:12.485 --> 00:00:16.556
+The two lists are the same. We count for every
+point, and they're the same. We
+
+5
+00:00:16.556 --> 00:00:20.146
+count for every square of the plane, and
+they're the same again.
+
+6
+00:00:21.896 --> 00:00:25.722
+So, is it only one crystal, written in two
+ways? No. In this film
+
+7
+00:00:25.722 --> 00:00:28.975
+we see that there is no dictionary between the
+two.
+
+8
+00:00:37.833 --> 00:00:41.774
+Each crystal is decided by one number. In a
+second plane there is a regular
+
+9
+00:00:41.774 --> 00:00:46.083
+decagon, the window, and our number is its
+width. Every point has a partner in the
+
+10
+00:00:46.083 --> 00:00:50.011
+second plane, and if the partner falls in the
+window, the point lives.
+
+11
+00:00:51.761 --> 00:00:56.353
+If the window grows, new points appear. So for
+every width, there is a crystal.
+
+12
+00:00:58.103 --> 00:01:00.956
+And now the question. When are two widths the
+same
+
+13
+00:01:00.956 --> 00:01:03.260
+crystal, in two different languages?
+
+14
+00:01:05.600 --> 00:01:09.639
+What is a dictionary? We have the first
+crystal, and we want to draw the
+
+15
+00:01:09.639 --> 00:01:13.621
+second. At every place, we look around in the
+first crystal, up to some
+
+16
+00:01:13.621 --> 00:01:16.732
+distance, and we decide if there is a point or
+not.
+
+17
+00:01:18.482 --> 00:01:22.394
+It's like a good translation. To write one
+word in the second language,
+
+18
+00:01:22.394 --> 00:01:26.005
+we read only a few words around the same
+place, in the first.
+
+19
+00:01:27.755 --> 00:01:32.934
+Then we need another dictionary, to come back.
+And we are generous. Before we begin,
+
+20
+00:01:32.934 --> 00:01:37.562
+we can stretch the plane, or turn it, or
+deform it with any linear map.
+
+21
+00:01:39.312 --> 00:01:42.835
+Mathematicians call this a conjugacy. It is
+continuous, and
+
+22
+00:01:42.835 --> 00:01:45.832
+it respects all the translations of the plane.
+
+23
+00:01:48.167 --> 00:01:52.092
+A dictionary must respect the sides of the
+decagon. When the partner of a
+
+24
+00:01:52.092 --> 00:01:56.180
+point is exactly on a side, the crystal can't
+decide. The point is there, or
+
+25
+00:01:56.180 --> 00:01:59.925
+it isn't, and so there are at least two
+crystals in place of one.
+
+26
+00:02:01.675 --> 00:02:05.197
+All these undecided places make a family of
+lines, with five
+
+27
+00:02:05.197 --> 00:02:08.719
+directions. And every dictionary must carry
+the lines of the
+
+28
+00:02:08.719 --> 00:02:11.376
+first crystal to the lines of the second.
+
+29
+00:02:13.126 --> 00:02:16.834
+From this we get a clear rule. There is a
+dictionary only if we can go
+
+30
+00:02:16.834 --> 00:02:20.489
+from one width to the other with two moves. We
+multiply by a power of
+
+31
+00:02:20.489 --> 00:02:23.546
+phi, with plus or minus, and we add a golden
+integer.
+
+32
+00:02:25.900 --> 00:02:29.945
+Why a power of phi? We make the window larger,
+exactly phi times.
+
+33
+00:02:29.945 --> 00:02:33.928
+And we look at the points. It is the same
+crystal as before, but
+
+34
+00:02:33.928 --> 00:02:37.290
+smaller, zero point six one eight times the
+first.
+
+35
+00:02:39.040 --> 00:02:42.878
+A larger window, and the same crystal. So,
+when we permit to stretch
+
+36
+00:02:42.878 --> 00:02:46.459
+the plane, these two widths are only two
+scales of one map.
+
+37
+00:02:48.800 --> 00:02:52.478
+For example, we take a width, and we add one.
+The new crystal has many
+
+38
+00:02:52.478 --> 00:02:56.039
+more points. But there is a perfect dictionary
+between the two.
+
+39
+00:02:57.789 --> 00:03:00.890
+It looks impossible, because we have to invent
+new points.
+
+40
+00:03:00.890 --> 00:03:03.830
+But these points are not free. Their places
+are already
+
+41
+00:03:03.830 --> 00:03:06.646
+written in the neighbourhoods of the old
+points.
+
+42
+00:03:09.000 --> 00:03:12.148
+A crystal can also have a dictionary with
+itself. It changes
+
+43
+00:03:12.148 --> 00:03:15.244
+the pattern, but it respects every
+translation. If we don't
+
+44
+00:03:15.244 --> 00:03:17.751
+count the translations, how many are there?
+
+45
+00:03:19.501 --> 00:03:22.841
+Exactly five, for every width. One of them
+changes nothing,
+
+46
+00:03:22.841 --> 00:03:25.752
+and after five steps of any other, we are
+back.
+
+47
+00:03:28.100 --> 00:03:31.837
+And the frequencies? They don't see the lines.
+They see the areas. And in an
+
+48
+00:03:31.837 --> 00:03:35.381
+area there is the width, but there is also the
+square of the width.
+
+49
+00:03:37.131 --> 00:03:41.190
+And this is the weak point. Two numbers can be
+strangers when we look
+
+50
+00:03:41.190 --> 00:03:44.735
+at the lines, and relatives when we look at
+the squares.
+
+51
+00:03:47.100 --> 00:03:51.450
+So here is our pair. The first width is about
+1.66. The second
+
+52
+00:03:51.450 --> 00:03:55.349
+is about 3.42. Between them there are two
+relations.
+
+53
+00:03:57.099 --> 00:03:59.966
+The first relation. We take the first width,
+we add its
+
+54
+00:03:59.966 --> 00:04:03.146
+square, we remove one, and we find the second
+width. But with
+
+55
+00:04:03.146 --> 00:04:05.845
+a square, this is not a move of the
+dictionary.
+
+56
+00:04:07.595 --> 00:04:10.806
+The second relation. We take the squares of
+the two widths,
+
+57
+00:04:10.806 --> 00:04:14.016
+and we divide. The result is phi to the power
+of three. And
+
+58
+00:04:14.016 --> 00:04:16.878
+for the list of the areas, this changes
+nothing.
+
+59
+00:04:18.628 --> 00:04:21.725
+We can see it also in this way. We cut any
+piece from the
+
+60
+00:04:21.725 --> 00:04:24.769
+second window, and we measure its area. The
+same area is
+
+61
+00:04:24.769 --> 00:04:27.790
+always a combination of pieces of the first
+window.
+
+62
+00:04:29.540 --> 00:04:32.588
+So the two lists are the same. Every number in
+the first is
+
+63
+00:04:32.588 --> 00:04:35.687
+also in the second, and every number in the
+second is in the
+
+64
+00:04:35.687 --> 00:04:38.003
+first. But the dictionary doesn't exist.
+
+65
+00:04:40.367 --> 00:04:44.655
+Is it only an accident? Our width is the
+solution of an equation of degree
+
+66
+00:04:44.655 --> 00:04:48.555
+four, with golden coefficients. And four is
+exactly the border.
+
+67
+00:04:50.305 --> 00:04:54.918
+From degree five, this can't happen any more.
+If both lists are the same, then one
+
+68
+00:04:54.918 --> 00:04:59.443
+width is the other, multiplied by a power of
+phi, and there is a dictionary.
+
+69
+00:05:01.193 --> 00:05:04.486
+So our pair is not a small detail. It lives
+exactly on the
+
+70
+00:05:04.486 --> 00:05:07.461
+last step, where the lists can still deceive
+us.
+
+71
+00:05:09.800 --> 00:05:14.173
+Why is four the border? The second width
+contains the square of the first. So when
+
+72
+00:05:14.173 --> 00:05:18.262
+we take the square of the second, the fourth
+power of the first appears.
+
+73
+00:05:20.012 --> 00:05:24.442
+In degree four, the equation can change this
+fourth power into smaller powers, and
+
+74
+00:05:24.442 --> 00:05:29.035
+everything closes. In degree five, it can't.
+The fourth power stays there, alone, and
+
+75
+00:05:29.035 --> 00:05:33.120
+nothing cancels it. So the square was not
+permitted from the beginning.
+
+76
+00:05:35.467 --> 00:05:39.171
+And there is also the opposite surprise. We
+take a width with degree
+
+77
+00:05:39.171 --> 00:05:42.929
+five or more, and we add one. There is a
+dictionary, as we have seen.
+
+78
+00:05:42.929 --> 00:05:45.903
+But the two lists, for every point, are
+different.
+
+79
+00:05:47.653 --> 00:05:51.670
+So we can have the same lists without a
+dictionary, and a dictionary without
+
+80
+00:05:51.670 --> 00:05:55.409
+the same lists. The list and the crystal are
+two different things.
+
+81
+00:05:57.767 --> 00:06:00.923
+And how can we see, with our eyes, that our
+two crystals are
+
+82
+00:06:00.923 --> 00:06:04.079
+different? It is enough to ask one question.
+How many points
+
+83
+00:06:04.079 --> 00:06:06.802
+have a neighbour on the right, at distance
+one?
+
+84
+00:06:08.552 --> 00:06:11.962
+In the first crystal, about twenty nine points
+in one hundred. In
+
+85
+00:06:11.962 --> 00:06:15.215
+the second, about sixty four. The numbers in
+the lists are the
+
+86
+00:06:15.215 --> 00:06:18.036
+same, but they don't belong to the same
+patterns.
+
+87
+00:06:20.400 --> 00:06:23.711
+One question is still open. What happens in
+degree two, and
+
+88
+00:06:23.711 --> 00:06:27.079
+in degree three? There the areas have new
+relations, and the
+
+89
+00:06:27.079 --> 00:06:29.630
+complete answer isn't known in this work.
+
+90
+00:06:31.967 --> 00:06:36.272
+A list of numbers can tell us a lot about a
+crystal. But it doesn't tell us which
+
+91
+00:06:36.272 --> 00:06:40.454
+number belongs to which pattern. And without
+this, there is no dictionary.
