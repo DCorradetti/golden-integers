@@ -147,8 +147,8 @@
     const load = (i, go, a = pick(i)) => {
       const d = a.dataset, caps = [...v.textTracks].some(t => t.mode === 'showing');
       at = i; frame.classList.toggle('shorts', d.dir === 'shorts');
-      v.replaceChildren(); v.poster = 'posters/' + d.id + '.jpg'; v.src = d.dir + '/' + d.id + '.mp4'; v.setAttribute('aria-label', d.title);
-      const t = el('track'); t.kind = 'captions'; t.srclang = d.lang; t.label = d.lang === 'it' ? 'Italiano' : 'English'; t.src = 'captions/' + d.id + '.vtt'; v.append(t); t.track.mode = caps ? 'showing' : 'disabled';
+      v.replaceChildren(); const o = d.base || ''; v.poster = o + 'posters/' + d.id + '.jpg'; v.src = o + d.dir + '/' + d.id + '.mp4'; v.setAttribute('aria-label', d.title);
+      const t = el('track'); t.kind = 'captions'; t.srclang = d.lang; t.label = d.lang === 'it' ? 'Italiano' : 'English'; t.src = o + 'captions/' + d.id + '.vtt'; v.append(t); t.track.mode = caps ? 'showing' : 'disabled';
       items.forEach((l, k) => { l.classList.toggle('now', k === i); l.querySelectorAll('a[data-id]').forEach(x => x === a ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')); });
       prev.disabled = i === 0; next.disabled = i === items.length - 1;
       say.textContent = `${T[8]} ${i + 1} ${T[9]} ${items.length}, ${d.len}`; name.innerHTML = items[i].querySelector('strong').innerHTML; info.innerHTML = items[i].querySelector('.pm').innerHTML;
